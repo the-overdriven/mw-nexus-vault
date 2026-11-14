@@ -1,16 +1,36 @@
 {
-  "checkedAt": "2026-11-09T10:02:35.536Z",
+  "checkedAt": "2026-11-14T21:36:49.072Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 9
+        "100": 10
       }
     },
     "nodes": [
       {
         "adultContent": false,
+        "createdAt": "2026-11-12T15:45:21Z",
+        "fileSize": 69,
+        "modCategory": {
+          "categoryId": 23,
+          "name": "Companions"
+        },
+        "modId": 60923,
+        "name": "Untrapped Creatures",
+        "status": "published",
+        "summary": "Release the creature in a filled soul gem to fight at your side for a while. Enchant sets your chance and how long it stays, but a strong-willed or high-level creature may turn against you, all the more when you command others. Each one",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60923/60923-1794497832-528594428.png",
+        "uid": "429496790523",
+        "updatedAt": "2026-11-14T13:29:32Z",
+        "fileIds": [
+          "1000074094",
+          "1000073981"
+        ]
+      },
+      {
+        "adultContent": false,
         "createdAt": "2026-04-01T10:16:01Z",
-        "fileSize": 108,
+        "fileSize": 159,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -21,8 +41,10 @@
         "summary": "This mod attempts to rebalance the magic system in Morrowind. This includes spell effects, stock spells, enchantments and potions.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58560/58560-1775037720-1305163994.png",
         "uid": "429496788160",
-        "updatedAt": "2026-10-01T09:13:14Z",
+        "updatedAt": "2026-11-12T14:00:15Z",
         "fileIds": [
+          "1000073980",
+          "1000073967",
           "1000071643",
           "1000070418",
           "1000070342",
@@ -247,7 +269,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-02-14T10:18:39Z",
-        "fileSize": 601,
+        "fileSize": 602,
         "modCategory": {
           "categoryId": 16,
           "name": "Weapons and Armour"
@@ -258,8 +280,9 @@
         "summary": "Fresh Loot dynamically improves random weapons, armors and clothing, by altering their properties or adding enchantments, and fills random empty soul gems with creature souls. Loots get more exciting and enemies more challenging.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56005/56005-1785225172-1276238880.png",
         "uid": "429496785605",
-        "updatedAt": "2026-11-09T08:18:56Z",
+        "updatedAt": "2026-11-09T18:08:03Z",
         "fileIds": [
+          "1000073877",
           "1000073862",
           "1000072836",
           "1000072741",
@@ -562,7 +585,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-03-20T11:14:32Z",
-        "fileSize": 31,
+        "fileSize": 51,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -570,11 +593,14 @@
         "modId": 54337,
         "name": "Better Merchants Skills (BMS) (OpenMW)",
         "status": "published",
-        "summary": "Fight Morrowind's broken economy by dynamically altering the difficulty to barter, haggle, and persuade with merchants.It works with any vanilla or added merchant, and it does not alter NPCs' training skills.Settings offer ways to prevent",
+        "summary": "Fight Morrowind's broken economy by dynamically altering the difficulty to barter, haggle, and persuade with merchants. It works with any vanilla or added merchant, and it does not alter NPCs' training skills. Settings offer ways to prevent",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54337/54337-1715173471-1846363173.png",
         "uid": "429496783937",
-        "updatedAt": "2026-09-09T10:55:12Z",
+        "updatedAt": "2026-11-13T12:49:40Z",
         "fileIds": [
+          "1000074035",
+          "1000073876",
+          "1000073874",
           "1000070002",
           "1000069752",
           "1000069654",
@@ -626,6 +652,6 @@
         ]
       }
     ],
-    "totalCount": 9
+    "totalCount": 10
   }
 }

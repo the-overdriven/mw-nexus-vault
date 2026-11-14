@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-09T10:08:55.345Z",
+  "checkedAt": "2026-11-14T21:40:04.390Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -68,7 +68,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-06-14T17:24:22Z",
-        "fileSize": 2755,
+        "fileSize": 2758,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -79,10 +79,9 @@
         "summary": "Turn light sources off and on. Sneaking away from light gives you chameleon effect. +RU",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59344/59344-1781457753-1723963581.jpg",
         "uid": "429496788944",
-        "updatedAt": "2026-11-06T11:48:58Z",
+        "updatedAt": "2026-11-14T03:27:51Z",
         "fileIds": [
-          "1000073706",
-          "1000072864"
+          "1000074081"
         ]
       },
       {
@@ -219,8 +218,8 @@
         "createdAt": "2025-09-06T16:58:45Z",
         "fileSize": 138,
         "modCategory": {
-          "categoryId": 4,
-          "name": "Gameplay"
+          "categoryId": 36,
+          "name": "Immersion"
         },
         "modId": 57411,
         "name": "Trained Lungs",

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-09T10:03:30.950Z",
+  "checkedAt": "2026-11-14T21:37:26.063Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -7,7 +7,7 @@
         "1303": 3,
         "2696": 1,
         "4187": 1,
-        "9791": 8
+        "9791": 9
       }
     },
     "nodes": [
@@ -52,7 +52,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-07-24T01:53:14Z",
-        "fileSize": 44,
+        "fileSize": 46,
         "modCategory": {
           "categoryId": 17,
           "name": "Modders Resources and Tutorials"
@@ -63,8 +63,10 @@
         "summary": "Bundle this with your mod. Does nothing on its own.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59670/59670-1784857841-1077140270.png",
         "uid": "429496789270",
-        "updatedAt": "2026-07-27T02:36:00Z",
+        "updatedAt": "2026-11-12T19:44:47Z",
         "fileIds": [
+          "1000074007",
+          "1000074000",
           "1000067610",
           "1000067560",
           "1000067448"
@@ -73,7 +75,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-06-07T13:20:13Z",
-        "fileSize": 106664,
+        "fileSize": 534,
         "modCategory": {
           "categoryId": 17,
           "name": "Modders Resources and Tutorials"
@@ -84,12 +86,13 @@
         "summary": "Unlock the full power of LuaJIT. Fixes GC lagspikes and unlocks the sandbox (optional)",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59245/59245-1780838397-1933092960.png",
         "uid": "429496788845",
-        "updatedAt": "2026-06-25T15:52:19Z",
+        "updatedAt": "2026-11-12T12:38:38Z",
         "fileIds": [
-          "1000065677",
+          "1000073976",
           "1000066174",
           "1000065395",
           "1000065679",
+          "1000065677",
           "1000065676",
           "1000065673",
           "1000065530",
@@ -410,7 +413,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-09-27T02:11:10Z",
-        "fileSize": 1660,
+        "fileSize": 1844,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -421,8 +424,9 @@
         "summary": "Outdoor decorative lanterns, torches and lights only turn on at night",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57510/57510-1758980305-504693264.png",
         "uid": "429496787110",
-        "updatedAt": "2026-07-03T19:04:11Z",
+        "updatedAt": "2026-11-12T17:31:18Z",
         "fileIds": [
+          "1000073993",
           "1000066569",
           "1000062152",
           "1000062151",
@@ -608,7 +612,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-08-06T06:07:03Z",
-        "fileSize": 2226,
+        "fileSize": 2227,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -617,13 +621,14 @@
         "name": "(OpenMW) Crafting Framework",
         "status": "published",
         "summary": "UI Mod with support for external recipes",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57247/57247-1778187489-2094135824.png",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57247/57247-1794336822-198270719.png",
         "uid": "429496786847",
-        "updatedAt": "2026-05-27T07:21:00Z",
+        "updatedAt": "2026-11-10T18:46:21Z",
         "fileIds": [
-          "1000064724",
+          "1000073906",
           "1000064163",
-          "1000055914",
+          "1000073902",
+          "1000064724",
           "1000064243",
           "1000064162",
           "1000063768",
@@ -633,6 +638,7 @@
           "1000056085",
           "1000055959",
           "1000055954",
+          "1000055914",
           "1000055913",
           "1000055825",
           "1000055761",
@@ -803,11 +809,12 @@
         "modId": 57096,
         "name": "(OpenMW 0.49) TakeAll Hotkey",
         "status": "published",
-        "summary": "take all. Kinda obsolete now that quickloot exists, but it can also loot opened books",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57096/57096-1751877955-1583061932.png",
+        "summary": "Tired of manually pressing the \"Take all\" button? no more",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57096/57096-1794578470-715675714.png",
         "uid": "429496786696",
-        "updatedAt": "2025-07-08T05:45:55Z",
+        "updatedAt": "2026-11-13T13:49:53Z",
         "fileIds": [
+          "1000074039",
           "1000055048",
           "1000055019"
         ]
@@ -834,7 +841,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-07-04T00:24:26Z",
-        "fileSize": 6089,
+        "fileSize": 6090,
         "modCategory": {
           "categoryId": 33,
           "name": "Magic"
@@ -845,8 +852,9 @@
         "summary": "Makes filled soulgems have very little value. Includes visually filled soulgems",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57073/57073-1757084501-899133266.png",
         "uid": "429496786673",
-        "updatedAt": "2025-09-05T16:24:38Z",
+        "updatedAt": "2026-11-12T17:59:57Z",
         "fileIds": [
+          "1000073997",
           "1000056612",
           "1000056611",
           "1000054948",
@@ -856,7 +864,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-07-03T00:28:01Z",
-        "fileSize": 176,
+        "fileSize": 175,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -867,8 +875,9 @@
         "summary": "Learn how to enchant an item's effects, re-enchant any item, level up by disenchanting",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57068/57068-1751631039-169908554.png",
         "uid": "429496786668",
-        "updatedAt": "2026-05-06T13:54:54Z",
+        "updatedAt": "2026-11-12T16:55:13Z",
         "fileIds": [
+          "1000073986",
           "1000063704",
           "1000063585",
           "1000063557",
@@ -1224,7 +1233,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-07-10T15:45:10Z",
-        "fileSize": 247,
+        "fileSize": 1655,
         "modCategory": {
           "categoryId": 24,
           "name": "User Interface"
@@ -1235,11 +1244,15 @@
         "summary": "Take stuff without opening the container",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54950/54950-1720626222-2104346050.png",
         "uid": "429496784550",
-        "updatedAt": "2026-07-27T02:40:45Z",
+        "updatedAt": "2026-11-13T13:43:38Z",
         "fileIds": [
-          "1000067613",
+          "1000074038",
           "1000067378",
           "1000051340",
+          "1000074036",
+          "1000074006",
+          "1000073998",
+          "1000067613",
           "1000067561",
           "1000067404",
           "1000067380",

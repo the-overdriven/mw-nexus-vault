@@ -1,12 +1,35 @@
 {
-  "checkedAt": "2026-11-09T00:39:35.692Z",
+  "checkedAt": "2026-11-14T21:34:02.581Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 45
+        "100": 46
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-13T20:45:20Z",
+        "fileSize": 18118,
+        "modCategory": {
+          "categoryId": 9,
+          "name": "Models and Textures"
+        },
+        "modId": 60932,
+        "name": "Devilish Cold West Gash (OpenMW)",
+        "status": "published",
+        "summary": "Transforms the West Gash region into a more northern, cold landscape with animated spruce trees and large mushrooms fitting for its northern location.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60932/60932-1794595308-1323466361.png",
+        "uid": "429496790532",
+        "updatedAt": "2026-11-14T16:01:53Z",
+        "fileIds": [
+          "1000074105",
+          "1000074106",
+          "1000074088",
+          "1000074064",
+          "1000074059"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-11-08T21:49:42Z",
@@ -1054,6 +1077,6 @@
         "updatedAt": "2023-06-25T15:50:17Z"
       }
     ],
-    "totalCount": 45
+    "totalCount": 46
   }
 }

@@ -1,14 +1,34 @@
 {
-  "checkedAt": "2026-11-09T10:10:14.813Z",
+  "checkedAt": "2026-11-14T21:40:14.141Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 66,
-        "1704": 3,
+        "100": 67,
+        "1704": 6,
         "2298": 3
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-13T18:35:14Z",
+        "fileSize": 4186,
+        "modCategory": {
+          "categoryId": 9,
+          "name": "Models and Textures"
+        },
+        "modId": 60922,
+        "name": "Fishy Fashion - Slaughterfish - Aendemika of Vvardenfell",
+        "status": "published",
+        "summary": "It retextures fish.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60922/60922-1794594144-1776704592.jpg",
+        "uid": "429496790522",
+        "updatedAt": "2026-11-13T18:35:14Z",
+        "fileIds": [
+          "1000074053",
+          "1000074054"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-11-08T06:46:03Z",
@@ -40,12 +60,13 @@
         "modId": 60878,
         "name": "Atlas Additions - Creatures",
         "status": "published",
-        "summary": "This mod optimizes and atlases the creatures! For now, only the reptiles - models of the guars (all 3), alit, kagouti and cliffracer. Fight the drawcalls! Not an official Project Atlas Addon.",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60878/60878-1794049114-1459928766.gif",
+        "summary": "This mod optimizes and atlases the creatures! For now: the reptiles - guars, alit, kagouti and cliffracer - and the fish - slaughterfish and small slaughterfish. Fight the drawcalls! Not an official Project Atlas Addon.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60878/60878-1794594356-504326707.gif",
         "uid": "429496790478",
-        "updatedAt": "2026-11-07T11:15:31Z",
+        "updatedAt": "2026-11-13T18:32:39Z",
         "fileIds": [
           "1000073753",
+          "1000074055",
           "1000073754"
         ]
       },
@@ -1219,6 +1240,6 @@
         "updatedAt": "2012-05-26T13:57:13Z"
       }
     ],
-    "totalCount": 66
+    "totalCount": 67
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-09T09:52:06.559Z",
+  "checkedAt": "2026-11-14T21:34:13.298Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -21,8 +21,9 @@
         "summary": "A simple mod that rewards you for discovering magic crystals",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60629/60629-1792165989-1259052927.png",
         "uid": "429496790229",
-        "updatedAt": "2026-10-17T11:01:18Z",
+        "updatedAt": "2026-11-09T20:17:44Z",
         "fileIds": [
+          "1000073884",
           "1000072590",
           "1000072537",
           "1000072534"
@@ -97,7 +98,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-09-09T15:43:22Z",
-        "fileSize": 29159,
+        "fileSize": 29208,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -108,8 +109,11 @@
         "summary": "NPCs perform daily chores, like praying in temples, mining in mines, etc. Imagine Animated Morrowind but dynamic",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60161/60161-1788968368-1753018599.png",
         "uid": "429496789761",
-        "updatedAt": "2026-11-07T11:36:59Z",
+        "updatedAt": "2026-11-12T19:14:10Z",
         "fileIds": [
+          "1000074002",
+          "1000073978",
+          "1000073957",
           "1000073755",
           "1000073727",
           "1000073541",
@@ -244,7 +248,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-08-25T18:39:25Z",
-        "fileSize": 2581,
+        "fileSize": 7083,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -255,8 +259,9 @@
         "summary": "Actors now watch your fights, comment on them, and keep their distance (highly configurable)",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59990/59990-1787682983-746379143.png",
         "uid": "429496789590",
-        "updatedAt": "2026-09-19T08:58:44Z",
+        "updatedAt": "2026-11-11T00:48:57Z",
         "fileIds": [
+          "1000073913",
           "1000070762",
           "1000070022",
           "1000069579",
@@ -430,7 +435,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-06-15T13:26:24Z",
-        "fileSize": 1066,
+        "fileSize": 1067,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -441,8 +446,9 @@
         "summary": "NPC hungry and sad. NPC eat food and drink drinks. NPC happy.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59350/59350-1781530106-835642902.png",
         "uid": "429496788950",
-        "updatedAt": "2026-10-18T14:33:33Z",
+        "updatedAt": "2026-11-12T12:54:49Z",
         "fileIds": [
+          "1000073977",
           "1000072676",
           "1000069833",
           "1000068777",
@@ -505,7 +511,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-05-26T22:32:18Z",
-        "fileSize": 1328,
+        "fileSize": 1344,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -516,8 +522,10 @@
         "summary": "Plays animations when picking up items / activating containers, doors or activators. Also during dialogues.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59117/59117-1779834710-1366291765.jpg",
         "uid": "429496788717",
-        "updatedAt": "2026-11-06T20:18:51Z",
+        "updatedAt": "2026-11-10T18:02:00Z",
         "fileIds": [
+          "1000073904",
+          "1000073883",
           "1000073721",
           "1000071721",
           "1000070497",
@@ -527,8 +535,7 @@
           "1000067429",
           "1000067220",
           "1000066599",
-          "1000065692",
-          "1000065550"
+          "1000065692"
         ]
       },
       {
@@ -717,8 +724,9 @@
         "summary": "Gives NPCs a schedule. They either go home or to the nearest safe place at night or during bad weather. During daytime, they can go shopping or visit temples.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58635/58635-1775913943-1382407226.png",
         "uid": "429496788235",
-        "updatedAt": "2026-11-07T11:37:47Z",
+        "updatedAt": "2026-11-11T00:52:12Z",
         "fileIds": [
+          "1000073915",
           "1000073756",
           "1000073728",
           "1000070763",
@@ -754,7 +762,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-03-31T16:30:54Z",
-        "fileSize": 1263,
+        "fileSize": 1264,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -765,10 +773,11 @@
         "summary": "Guards tolerate night loitering no more. You will be escorted to the nearest inn or tavern if a guard finds you suspicious (low disposition or you don't carry a light source in your hand).",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58553/58553-1774974245-1585727584.png",
         "uid": "429496788153",
-        "updatedAt": "2026-11-07T20:31:30Z",
+        "updatedAt": "2026-11-09T21:43:54Z",
         "fileIds": [
-          "1000073787",
+          "1000073888",
           "1000062561",
+          "1000073787",
           "1000071776",
           "1000068785",
           "1000068235",
@@ -801,7 +810,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-03-25T22:43:47Z",
-        "fileSize": 59,
+        "fileSize": 77,
         "modCategory": {
           "categoryId": 24,
           "name": "User Interface"
@@ -812,10 +821,11 @@
         "summary": "Just a simple HUD without extra information. It's pretty, though.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58505/58505-1774546533-958874957.png",
         "uid": "429496788105",
-        "updatedAt": "2026-10-05T17:23:28Z",
+        "updatedAt": "2026-11-14T00:56:45Z",
         "fileIds": [
-          "1000071884",
+          "1000074076",
           "1000071882",
+          "1000071884",
           "1000068179",
           "1000065846",
           "1000064565"
@@ -897,7 +907,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-03-11T18:25:53Z",
-        "fileSize": 43,
+        "fileSize": 6710,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -908,14 +918,12 @@
         "summary": "NPCs can be lured away by you dropping items or shooting arrows. NPCs can pick up your dropped stuff. NPCs can report your illegal goods.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58414/58414-1773253210-69949728.png",
         "uid": "429496788014",
-        "updatedAt": "2026-08-22T18:30:32Z",
+        "updatedAt": "2026-11-11T00:50:42Z",
         "fileIds": [
+          "1000073914",
           "1000068783",
           "1000068267",
-          "1000067625",
-          "1000066833",
-          "1000064393",
-          "1000064028"
+          "1000067625"
         ]
       },
       {
@@ -940,7 +948,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-03-10T09:32:52Z",
-        "fileSize": 57,
+        "fileSize": 405,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -951,8 +959,9 @@
         "summary": "Guards in Morrowind's vaults finally mean business. Trespass without the rank, and you'll have seconds to run before they attack you.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58405/58405-1773135011-606723750.png",
         "uid": "429496788005",
-        "updatedAt": "2026-08-22T21:14:38Z",
+        "updatedAt": "2026-11-14T00:24:17Z",
         "fileIds": [
+          "1000074075",
           "1000068801",
           "1000068237",
           "1000067592",
@@ -1000,7 +1009,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-03-06T12:44:29Z",
-        "fileSize": 2845,
+        "fileSize": 2846,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -1011,8 +1020,9 @@
         "summary": "If you get too close to a thief, there's a chance they'll steal gold, gemstones or valuable jewelry from you. Confront them about your stolen stuff by drawing your blade, and they might attack you or apologise and return it.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58362/58362-1772800912-318348143.png",
         "uid": "429496787962",
-        "updatedAt": "2026-11-01T23:45:03Z",
+        "updatedAt": "2026-11-11T00:45:49Z",
         "fileIds": [
+          "1000073912",
           "1000073506",
           "1000070004",
           "1000069825"
@@ -1139,8 +1149,10 @@
         "summary": "It's a collection of various bugfixes and small mods.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58227/58227-1771107954-1705217364.png",
         "uid": "429496787827",
-        "updatedAt": "2026-10-03T08:49:40Z",
+        "updatedAt": "2026-11-14T01:10:53Z",
         "fileIds": [
+          "1000061318",
+          "1000074080",
           "1000071739",
           "1000069400",
           "1000068829",
@@ -1151,7 +1163,6 @@
           "1000063011",
           "1000062390",
           "1000061883",
-          "1000061318",
           "1000061086",
           "1000067035",
           "1000067034",

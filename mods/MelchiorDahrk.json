@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-09T09:59:38.244Z",
+  "checkedAt": "2026-11-14T21:36:21.615Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -95,7 +95,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-11-23T23:36:09Z",
-        "fileSize": 119561,
+        "fileSize": 125112,
         "modCategory": {
           "categoryId": 13,
           "name": "Quests and Adventures"
@@ -106,10 +106,10 @@
         "summary": "Witness the mythical interplay of death and fate manifest across surreal realms as you follow the path of a doomed individual who is determined to escape their fate.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57831/57831-1763921576-1320180364.png",
         "uid": "429496787431",
-        "updatedAt": "2026-05-09T02:27:23Z",
+        "updatedAt": "2026-11-09T18:10:19Z",
         "fileIds": [
+          "1000073878",
           "1000063823",
-          "1000060115",
           "1000059154",
           "1000058829",
           "1000058657",
@@ -252,7 +252,7 @@
       {
         "adultContent": false,
         "createdAt": "2023-05-29T21:54:21Z",
-        "fileSize": 14131,
+        "fileSize": 14134,
         "modCategory": {
           "categoryId": 24,
           "name": "User Interface"
@@ -263,9 +263,9 @@
         "summary": "This mod makes it so that the class images you see during character creation and when leveling up are specific to your class. No more recycling the vanilla image for custom classes!",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/52980/52980-1685396349-1704378716.png",
         "uid": "429496782580",
-        "updatedAt": "2026-10-16T03:18:57Z",
+        "updatedAt": "2026-11-09T12:19:57Z",
         "fileIds": [
-          "1000072504",
+          "1000073870",
           "1000072400",
           "1000072401"
         ]
@@ -407,8 +407,9 @@
         "summary": "A scientific expedition headed into the Sea of Ghosts has failed to report on their progress. An investigator from the Imperial Navy has been dispatched to locate the White Wave and is looking for a hand. Join his crew to unravel what",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/52301/52301-1675655709-1423519196.jpeg",
         "uid": "429496781901",
-        "updatedAt": "2026-11-06T17:59:51Z",
+        "updatedAt": "2026-11-11T01:24:54Z",
         "fileIds": [
+          "1000073916",
           "1000073716",
           "1000059751",
           "1000054157",

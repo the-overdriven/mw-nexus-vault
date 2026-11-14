@@ -1,13 +1,52 @@
 {
-  "checkedAt": "2026-11-09T09:56:03.115Z",
+  "checkedAt": "2026-11-14T21:35:59.650Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 26,
+        "100": 28,
         "7757": 1
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-13T21:46:21Z",
+        "fileSize": 8,
+        "modCategory": {
+          "categoryId": 36,
+          "name": "Immersion"
+        },
+        "modId": 60933,
+        "name": "Weapon Sheathing Expanded MWSE",
+        "status": "published",
+        "summary": "Включает отображение всего избранного оружия.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60933/60933-1794606160-2102338815.png",
+        "uid": "429496790533",
+        "updatedAt": "2026-11-13T21:46:21Z",
+        "fileIds": [
+          "1000074069"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-10T13:40:55Z",
+        "fileSize": 281,
+        "modCategory": {
+          "categoryId": 24,
+          "name": "User Interface"
+        },
+        "modId": 60910,
+        "name": "OpenHUD Rework - MWSE",
+        "status": "published",
+        "summary": "Переработка адаптации худа.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60910/60910-1794317905-1705461738.png",
+        "uid": "429496790510",
+        "updatedAt": "2026-11-10T13:40:55Z",
+        "fileIds": [
+          "1000073897",
+          "1000073898"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-11-08T05:04:25Z",
@@ -429,6 +468,6 @@
         "updatedAt": "2020-04-08T21:14:29Z"
       }
     ],
-    "totalCount": 26
+    "totalCount": 28
   }
 }

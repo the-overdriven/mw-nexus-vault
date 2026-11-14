@@ -1,12 +1,34 @@
 {
-  "checkedAt": "2026-11-09T10:03:51.844Z",
+  "checkedAt": "2026-11-14T21:38:50.402Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 41
+        "100": 42
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-14T16:59:10Z",
+        "fileSize": 1243990,
+        "modCategory": {
+          "categoryId": 9,
+          "name": "Models and Textures"
+        },
+        "modId": 60875,
+        "name": "SaintJ's Landscapes Remastered V3 - Parallax - PBR - POM",
+        "status": "published",
+        "summary": "Probably my final iteration of Vvardenfell's landscape textures, culmination of about 2 years of work and painstaking attention to detail, I present Landscapes Remastered V3.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60875/60875-1794018167-1430782863.jpg",
+        "uid": "429496790475",
+        "updatedAt": "2026-11-14T17:37:25Z",
+        "fileIds": [
+          "1000074093",
+          "1000074095",
+          "1000074108",
+          "1000074096"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-10-16T22:46:27Z",
@@ -815,6 +837,6 @@
         ]
       }
     ],
-    "totalCount": 41
+    "totalCount": 42
   }
 }
