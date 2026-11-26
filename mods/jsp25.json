@@ -1,12 +1,31 @@
 {
-  "checkedAt": "2026-11-14T21:36:18.227Z",
+  "checkedAt": "2026-11-26T20:51:40.587Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 42
+        "100": 43
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-22T04:04:25Z",
+        "fileSize": 145,
+        "modCategory": {
+          "categoryId": 3,
+          "name": "Dungeons and Locations"
+        },
+        "modId": 61004,
+        "name": "Sha-Adnius Overhaul",
+        "status": "published",
+        "summary": "An overhaul of Sha-Adnius.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61004/61004-1795320152-329632394.png",
+        "uid": "429496790604",
+        "updatedAt": "2026-11-22T04:04:25Z",
+        "fileIds": [
+          "1000074529"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-11-02T06:55:54Z",
@@ -107,7 +126,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-06-14T16:43:16Z",
-        "fileSize": 43,
+        "fileSize": 1244,
         "modCategory": {
           "categoryId": 3,
           "name": "Dungeons and Locations"
@@ -118,9 +137,9 @@
         "summary": "An overhaul of Piran.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59346/59346-1781454661-1171517784.png",
         "uid": "429496788946",
-        "updatedAt": "2026-06-14T16:43:16Z",
+        "updatedAt": "2026-11-16T22:51:34Z",
         "fileIds": [
-          "1000065727"
+          "1000074240"
         ]
       },
       {
@@ -846,6 +865,6 @@
         ]
       }
     ],
-    "totalCount": 42
+    "totalCount": 43
   }
 }

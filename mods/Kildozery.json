@@ -1,14 +1,35 @@
 {
-  "checkedAt": "2026-11-14T21:36:19.078Z",
+  "checkedAt": "2026-11-26T20:51:59.047Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 39,
+        "100": 40,
         "130": 2,
         "6332": 3
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-15T22:29:49Z",
+        "fileSize": 50636,
+        "modCategory": {
+          "categoryId": 10,
+          "name": "New Lands"
+        },
+        "modId": 60596,
+        "name": "Vzoltef's Rest and the Lost Aberchirder",
+        "status": "published",
+        "summary": "A lost expedition. An island of ancient myth, rediscovered. A brand new landmass and a desperate adventure awaits!",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60596/60596-1794779522-210642797.png",
+        "uid": "429496790196",
+        "updatedAt": "2026-11-21T22:25:39Z",
+        "fileIds": [
+          "1000074521",
+          "1000074385",
+          "1000074184"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-05-24T13:31:03Z",
@@ -922,6 +943,6 @@
         ]
       }
     ],
-    "totalCount": 39
+    "totalCount": 40
   }
 }

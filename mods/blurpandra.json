@@ -1,12 +1,32 @@
 {
-  "checkedAt": "2026-11-14T21:33:12.788Z",
+  "checkedAt": "2026-11-26T20:46:57.585Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 23
+        "100": 24
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-17T05:11:55Z",
+        "fileSize": 2716,
+        "modCategory": {
+          "categoryId": 18,
+          "name": "Bug Fixes"
+        },
+        "modId": 60967,
+        "name": "Reset Service Providers",
+        "status": "published",
+        "summary": "No more lost Silt Strider providers!",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60967/60967-1794893703-1745969384.png",
+        "uid": "429496790567",
+        "updatedAt": "2026-11-17T05:34:21Z",
+        "fileIds": [
+          "1000074265",
+          "1000074264"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-09-22T05:55:09Z",
@@ -271,7 +291,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-01-24T18:28:50Z",
-        "fileSize": 341,
+        "fileSize": 343,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -282,8 +302,9 @@
         "summary": "(OpenMW) Limit merchant Barter Gold based on your Mercantile Skill. You can now be poor in Morrowind.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58126/58126-1769290702-1142721844.png",
         "uid": "429496787726",
-        "updatedAt": "2026-01-24T19:44:14Z",
+        "updatedAt": "2026-11-17T03:23:31Z",
         "fileIds": [
+          "1000074257",
           "1000060218",
           "1000060217"
         ]
@@ -569,6 +590,6 @@
         ]
       }
     ],
-    "totalCount": 23
+    "totalCount": 24
   }
 }

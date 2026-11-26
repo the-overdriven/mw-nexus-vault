@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-14T21:34:12.598Z",
+  "checkedAt": "2026-11-26T20:49:05.911Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -296,7 +296,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-04-23T14:11:49Z",
-        "fileSize": 54021,
+        "fileSize": 236685,
         "modCategory": {
           "categoryId": 9,
           "name": "Models and Textures"
@@ -305,14 +305,17 @@
         "name": "Dwemer Architecture Reimagined",
         "status": "published",
         "summary": "A 2k Dwemer texture replacement, now with PBR.",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56398/56398-1745415786-784614609.png",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56398/56398-1745416155-810961985.png",
         "uid": "429496785998",
-        "updatedAt": "2026-10-11T16:12:42Z",
+        "updatedAt": "2026-11-16T17:16:19Z",
         "fileIds": [
-          "1000058551",
+          "1000074146",
+          "1000074216",
+          "1000074148",
+          "1000074147",
           "1000072228",
           "1000058554",
-          "1000058553",
+          "1000058551",
           "1000052126",
           "1000052081",
           "1000052073",

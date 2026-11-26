@@ -1,12 +1,31 @@
 {
-  "checkedAt": "2026-11-14T21:36:19.662Z",
+  "checkedAt": "2026-11-26T20:52:08.447Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 12
+        "100": 13
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-15T23:19:10Z",
+        "fileSize": 151198,
+        "modCategory": {
+          "categoryId": 3,
+          "name": "Dungeons and Locations"
+        },
+        "modId": 60948,
+        "name": "Expanded Puzzles In Canal - EPIC",
+        "status": "published",
+        "summary": "An E.P.I.C. way to play the puzzle canal - now with actual puzzles!",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60948/60948-1794784217-766522312.png",
+        "uid": "429496790548",
+        "updatedAt": "2026-11-15T23:19:10Z",
+        "fileIds": [
+          "1000074191"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2025-08-04T05:52:58Z",
@@ -212,6 +231,6 @@
         "updatedAt": "2019-07-05T02:18:33Z"
       }
     ],
-    "totalCount": 12
+    "totalCount": 13
   }
 }

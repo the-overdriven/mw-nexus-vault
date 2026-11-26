@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-14T21:39:37.771Z",
+  "checkedAt": "2026-11-26T20:57:02.191Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -210,7 +210,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-04-25T23:35:14Z",
-        "fileSize": 118,
+        "fileSize": 234,
         "modCategory": {
           "categoryId": 21,
           "name": "Animations"
@@ -218,11 +218,14 @@
         "modId": 54500,
         "name": "Flight Animated for OpenMW",
         "status": "published",
-        "summary": "UPDATE: Vertical movement using Jump and Sneak. Why Walk when you can Fly? A more suitable flying animation for when you're levitating in Morrowind.",
+        "summary": "UPDATE: Added beast race specific flight animations. Why Walk when you can Fly? A more suitable flying animation for when you're levitating in Morrowind.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54500/54500-1714083847-125406856.png",
         "uid": "429496784100",
-        "updatedAt": "2026-11-13T23:13:21Z",
+        "updatedAt": "2026-11-22T22:38:45Z",
         "fileIds": [
+          "1000074574",
+          "1000074239",
+          "1000074178",
           "1000074072",
           "1000055952",
           "1000046800"

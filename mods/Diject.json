@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-14T21:34:11.717Z",
+  "checkedAt": "2026-11-26T20:48:38.729Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -10,7 +10,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-03-03T17:51:10Z",
-        "fileSize": 38,
+        "fileSize": 47,
         "modCategory": {
           "categoryId": 24,
           "name": "User Interface"
@@ -21,8 +21,9 @@
         "summary": "An addon for the Advanced World Map mod that displays objects from 'detect' spells.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58324/58324-1772558538-1588145405.png",
         "uid": "429496787924",
-        "updatedAt": "2026-10-04T14:00:26Z",
+        "updatedAt": "2026-11-19T18:21:27Z",
         "fileIds": [
+          "1000074412",
           "1000071822",
           "1000067596",
           "1000061259"
@@ -31,7 +32,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-12-06T11:29:36Z",
-        "fileSize": 41458,
+        "fileSize": 43666,
         "modCategory": {
           "categoryId": 24,
           "name": "User Interface"
@@ -42,9 +43,9 @@
         "summary": "In-game interactive world and local map with search, notes, fast travel, and more.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57881/57881-1781715663-216418370.png",
         "uid": "429496787481",
-        "updatedAt": "2026-10-20T17:46:40Z",
+        "updatedAt": "2026-11-22T14:51:09Z",
         "fileIds": [
-          "1000072804",
+          "1000074551",
           "1000070279",
           "1000070277",
           "1000063013",
@@ -54,6 +55,8 @@
           "1000071659",
           "1000068759",
           "1000068758",
+          "1000074413",
+          "1000072804",
           "1000072241",
           "1000071823",
           "1000071658",
@@ -98,16 +101,18 @@
         "summary": "Adds a new journal menu with detailed quest information (entries, dialogues, actions), plus optional quest markers that work with any quest mod.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57285/57285-1755018136-1399655819.png",
         "uid": "429496786885",
-        "updatedAt": "2026-10-20T19:18:04Z",
+        "updatedAt": "2026-11-16T18:26:40Z",
         "fileIds": [
-          "1000072809",
-          "1000072805",
+          "1000074221",
+          "1000074220",
           "1000071820",
           "1000063837",
           "1000071818",
           "1000071817",
           "1000071816",
           "1000069149",
+          "1000072809",
+          "1000072805",
           "1000071819",
           "1000071815",
           "1000070364",

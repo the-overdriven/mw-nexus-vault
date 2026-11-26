@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-14T21:38:39.561Z",
+  "checkedAt": "2026-11-26T20:54:10.061Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -543,7 +543,7 @@
       {
         "adultContent": false,
         "createdAt": "2023-01-28T17:24:24Z",
-        "fileSize": 9315,
+        "fileSize": 9990,
         "modCategory": {
           "categoryId": 29,
           "name": "Overhauls"
@@ -554,13 +554,14 @@
         "summary": "Overhaul the Hall of Justice in Old Ebonheart",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/52224/52224-1674922987-1206353035.png",
         "uid": "429496781824",
-        "updatedAt": "2025-03-01T14:56:26Z",
+        "updatedAt": "2026-11-18T22:44:30Z",
         "fileIds": [
-          "1000043681",
+          "1000074386",
           "1000050845",
-          "1000034864",
+          "1000043681",
           "1000041841",
-          "1000035309"
+          "1000035309",
+          "1000034864"
         ]
       },
       {

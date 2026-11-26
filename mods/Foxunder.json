@@ -1,12 +1,54 @@
 {
-  "checkedAt": "2026-11-14T21:34:13.298Z",
+  "checkedAt": "2026-11-26T20:49:15.652Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 49
+        "100": 51
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-21T21:19:11Z",
+        "fileSize": 2,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61001,
+        "name": "(OpenMW) Simple Torches Boost",
+        "status": "published",
+        "summary": "My take on this infamous Morrowind issue",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61001/61001-1795295794-1615601342.png",
+        "uid": "429496790601",
+        "updatedAt": "2026-11-22T09:53:37Z",
+        "fileIds": [
+          "1000074538",
+          "1000074522",
+          "1000074516"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-16T00:37:08Z",
+        "fileSize": 822,
+        "modCategory": {
+          "categoryId": 21,
+          "name": "Animations"
+        },
+        "modId": 60953,
+        "name": "(OpenMW) Animated Levitation",
+        "status": "published",
+        "summary": "Adds a new animation for levitation. Made by fallchildren, reworked for OpenMW 0.52",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60953/60953-1794785909-586128165.png",
+        "uid": "429496790553",
+        "updatedAt": "2026-11-20T15:10:06Z",
+        "fileIds": [
+          "1000074454",
+          "1000074215",
+          "1000074193"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-10-16T15:54:57Z",
@@ -408,7 +450,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-07-20T12:29:44Z",
-        "fileSize": 2822980,
+        "fileSize": 2810510,
         "modCategory": {
           "categoryId": 25,
           "name": "Audio"
@@ -419,10 +461,11 @@
         "summary": "Covers voice lines that are not added by Kezyma's Voices of Vvardenfell.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59648/59648-1784549222-2056167161.png",
         "uid": "429496789248",
-        "updatedAt": "2026-09-24T18:00:27Z",
+        "updatedAt": "2026-11-19T22:52:51Z",
         "fileIds": [
-          "1000069712",
           "1000069707",
+          "1000069712",
+          "1000074427",
           "1000071127",
           "1000069760",
           "1000068471",
@@ -463,7 +506,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-06-14T16:33:59Z",
-        "fileSize": 300,
+        "fileSize": 359,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -474,8 +517,9 @@
         "summary": "Caius has a skooma problem and it shows.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59345/59345-1781454000-237094611.png",
         "uid": "429496788945",
-        "updatedAt": "2026-06-14T21:37:40Z",
+        "updatedAt": "2026-11-25T02:10:04Z",
         "fileIds": [
+          "1000074650",
           "1000065747",
           "1000065726"
         ]
@@ -511,7 +555,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-05-26T22:32:18Z",
-        "fileSize": 1344,
+        "fileSize": 1378,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -522,8 +566,11 @@
         "summary": "Plays animations when picking up items / activating containers, doors or activators. Also during dialogues.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59117/59117-1779834710-1366291765.jpg",
         "uid": "429496788717",
-        "updatedAt": "2026-11-10T18:02:00Z",
+        "updatedAt": "2026-11-23T18:41:30Z",
         "fileIds": [
+          "1000074590",
+          "1000074157",
+          "1000074133",
           "1000073904",
           "1000073883",
           "1000073721",
@@ -577,8 +624,9 @@
         "summary": "Now you can tame beasts to serve you and pet them. They even level up along with you!",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59054/59054-1779491224-1866703170.png",
         "uid": "429496788654",
-        "updatedAt": "2026-08-24T17:38:28Z",
+        "updatedAt": "2026-11-24T21:18:48Z",
         "fileIds": [
+          "1000074639",
           "1000068995",
           "1000068811",
           "1000067952",
@@ -592,7 +640,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-05-14T10:57:24Z",
-        "fileSize": 211,
+        "fileSize": 347,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -603,8 +651,9 @@
         "summary": "Stepping on Dunmeri ashpits has consequences.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58985/58985-1778756070-1112304311.png",
         "uid": "429496788585",
-        "updatedAt": "2026-08-22T21:27:23Z",
+        "updatedAt": "2026-11-21T09:45:40Z",
         "fileIds": [
+          "1000074490",
           "1000068802",
           "1000066471",
           "1000065578"
@@ -624,8 +673,9 @@
         "summary": "Show the world your true colours. Rob everyone.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58942/58942-1778346078-292471991.png",
         "uid": "429496788542",
-        "updatedAt": "2026-05-09T22:31:01Z",
+        "updatedAt": "2026-11-23T19:08:33Z",
         "fileIds": [
+          "1000074593",
           "1000063866",
           "1000063848"
         ]
@@ -633,7 +683,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-05-02T15:07:23Z",
-        "fileSize": 128,
+        "fileSize": 2331,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -644,8 +694,9 @@
         "summary": "Now you can send criminals to prison instead of killing them. Requires Gothic Style Knockout 2.2+.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58850/58850-1777733345-1361313305.png",
         "uid": "429496788450",
-        "updatedAt": "2026-08-08T18:26:05Z",
+        "updatedAt": "2026-11-26T14:49:23Z",
         "fileIds": [
+          "1000074706",
           "1000068205",
           "1000067024",
           "1000063650"
@@ -762,7 +813,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-03-31T16:30:54Z",
-        "fileSize": 1264,
+        "fileSize": 1263,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -773,10 +824,11 @@
         "summary": "Guards tolerate night loitering no more. You will be escorted to the nearest inn or tavern if a guard finds you suspicious (low disposition or you don't carry a light source in your hand).",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58553/58553-1774974245-1585727584.png",
         "uid": "429496788153",
-        "updatedAt": "2026-11-09T21:43:54Z",
+        "updatedAt": "2026-11-21T10:24:21Z",
         "fileIds": [
-          "1000073888",
+          "1000074495",
           "1000062561",
+          "1000073888",
           "1000073787",
           "1000071776",
           "1000068785",
@@ -789,7 +841,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-03-28T09:35:54Z",
-        "fileSize": 36,
+        "fileSize": 1749,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -800,9 +852,11 @@
         "summary": "Now pacifists can bribe thugs to stop or avoid combats. Also, surrender to guards mid-battle, but sheathe your weapon first.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58525/58525-1774690106-615390987.png",
         "uid": "429496788125",
-        "updatedAt": "2026-08-08T18:54:09Z",
+        "updatedAt": "2026-11-24T21:55:02Z",
         "fileIds": [
           "1000068208",
+          "1000074641",
+          "1000074388",
           "1000066612",
           "1000063638"
         ]
@@ -918,9 +972,11 @@
         "summary": "NPCs can be lured away by you dropping items or shooting arrows. NPCs can pick up your dropped stuff. NPCs can report your illegal goods.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58414/58414-1773253210-69949728.png",
         "uid": "429496788014",
-        "updatedAt": "2026-11-11T00:50:42Z",
+        "updatedAt": "2026-11-20T00:07:20Z",
         "fileIds": [
           "1000073914",
+          "1000074429",
+          "1000074387",
           "1000068783",
           "1000068267",
           "1000067625"
@@ -1031,7 +1087,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-03-05T17:57:48Z",
-        "fileSize": 6,
+        "fileSize": 5,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -1042,8 +1098,9 @@
         "summary": "A broken enchanted item will spawn a hostile Daedra, like in Daggerfall. But if you're skilled enough, you can tame it.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58356/58356-1772733208-1432766249.png",
         "uid": "429496787956",
-        "updatedAt": "2026-09-21T17:19:51Z",
+        "updatedAt": "2026-11-21T10:03:33Z",
         "fileIds": [
+          "1000074492",
           "1000070906",
           "1000063692",
           "1000063430"
@@ -1096,7 +1153,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-03-03T17:09:57Z",
-        "fileSize": 5,
+        "fileSize": 7,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -1104,12 +1161,15 @@
         "modId": 58335,
         "name": "(OpenMW) Illegal Necromancy",
         "status": "published",
-        "summary": "Casting Necromancy spells is now illegal. Citizens can also report you if they see your undead summons. Applies to the player.",
+        "summary": "Casting Necromancy spells is now illegal. Citizens can also report you if they see your undead summons. Applies to the player. Optional Daedra ban.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58335/58335-1772557589-1206961088.png",
         "uid": "429496787935",
-        "updatedAt": "2026-08-18T18:34:31Z",
+        "updatedAt": "2026-11-23T22:47:23Z",
         "fileIds": [
           "1000068572",
+          "1000074603",
+          "1000074474",
+          "1000074470",
           "1000068232",
           "1000063985",
           "1000062557",
@@ -1149,9 +1209,10 @@
         "summary": "It's a collection of various bugfixes and small mods.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58227/58227-1771107954-1705217364.png",
         "uid": "429496787827",
-        "updatedAt": "2026-11-14T01:10:53Z",
+        "updatedAt": "2026-11-26T20:43:35Z",
         "fileIds": [
           "1000061318",
+          "1000074724",
           "1000074080",
           "1000071739",
           "1000069400",
@@ -1161,9 +1222,9 @@
           "1000063135",
           "1000063134",
           "1000063011",
-          "1000062390",
           "1000061883",
           "1000061086",
+          "1000074662",
           "1000067035",
           "1000067034",
           "1000067033",
@@ -1193,6 +1254,6 @@
         ]
       }
     ],
-    "totalCount": 49
+    "totalCount": 51
   }
 }

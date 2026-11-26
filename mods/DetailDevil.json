@@ -1,16 +1,42 @@
 {
-  "checkedAt": "2026-11-14T21:34:02.581Z",
+  "checkedAt": "2026-11-26T20:48:02.329Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 46
+        "100": 47
       }
     },
     "nodes": [
       {
         "adultContent": false,
+        "createdAt": "2026-11-21T00:21:34Z",
+        "fileSize": 5,
+        "modCategory": {
+          "categoryId": 36,
+          "name": "Immersion"
+        },
+        "modId": 60991,
+        "name": "Devilish Lights Out (OpenMW)",
+        "status": "published",
+        "summary": "This mod extinguishes lights in unoccupied interiors, leaving tombs, caves, and empty homes in darkness. Relight them using a torch, candle, or fire spell.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60991/60991-1795372865-1284592330.png",
+        "uid": "429496790591",
+        "updatedAt": "2026-11-23T21:06:27Z",
+        "fileIds": [
+          "1000074599",
+          "1000074585",
+          "1000074573",
+          "1000074560",
+          "1000074553",
+          "1000074503",
+          "1000074498",
+          "1000074475"
+        ]
+      },
+      {
+        "adultContent": false,
         "createdAt": "2026-11-13T20:45:20Z",
-        "fileSize": 18118,
+        "fileSize": 29395,
         "modCategory": {
           "categoryId": 9,
           "name": "Models and Textures"
@@ -21,10 +47,16 @@
         "summary": "Transforms the West Gash region into a more northern, cold landscape with animated spruce trees and large mushrooms fitting for its northern location.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60932/60932-1794595308-1323466361.png",
         "uid": "429496790532",
-        "updatedAt": "2026-11-14T16:01:53Z",
+        "updatedAt": "2026-11-21T18:56:27Z",
         "fileIds": [
-          "1000074105",
+          "1000074510",
+          "1000074511",
+          "1000074460",
+          "1000074457",
+          "1000074371",
+          "1000074370",
           "1000074106",
+          "1000074105",
           "1000074088",
           "1000074064",
           "1000074059"
@@ -33,19 +65,23 @@
       {
         "adultContent": false,
         "createdAt": "2026-11-08T21:49:42Z",
-        "fileSize": 4717,
+        "fileSize": 12266,
         "modCategory": {
           "categoryId": 9,
           "name": "Models and Textures"
         },
         "modId": 60902,
-        "name": "Devilish Tundra Grazelands",
+        "name": "Devilish Tundra Grazelands (OpenMW)",
         "status": "published",
         "summary": "A re-interpretation of the Grazelands region into a tundra region using landscape textures and groundcover.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60902/60902-1794173529-710843240.png",
         "uid": "429496790502",
-        "updatedAt": "2026-11-08T21:49:42Z",
+        "updatedAt": "2026-11-21T20:00:58Z",
         "fileIds": [
+          "1000074515",
+          "1000074418",
+          "1000074233",
+          "1000074181",
           "1000073841"
         ]
       },
@@ -111,7 +147,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-09-27T00:26:20Z",
-        "fileSize": 4438,
+        "fileSize": 4444,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -122,9 +158,10 @@
         "summary": "A snow shader mod that gradually covers the ground and objects with a textured layer of snow. It also adds optional visible breath clouds to the player and NPCs in cold weather (optional).",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60380/60380-1790467704-142720474.png",
         "uid": "429496789980",
-        "updatedAt": "2026-10-15T20:29:11Z",
+        "updatedAt": "2026-11-17T21:24:50Z",
         "fileIds": [
-          "1000072490",
+          "1000074302",
+          "1000074241",
           "1000071762",
           "1000071704",
           "1000071418",
@@ -1077,6 +1114,6 @@
         "updatedAt": "2023-06-25T15:50:17Z"
       }
     ],
-    "totalCount": 46
+    "totalCount": 47
   }
 }

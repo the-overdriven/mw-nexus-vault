@@ -1,9 +1,10 @@
 {
-  "checkedAt": "2026-11-14T21:40:14.141Z",
+  "checkedAt": "2026-11-26T20:57:47.744Z",
   "mods": {
     "facetsData": {
       "gameId": {
         "100": 67,
+        "773": 1,
         "1704": 6,
         "2298": 3
       }
@@ -1232,12 +1233,17 @@
           "name": "Models and Textures"
         },
         "modId": 42138,
-        "name": "New Gondolier Helm",
+        "name": "Gondoliers Glory - Gondolier Helm Replacer",
         "status": "published",
-        "summary": "This mod replace vanilla mesh and bug texture of the gondolier helm to the new one, with 4 texture variants.",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/42138-1-1338042002.jpg",
+        "summary": "This mod replaces vanilla mesh and texture of the gondolier helm to the new one, with 5 texture variants.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/42138/42138-1795180397-1463826833.jpg",
         "uid": "429496771738",
-        "updatedAt": "2012-05-26T13:57:13Z"
+        "updatedAt": "2026-11-20T13:18:28Z",
+        "fileIds": [
+          "1000074450",
+          "1000074451",
+          "90377"
+        ]
       }
     ],
     "totalCount": 67

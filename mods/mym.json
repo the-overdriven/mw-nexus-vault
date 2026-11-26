@@ -1,16 +1,35 @@
 {
-  "checkedAt": "2026-11-14T21:36:49.072Z",
+  "checkedAt": "2026-11-26T20:52:28.916Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 10
+        "100": 11
       }
     },
     "nodes": [
       {
         "adultContent": false,
+        "createdAt": "2026-11-23T10:48:55Z",
+        "fileSize": 756,
+        "modCategory": {
+          "categoryId": 15,
+          "name": "Utilities"
+        },
+        "modId": 61017,
+        "name": "md2nexus - mym Edit",
+        "status": "published",
+        "summary": "This is a command-line tool for converting single files or directories of files from Markdown to valid Nexusmods bbcode. The Nexus bbcode editors are hell to use if you're writing any complex documentation.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61017/61017-1795429561-137373264.png",
+        "uid": "429496790617",
+        "updatedAt": "2026-11-23T10:48:55Z",
+        "fileIds": [
+          "1000074583"
+        ]
+      },
+      {
+        "adultContent": false,
         "createdAt": "2026-11-12T15:45:21Z",
-        "fileSize": 69,
+        "fileSize": 70,
         "modCategory": {
           "categoryId": 23,
           "name": "Companions"
@@ -21,8 +40,9 @@
         "summary": "Release the creature in a filled soul gem to fight at your side for a while. Enchant sets your chance and how long it stays, but a strong-willed or high-level creature may turn against you, all the more when you command others. Each one",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60923/60923-1794497832-528594428.png",
         "uid": "429496790523",
-        "updatedAt": "2026-11-14T13:29:32Z",
+        "updatedAt": "2026-11-18T16:43:27Z",
         "fileIds": [
+          "1000074364",
           "1000074094",
           "1000073981"
         ]
@@ -30,7 +50,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-04-01T10:16:01Z",
-        "fileSize": 159,
+        "fileSize": 161,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -41,8 +61,9 @@
         "summary": "This mod attempts to rebalance the magic system in Morrowind. This includes spell effects, stock spells, enchantments and potions.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58560/58560-1775037720-1305163994.png",
         "uid": "429496788160",
-        "updatedAt": "2026-11-12T14:00:15Z",
+        "updatedAt": "2026-11-18T16:32:14Z",
         "fileIds": [
+          "1000074358",
           "1000073980",
           "1000073967",
           "1000071643",
@@ -63,7 +84,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-02-19T19:38:59Z",
-        "fileSize": 24,
+        "fileSize": 26,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -74,8 +95,9 @@
         "summary": "SBMR dynamically makes all actors (player, creatures, NPCs) slowly regenerate their magicka based on their state: Willpower, intelligence, magicka, fatigue, encumbrance, movement, and specific magic effects.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58254/58254-1771863286-1705235183.png",
         "uid": "429496787854",
-        "updatedAt": "2026-10-08T10:32:11Z",
+        "updatedAt": "2026-11-18T16:38:27Z",
         "fileIds": [
+          "1000074362",
           "1000072013",
           "1000071778",
           "1000071598",
@@ -95,7 +117,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-11-19T16:06:45Z",
-        "fileSize": 94,
+        "fileSize": 106,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -106,8 +128,9 @@
         "summary": "This mod overhauls skill progression by dynamically scaling growth speed based on skill level and usage.It also introduces features like skill uncapping, automatic decay, training caps and dynamic durations, and much more.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57802/57802-1763980992-1326980083.png",
         "uid": "429496787402",
-        "updatedAt": "2026-11-03T09:25:24Z",
+        "updatedAt": "2026-11-18T16:40:32Z",
         "fileIds": [
+          "1000074363",
           "1000073569",
           "1000073534",
           "1000072738",
@@ -202,7 +225,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-11-19T16:06:42Z",
-        "fileSize": 269,
+        "fileSize": 278,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -213,8 +236,11 @@
         "summary": "A leveling mod where your attributes grow automatically as your skills increase.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57801/57801-1763569834-1201781332.png",
         "uid": "429496787401",
-        "updatedAt": "2026-11-04T10:56:24Z",
+        "updatedAt": "2026-11-20T14:16:04Z",
         "fileIds": [
+          "1000074453",
+          "1000074359",
+          "1000074156",
           "1000073608",
           "1000072835",
           "1000072797",
@@ -269,7 +295,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-02-14T10:18:39Z",
-        "fileSize": 602,
+        "fileSize": 603,
         "modCategory": {
           "categoryId": 16,
           "name": "Weapons and Armour"
@@ -280,8 +306,9 @@
         "summary": "Fresh Loot dynamically improves random weapons, armors and clothing, by altering their properties or adding enchantments, and fills random empty soul gems with creature souls. Loots get more exciting and enemies more challenging.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56005/56005-1785225172-1276238880.png",
         "uid": "429496785605",
-        "updatedAt": "2026-11-09T18:08:03Z",
+        "updatedAt": "2026-11-18T16:26:37Z",
         "fileIds": [
+          "1000074355",
           "1000073877",
           "1000073862",
           "1000072836",
@@ -369,7 +396,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-12-07T07:47:50Z",
-        "fileSize": 46,
+        "fileSize": 47,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -380,8 +407,9 @@
         "summary": "HBFS is a mod that allows you to change Morrowind's difficulty by various simple means.It is done dynamically for all vanilla or added actors (NPCs or creatures).Settings are provided to adjust the mod to your taste, including player level",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/55542/55542-1733555946-1067346782.png",
         "uid": "429496785142",
-        "updatedAt": "2026-11-06T12:00:13Z",
+        "updatedAt": "2026-11-18T16:29:11Z",
         "fileIds": [
+          "1000074356",
           "1000073709",
           "1000071037",
           "1000070019",
@@ -453,7 +481,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-10-01T16:03:47Z",
-        "fileSize": 67,
+        "fileSize": 82,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -464,8 +492,11 @@
         "summary": "NPCs and creatures now have means to heal themselves and their partners.This is done dynamically for any vanilla or added actor, if they meet specific criteria.Works with combat teams and with followers.Fair Care increases most fights",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/55293/55293-1727798293-1265411053.png",
         "uid": "429496784893",
-        "updatedAt": "2026-11-02T14:40:03Z",
+        "updatedAt": "2026-11-24T16:09:03Z",
         "fileIds": [
+          "1000074630",
+          "1000074626",
+          "1000074353",
           "1000073531",
           "1000072740",
           "1000071962",
@@ -549,7 +580,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-07-15T12:20:55Z",
-        "fileSize": 17,
+        "fileSize": 80,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -560,8 +591,9 @@
         "summary": "Actors with melee attacks will now try to hide themselves if their enemies attack them from a position they cannot reach.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54976/54976-1721043142-824690318.jpeg",
         "uid": "429496784576",
-        "updatedAt": "2026-09-09T13:50:37Z",
+        "updatedAt": "2026-11-18T16:14:03Z",
         "fileIds": [
+          "1000074351",
           "1000070013",
           "1000069942",
           "1000067873",
@@ -585,7 +617,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-03-20T11:14:32Z",
-        "fileSize": 51,
+        "fileSize": 52,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -596,8 +628,10 @@
         "summary": "Fight Morrowind's broken economy by dynamically altering the difficulty to barter, haggle, and persuade with merchants. It works with any vanilla or added merchant, and it does not alter NPCs' training skills. Settings offer ways to prevent",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54337/54337-1715173471-1846363173.png",
         "uid": "429496783937",
-        "updatedAt": "2026-11-13T12:49:40Z",
+        "updatedAt": "2026-11-23T16:08:04Z",
         "fileIds": [
+          "1000074586",
+          "1000074354",
           "1000074035",
           "1000073876",
           "1000073874",
@@ -652,6 +686,6 @@
         ]
       }
     ],
-    "totalCount": 10
+    "totalCount": 11
   }
 }

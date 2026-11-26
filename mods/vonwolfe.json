@@ -1,12 +1,31 @@
 {
-  "checkedAt": "2026-11-14T21:40:41.774Z",
+  "checkedAt": "2026-11-26T20:58:05.972Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 43
+        "100": 44
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-18T11:23:27Z",
+        "fileSize": 39362,
+        "modCategory": {
+          "categoryId": 13,
+          "name": "Quests and Adventures"
+        },
+        "modId": 60978,
+        "name": "Savior of Taris",
+        "status": "published",
+        "summary": "Reworks Starwind's final questline using the Rakghoul assault from Champion of Taris.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60978/60978-1795000923-943186309.png",
+        "uid": "429496790578",
+        "updatedAt": "2026-11-18T11:23:27Z",
+        "fileIds": [
+          "1000074343"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-10-06T21:37:09Z",
@@ -941,6 +960,6 @@
         "updatedAt": "2020-04-11T11:26:10Z"
       }
     ],
-    "totalCount": 43
+    "totalCount": 44
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-14T21:38:50.056Z",
+  "checkedAt": "2026-11-26T20:54:20.417Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -50,7 +50,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-07-23T21:18:17Z",
-        "fileSize": 5,
+        "fileSize": 250,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -61,9 +61,9 @@
         "summary": "View distance manager implemented in OpenMW-Lua to maximize framerate *and* viewing distance whenever possible.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59668/59668-1784839464-1263364251.png",
         "uid": "429496789268",
-        "updatedAt": "2026-07-26T00:32:19Z",
+        "updatedAt": "2026-11-15T01:18:25Z",
         "fileIds": [
-          "1000067558"
+          "1000074126"
         ]
       },
       {
@@ -232,7 +232,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-04-01T04:49:54Z",
-        "fileSize": 283,
+        "fileSize": 1025,
         "modCategory": {
           "categoryId": 15,
           "name": "Utilities"
@@ -243,14 +243,14 @@
         "summary": "Ultra-high performance LuaJIT with extensions for OpenMW, TES3MP, MWSE, and DreamWeave. Optionally unsandboxed variant for UNLIMITED POWAH.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58557/58557-1781589287-1952900672.png",
         "uid": "429496788157",
-        "updatedAt": "2026-08-13T08:30:55Z",
+        "updatedAt": "2026-11-15T01:25:58Z",
         "fileIds": [
-          "1000068343",
-          "1000068342",
-          "1000068341",
-          "1000068340",
-          "1000068339",
-          "1000068338"
+          "1000074127",
+          "1000074132",
+          "1000074131",
+          "1000074130",
+          "1000074129",
+          "1000074128"
         ]
       },
       {
@@ -347,7 +347,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-08-12T11:57:35Z",
-        "fileSize": 7,
+        "fileSize": 2363,
         "modCategory": {
           "categoryId": 7,
           "name": "Items, Objects, and Clothes"
@@ -358,9 +358,9 @@
         "summary": "OpenMW-Lua framework for declarative world patching, contextual mesh replacement, and compatibility fixes without plugin or load-order hassle.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57282/57282-1789151864-711432506.png",
         "uid": "429496786882",
-        "updatedAt": "2026-09-11T18:53:56Z",
+        "updatedAt": "2026-11-15T01:11:13Z",
         "fileIds": [
-          "1000070167"
+          "1000074124"
         ]
       },
       {

@@ -1,12 +1,31 @@
 {
-  "checkedAt": "2026-11-14T21:39:19.060Z",
+  "checkedAt": "2026-11-26T20:56:08.425Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 51
+        "100": 52
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-15T01:14:01Z",
+        "fileSize": 725,
+        "modCategory": {
+          "categoryId": 23,
+          "name": "Companions"
+        },
+        "modId": 60940,
+        "name": "Durzilla - Durzog Companion",
+        "status": "published",
+        "summary": "Ever wanted a doggy?",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60940/60940-1794703571-1445541998.png",
+        "uid": "429496790540",
+        "updatedAt": "2026-11-15T01:14:01Z",
+        "fileIds": [
+          "1000074125"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-10-23T07:30:47Z",
@@ -67,7 +86,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-09-26T15:06:25Z",
-        "fileSize": 1973,
+        "fileSize": 1537,
         "modCategory": {
           "categoryId": 17,
           "name": "Modders Resources and Tutorials"
@@ -78,9 +97,9 @@
         "summary": "My collection of drop-in modules that can be added to any OpenMW Lua projects for either performance or convenience.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60374/60374-1790435772-2052177808.png",
         "uid": "429496789974",
-        "updatedAt": "2026-11-03T12:44:18Z",
+        "updatedAt": "2026-11-19T00:56:26Z",
         "fileIds": [
-          "1000073579"
+          "1000074391"
         ]
       },
       {
@@ -334,7 +353,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-06-19T10:38:46Z",
-        "fileSize": 141,
+        "fileSize": 165,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -345,8 +364,9 @@
         "summary": "A collection of utilities for followers made with performance in mind. Follower HUD, teleportation, immortality and more. Modernized Attend Me, if you will.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59384/59384-1781861215-895215961.jpg",
         "uid": "429496788984",
-        "updatedAt": "2026-07-27T08:24:04Z",
+        "updatedAt": "2026-11-16T23:28:06Z",
         "fileIds": [
+          "1000074247",
           "1000067619"
         ]
       },
@@ -764,7 +784,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-01-07T20:41:16Z",
-        "fileSize": 12,
+        "fileSize": 14,
         "modCategory": {
           "categoryId": 15,
           "name": "Utilities"
@@ -775,9 +795,9 @@
         "summary": "Library for centralized and convenient follower tracking.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58053/58053-1767793455-1762329405.png",
         "uid": "429496787653",
-        "updatedAt": "2026-11-13T22:10:35Z",
+        "updatedAt": "2026-11-15T02:53:13Z",
         "fileIds": [
-          "1000074070",
+          "1000074134",
           "1000073085",
           "1000065930"
         ]
@@ -785,7 +805,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-12-24T19:53:31Z",
-        "fileSize": 9,
+        "fileSize": 15,
         "modCategory": {
           "categoryId": 23,
           "name": "Companions"
@@ -796,8 +816,9 @@
         "summary": "Rebelling followers begone!",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57975/57975-1766605107-1861789311.jpg",
         "uid": "429496787575",
-        "updatedAt": "2026-10-26T15:21:44Z",
+        "updatedAt": "2026-11-14T23:46:03Z",
         "fileIds": [
+          "1000074122",
           "1000073105"
         ]
       },
@@ -1024,6 +1045,6 @@
         ]
       }
     ],
-    "totalCount": 51
+    "totalCount": 52
   }
 }

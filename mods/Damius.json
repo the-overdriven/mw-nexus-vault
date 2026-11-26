@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-14T21:33:43.864Z",
+  "checkedAt": "2026-11-26T20:47:34.859Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -18,15 +18,19 @@
         "modId": 60510,
         "name": "More Indoril Indoril Settlements",
         "status": "published",
-        "summary": "Updates Akamora, Ammar, Nan Iban, and Enamor Dayn to the newer Indoril tileset.",
+        "summary": "Updates Akamora, Ammar, Nan Iban, Enamor Dayn, and Sailen to the newer Indoril tileset.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60510/60510-1791562256-1015085457.png",
         "uid": "429496790110",
-        "updatedAt": "2026-11-12T09:18:18Z",
+        "updatedAt": "2026-11-24T10:37:50Z",
         "fileIds": [
-          "1000073970",
+          "1000074617",
+          "1000074618",
           "1000073969",
           "1000073968",
           "1000073740",
+          "1000074600",
+          "1000074592",
+          "1000073970",
           "1000073788",
           "1000073786",
           "1000073785",
@@ -71,7 +75,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-08-25T02:15:56Z",
-        "fileSize": 4454,
+        "fileSize": 4364,
         "modCategory": {
           "categoryId": 9,
           "name": "Models and Textures"
@@ -82,11 +86,13 @@
         "summary": "A palette swap of TR's Indoril tileset from brown, beige, and blue to a more Mournhold like white, grey, and green.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59978/59978-1790698849-2017020045.png",
         "uid": "429496789578",
-        "updatedAt": "2026-09-29T16:16:27Z",
+        "updatedAt": "2026-11-15T17:52:23Z",
         "fileIds": [
-          "1000069031",
+          "1000074164",
           "1000071496",
-          "1000070931"
+          "1000074163",
+          "1000070931",
+          "1000069031"
         ]
       },
       {
@@ -642,7 +648,7 @@
       {
         "adultContent": false,
         "createdAt": "2023-09-14T02:06:39Z",
-        "fileSize": 456,
+        "fileSize": 2934,
         "modCategory": {
           "categoryId": 9,
           "name": "Models and Textures"
@@ -653,12 +659,12 @@
         "summary": "Adds glow maps to several Glass and Daedric mods.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/53504/53504-1694656986-498508784.png",
         "uid": "429496783104",
-        "updatedAt": "2026-09-04T09:01:48Z",
+        "updatedAt": "2026-11-23T04:21:53Z",
         "fileIds": [
+          "1000069725",
+          "1000074580",
           "1000069729",
           "1000069728",
-          "1000069726",
-          "1000069725",
           "1000069723",
           "1000068334",
           "1000068333",
@@ -687,6 +693,7 @@
           "1000040169",
           "1000040168",
           "1000040165",
+          "1000069726",
           "1000059371",
           "1000058898",
           "1000057633",
