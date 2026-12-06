@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T20:51:59.047Z",
+  "checkedAt": "2026-12-06T20:10:32.155Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -12,7 +12,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-11-15T22:29:49Z",
-        "fileSize": 50636,
+        "fileSize": 68757,
         "modCategory": {
           "categoryId": 10,
           "name": "New Lands"
@@ -23,8 +23,11 @@
         "summary": "A lost expedition. An island of ancient myth, rediscovered. A brand new landmass and a desperate adventure awaits!",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60596/60596-1794779522-210642797.png",
         "uid": "429496790196",
-        "updatedAt": "2026-11-21T22:25:39Z",
+        "updatedAt": "2026-12-04T20:24:49Z",
         "fileIds": [
+          "1000075102",
+          "1000074917",
+          "1000074916",
           "1000074521",
           "1000074385",
           "1000074184"

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T20:52:28.916Z",
+  "checkedAt": "2026-12-06T20:12:07.842Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -117,7 +117,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-11-19T16:06:45Z",
-        "fileSize": 106,
+        "fileSize": 135,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -128,8 +128,10 @@
         "summary": "This mod overhauls skill progression by dynamically scaling growth speed based on skill level and usage.It also introduces features like skill uncapping, automatic decay, training caps and dynamic durations, and much more.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57802/57802-1763980992-1326980083.png",
         "uid": "429496787402",
-        "updatedAt": "2026-11-18T16:40:32Z",
+        "updatedAt": "2026-12-06T16:47:30Z",
         "fileIds": [
+          "1000075203",
+          "1000074946",
           "1000074363",
           "1000073569",
           "1000073534",
@@ -225,7 +227,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-11-19T16:06:42Z",
-        "fileSize": 278,
+        "fileSize": 282,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -236,8 +238,9 @@
         "summary": "A leveling mod where your attributes grow automatically as your skills increase.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57801/57801-1763569834-1201781332.png",
         "uid": "429496787401",
-        "updatedAt": "2026-11-20T14:16:04Z",
+        "updatedAt": "2026-12-06T16:48:50Z",
         "fileIds": [
+          "1000075204",
           "1000074453",
           "1000074359",
           "1000074156",
@@ -306,8 +309,9 @@
         "summary": "Fresh Loot dynamically improves random weapons, armors and clothing, by altering their properties or adding enchantments, and fills random empty soul gems with creature souls. Loots get more exciting and enemies more challenging.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56005/56005-1785225172-1276238880.png",
         "uid": "429496785605",
-        "updatedAt": "2026-11-18T16:26:37Z",
+        "updatedAt": "2026-12-06T13:55:41Z",
         "fileIds": [
+          "1000075195",
           "1000074355",
           "1000073877",
           "1000073862",
@@ -396,7 +400,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-12-07T07:47:50Z",
-        "fileSize": 47,
+        "fileSize": 49,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -407,8 +411,10 @@
         "summary": "HBFS is a mod that allows you to change Morrowind's difficulty by various simple means.It is done dynamically for all vanilla or added actors (NPCs or creatures).Settings are provided to adjust the mod to your taste, including player level",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/55542/55542-1733555946-1067346782.png",
         "uid": "429496785142",
-        "updatedAt": "2026-11-18T16:29:11Z",
+        "updatedAt": "2026-12-02T10:58:27Z",
         "fileIds": [
+          "1000075024",
+          "1000074980",
           "1000074356",
           "1000073709",
           "1000071037",
@@ -580,7 +586,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-07-15T12:20:55Z",
-        "fileSize": 80,
+        "fileSize": 81,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -591,8 +597,9 @@
         "summary": "Actors with melee attacks will now try to hide themselves if their enemies attack them from a position they cannot reach.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54976/54976-1721043142-824690318.jpeg",
         "uid": "429496784576",
-        "updatedAt": "2026-11-18T16:14:03Z",
+        "updatedAt": "2026-12-01T17:42:26Z",
         "fileIds": [
+          "1000074998",
           "1000074351",
           "1000070013",
           "1000069942",

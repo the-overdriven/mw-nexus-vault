@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T20:57:56.876Z",
+  "checkedAt": "2026-12-06T20:14:48.534Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -11,19 +11,21 @@
       {
         "adultContent": false,
         "createdAt": "2026-11-15T23:14:39Z",
-        "fileSize": 140431,
+        "fileSize": 205057,
         "modCategory": {
           "categoryId": 9,
           "name": "Models and Textures"
         },
         "modId": 60951,
-        "name": "Skyrimized Statues",
+        "name": "The statues pack",
         "status": "published",
-        "summary": "Deadric statue replacer Skyrim inspired",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60951/60951-1794785868-1939045974.png",
+        "summary": "A statues replacer",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60951/60951-1795958926-1951725631.jpg",
         "uid": "429496790551",
-        "updatedAt": "2026-11-18T22:09:05Z",
+        "updatedAt": "2026-11-29T18:46:07Z",
         "fileIds": [
+          "1000074897",
+          "1000074874",
           "1000074383",
           "1000074217",
           "1000074212",

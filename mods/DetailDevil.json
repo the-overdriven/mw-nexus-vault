@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-11-26T20:48:02.329Z",
+  "checkedAt": "2026-12-06T20:07:47.008Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 47
+        "100": 45
       }
     },
     "nodes": [
@@ -87,25 +87,6 @@
       },
       {
         "adultContent": false,
-        "createdAt": "2026-11-03T18:26:18Z",
-        "fileSize": 6,
-        "modCategory": {
-          "categoryId": 8,
-          "name": "Miscellaneous"
-        },
-        "modId": 60856,
-        "name": "Devilish Regional Weather (OpenMW)",
-        "status": "published",
-        "summary": "Configure all regional weather by hand or coordinates.",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60856/60856-1793730805-721617870.png",
-        "uid": "429496790456",
-        "updatedAt": "2026-11-03T18:26:18Z",
-        "fileIds": [
-          "1000073583"
-        ]
-      },
-      {
-        "adultContent": false,
         "createdAt": "2026-10-15T22:03:51Z",
         "fileSize": 315,
         "modCategory": {
@@ -147,7 +128,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-09-27T00:26:20Z",
-        "fileSize": 4444,
+        "fileSize": 4446,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -158,8 +139,9 @@
         "summary": "A snow shader mod that gradually covers the ground and objects with a textured layer of snow. It also adds optional visible breath clouds to the player and NPCs in cold weather (optional).",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60380/60380-1790467704-142720474.png",
         "uid": "429496789980",
-        "updatedAt": "2026-11-17T21:24:50Z",
+        "updatedAt": "2026-12-05T17:30:47Z",
         "fileIds": [
+          "1000075135",
           "1000074302",
           "1000074241",
           "1000071762",
@@ -677,26 +659,6 @@
       },
       {
         "adultContent": false,
-        "createdAt": "2024-07-01T22:28:42Z",
-        "fileSize": 5,
-        "modCategory": {
-          "categoryId": 33,
-          "name": "Magic"
-        },
-        "modId": 54903,
-        "name": "Devilish Summon Furniture Spell (OpenMW 0.49)",
-        "status": "published",
-        "summary": "Have you ever wandered into a dark cold cave and wished for the comfort of a warm bed, a comfortable chair and perhaps a large desk? Summon them within the blink of an eye by learning three rare spells from Jobasha's rare books in the",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54903/54903-1719873813-2066246131.png",
-        "uid": "429496784503",
-        "updatedAt": "2025-01-26T05:47:15Z",
-        "fileIds": [
-          "1000049816",
-          "1000046035"
-        ]
-      },
-      {
-        "adultContent": false,
         "createdAt": "2024-06-30T05:32:18Z",
         "fileSize": 1245,
         "modCategory": {
@@ -1114,6 +1076,6 @@
         "updatedAt": "2023-06-25T15:50:17Z"
       }
     ],
-    "totalCount": 47
+    "totalCount": 45
   }
 }

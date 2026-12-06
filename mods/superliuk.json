@@ -1,12 +1,31 @@
 {
-  "checkedAt": "2026-11-26T20:56:52.811Z",
+  "checkedAt": "2026-12-06T20:13:43.872Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 50
+        "100": 51
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-29T09:40:55Z",
+        "fileSize": 7176,
+        "modCategory": {
+          "categoryId": 17,
+          "name": "Modders Resources and Tutorials"
+        },
+        "modId": 61081,
+        "name": "Snowcoat",
+        "status": "published",
+        "summary": "Snowcoat for cold weather. Also includes a helmet and gloves.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61081/61081-1795945152-1078802487.png",
+        "uid": "429496790681",
+        "updatedAt": "2026-11-29T09:40:55Z",
+        "fileIds": [
+          "1000074871"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-10-11T09:10:50Z",
@@ -69,9 +88,10 @@
         "summary": "Collection of little mod or WIP that don't deserve their own page.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59637/59637-1785651389-1927963609.jpg",
         "uid": "429496789237",
-        "updatedAt": "2026-11-14T15:45:05Z",
+        "updatedAt": "2026-11-29T18:34:09Z",
         "fileIds": [
           "1000067325",
+          "1000074896",
           "1000074104",
           "1000074103",
           "1000067710",
@@ -472,7 +492,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-12-07T16:57:22Z",
-        "fileSize": 34,
+        "fileSize": 35,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -483,8 +503,9 @@
         "summary": "Simple mod for add Saturalian (Christmas) decoration to Windhelm",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/55546/55546-1762374964-293020481.png",
         "uid": "429496785146",
-        "updatedAt": "2025-12-01T18:27:17Z",
+        "updatedAt": "2026-11-29T18:16:19Z",
         "fileIds": [
+          "1000074894",
           "1000058836",
           "1000048678"
         ]
@@ -950,6 +971,6 @@
         "updatedAt": "2017-07-10T17:59:40Z"
       }
     ],
-    "totalCount": 50
+    "totalCount": 51
   }
 }

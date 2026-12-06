@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T20:54:08.782Z",
+  "checkedAt": "2026-12-06T20:12:54.375Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -7,7 +7,7 @@
         "1303": 3,
         "2696": 1,
         "4187": 1,
-        "9791": 12
+        "9791": 15
       }
     },
     "nodes": [
@@ -413,7 +413,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-09-27T02:11:10Z",
-        "fileSize": 1844,
+        "fileSize": 1860,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -424,8 +424,9 @@
         "summary": "Outdoor decorative lanterns, torches and lights only turn on at night",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57510/57510-1758980305-504693264.png",
         "uid": "429496787110",
-        "updatedAt": "2026-11-12T17:31:18Z",
+        "updatedAt": "2026-12-01T12:40:32Z",
         "fileIds": [
+          "1000074860",
           "1000073993",
           "1000066569",
           "1000062152",

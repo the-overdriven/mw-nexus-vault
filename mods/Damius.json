@@ -1,12 +1,32 @@
 {
-  "checkedAt": "2026-11-26T20:47:34.859Z",
+  "checkedAt": "2026-12-06T20:07:28.083Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 53
+        "100": 54
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-01T19:34:26Z",
+        "fileSize": 343,
+        "modCategory": {
+          "categoryId": 9,
+          "name": "Models and Textures"
+        },
+        "modId": 61106,
+        "name": "More Muted Glowing Potions",
+        "status": "published",
+        "summary": "Recolour and personal preference tweaks to 6R4V3Ns Glowing Potions.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61106/61106-1796152585-394023525.png",
+        "uid": "429496790706",
+        "updatedAt": "2026-12-04T02:53:14Z",
+        "fileIds": [
+          "1000075003",
+          "1000075076"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-10-09T16:35:43Z",
@@ -21,9 +41,10 @@
         "summary": "Updates Akamora, Ammar, Nan Iban, Enamor Dayn, and Sailen to the newer Indoril tileset.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60510/60510-1791562256-1015085457.png",
         "uid": "429496790110",
-        "updatedAt": "2026-11-24T10:37:50Z",
+        "updatedAt": "2026-11-28T10:23:05Z",
         "fileIds": [
           "1000074617",
+          "1000074795",
           "1000074618",
           "1000073969",
           "1000073968",
@@ -1139,6 +1160,6 @@
         "updatedAt": "2021-08-11T06:31:02Z"
       }
     ],
-    "totalCount": 53
+    "totalCount": 54
   }
 }

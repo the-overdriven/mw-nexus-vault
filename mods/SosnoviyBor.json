@@ -1,12 +1,69 @@
 {
-  "checkedAt": "2026-11-26T20:56:08.425Z",
+  "checkedAt": "2026-12-06T20:13:17.111Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 52
+        "100": 55
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-03T13:46:37Z",
+        "fileSize": 4,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61121,
+        "name": "Weakness to All Weapons (OpenMW)",
+        "status": "published",
+        "summary": "Makes Resist and Weakness to Normal Weapons not suck and behave as you expect.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61121/61121-1796304827-1618704592.png",
+        "uid": "429496790721",
+        "updatedAt": "2026-12-05T08:05:43Z",
+        "fileIds": [
+          "1000075117"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-29T16:09:12Z",
+        "fileSize": 33,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61083,
+        "name": "Simple Transmog (OpenMW)",
+        "status": "published",
+        "summary": "Change the appearance of your gear without jumping through any hoops.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61083/61083-1795967748-601214458.png",
+        "uid": "429496790683",
+        "updatedAt": "2026-12-06T15:56:48Z",
+        "fileIds": [
+          "1000075199"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-11-27T19:03:46Z",
+        "fileSize": 9,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61064,
+        "name": "Grab and Use (OpenMW)",
+        "status": "published",
+        "summary": "Immediately equip or consume the item when picking it up.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61064/61064-1795806071-614452052.png",
+        "uid": "429496790664",
+        "updatedAt": "2026-11-29T06:10:36Z",
+        "fileIds": [
+          "1000074863"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-11-15T01:14:01Z",
@@ -1045,6 +1102,6 @@
         ]
       }
     ],
-    "totalCount": 52
+    "totalCount": 55
   }
 }

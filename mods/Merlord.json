@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T20:52:27.780Z",
+  "checkedAt": "2026-12-06T20:11:22.154Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -93,7 +93,7 @@
       {
         "adultContent": false,
         "createdAt": "2023-06-08T05:55:59Z",
-        "fileSize": 36578,
+        "fileSize": 195319,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -104,11 +104,11 @@
         "summary": "Adds a feature-rich painting mechanic to Morrowind, letting you create paintings of in-game scenery that exist not just in the game as objects but are also saved as high-res images on your PC so you can use them outside the game.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/53036/53036-1686202105-660698867.png",
         "uid": "429496782636",
-        "updatedAt": "2025-12-27T23:56:20Z",
+        "updatedAt": "2026-12-05T08:28:33Z",
         "fileIds": [
-          "1000059552",
-          "1000038698",
-          "1000045704"
+          "1000075118",
+          "1000045704",
+          "1000038698"
         ]
       },
       {
@@ -248,7 +248,7 @@
       {
         "adultContent": false,
         "createdAt": "2022-04-23T06:39:52Z",
-        "fileSize": 10472,
+        "fileSize": 11909,
         "modCategory": {
           "categoryId": 17,
           "name": "Modders Resources and Tutorials"
@@ -259,9 +259,9 @@
         "summary": "The Crafting Framework is library that allows modders to quickly and easily implement complex crafting mechanics in Morrowind.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/51009/51009-1650876700-1648666842.png",
         "uid": "429496780609",
-        "updatedAt": "2025-05-17T07:41:40Z",
+        "updatedAt": "2026-12-04T21:56:43Z",
         "fileIds": [
-          "1000053105"
+          "1000075107"
         ]
       },
       {
@@ -331,7 +331,7 @@
       {
         "adultContent": false,
         "createdAt": "2020-11-22T02:32:19Z",
-        "fileSize": 15857,
+        "fileSize": 20059,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -342,12 +342,13 @@
         "summary": "Survival mod with hunger, thirst, tiredness, cooking, camping, crafting and temperature mechanics, and new visuals, from seeing frost on your breath in cold weather, watching your food cook on the grill in real time, and seeing your camping",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/49057/49057-1606011263-1925054113.gif",
         "uid": "429496778657",
-        "updatedAt": "2025-05-17T07:51:08Z",
+        "updatedAt": "2026-12-04T23:07:33Z",
         "fileIds": [
-          "1000053106",
+          "1000075109",
           "1000031842",
-          "1000049706",
-          "1000051852"
+          "1000075108",
+          "1000051852",
+          "1000049706"
         ]
       },
       {

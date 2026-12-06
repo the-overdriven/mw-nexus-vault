@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T20:51:30.386Z",
+  "checkedAt": "2026-12-06T20:10:02.278Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -91,7 +91,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-08-23T19:43:14Z",
-        "fileSize": 48112,
+        "fileSize": 48629,
         "modCategory": {
           "categoryId": 14,
           "name": "Races, Classes, and Birthsigns"
@@ -102,10 +102,10 @@
         "summary": "Adds full support for race-reactive dialogue for custom races. Now mods can add specific dialogue acknowledging your Khajiit sub-race directly - while dialogue intended for all Khajiit will still apply to you too.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59952/59952-1787513631-1164939549.jpg",
         "uid": "429496789552",
-        "updatedAt": "2026-10-31T16:42:02Z",
+        "updatedAt": "2026-11-30T17:59:45Z",
         "fileIds": [
-          "1000073423",
-          "1000073422"
+          "1000074954",
+          "1000074953"
         ]
       },
       {

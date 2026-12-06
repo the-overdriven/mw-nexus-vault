@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T20:46:57.585Z",
+  "checkedAt": "2026-12-06T20:06:50.135Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -138,7 +138,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-06-10T01:23:23Z",
-        "fileSize": 17,
+        "fileSize": 21,
         "modCategory": {
           "categoryId": 24,
           "name": "User Interface"
@@ -147,10 +147,13 @@
         "name": "HUD Hider (OpenMW)",
         "status": "published",
         "summary": "Dynamically hides the HUD when you don't need it.",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59286/59286-1781054473-1234384889.png",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59286/59286-1795852880-442664806.png",
         "uid": "429496788886",
-        "updatedAt": "2026-06-12T03:25:35Z",
+        "updatedAt": "2026-11-29T20:13:26Z",
         "fileIds": [
+          "1000074902",
+          "1000074861",
+          "1000074792",
           "1000065611",
           "1000065608",
           "1000065521"

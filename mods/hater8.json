@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T20:51:30.722Z",
+  "checkedAt": "2026-12-06T20:10:11.978Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -11,7 +11,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-11-13T21:46:21Z",
-        "fileSize": 8,
+        "fileSize": 12,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -22,8 +22,9 @@
         "summary": "Включает отображение всего избранного оружия.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60933/60933-1794606160-2102338815.png",
         "uid": "429496790533",
-        "updatedAt": "2026-11-20T18:09:20Z",
+        "updatedAt": "2026-11-30T13:31:44Z",
         "fileIds": [
+          "1000074938",
           "1000074468",
           "1000074069"
         ]

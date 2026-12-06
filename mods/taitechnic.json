@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T20:57:02.191Z",
+  "checkedAt": "2026-12-06T20:14:10.746Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -10,7 +10,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-10-16T20:35:23Z",
-        "fileSize": 2680,
+        "fileSize": 2718,
         "modCategory": {
           "categoryId": 21,
           "name": "Animations"
@@ -21,16 +21,17 @@
         "summary": "*Update* Added a bugfix and better performance patch for Third Person Alt Attacks. // Adds a bit of visual variance to NPC's, by customizing their walk style and adding some extra idle animations. Also provides a few improvements to player",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57633/57633-1760646399-2125603799.png",
         "uid": "429496787233",
-        "updatedAt": "2026-10-18T20:57:47Z",
+        "updatedAt": "2026-12-05T23:12:40Z",
         "fileIds": [
-          "1000072701",
-          "1000072550",
+          "1000075160",
+          "1000075161",
           "1000072427",
           "1000072426",
           "1000072424",
-          "1000071719",
-          "1000071294",
-          "1000070715",
+          "1000074909",
+          "1000074908",
+          "1000072701",
+          "1000072550",
           "1000070303"
         ]
       },
@@ -210,7 +211,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-04-25T23:35:14Z",
-        "fileSize": 234,
+        "fileSize": 410,
         "modCategory": {
           "categoryId": 21,
           "name": "Animations"
@@ -218,11 +219,13 @@
         "modId": 54500,
         "name": "Flight Animated for OpenMW",
         "status": "published",
-        "summary": "UPDATE: Added beast race specific flight animations. Why Walk when you can Fly? A more suitable flying animation for when you're levitating in Morrowind.",
+        "summary": "UPDATE: Added First Person and beast race specific flight animations. Why Walk when you can Fly? A more suitable flying animation for when you're levitating in Morrowind.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54500/54500-1714083847-125406856.png",
         "uid": "429496784100",
-        "updatedAt": "2026-11-22T22:38:45Z",
+        "updatedAt": "2026-12-05T23:32:25Z",
         "fileIds": [
+          "1000075162",
+          "1000074910",
           "1000074574",
           "1000074239",
           "1000074178",

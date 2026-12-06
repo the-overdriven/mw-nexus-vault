@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T20:52:18.916Z",
+  "checkedAt": "2026-12-06T20:10:52.905Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -674,7 +674,7 @@
       {
         "adultContent": false,
         "createdAt": "2021-05-03T22:01:07Z",
-        "fileSize": 21546,
+        "fileSize": 139129,
         "modCategory": {
           "categoryId": 27,
           "name": "Player homes"
@@ -685,7 +685,13 @@
         "summary": "This mod adds a cozy little cottage on the outskirts of Gnisis.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/49660/49660-1620077422-1165659899.jpeg",
         "uid": "429496779260",
-        "updatedAt": "2022-01-28T17:31:29Z"
+        "updatedAt": "2026-11-30T21:39:00Z",
+        "fileIds": [
+          "1000074964",
+          "1000029061",
+          "1000024435",
+          "1000024335"
+        ]
       },
       {
         "adultContent": false,
@@ -785,11 +791,11 @@
         "summary": "OAAB_Data is a free-to-use asset repository for the Morrowind Community.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/49042/49042-1605537205-589234817.gif",
         "uid": "429496778642",
-        "updatedAt": "2026-11-25T17:52:26Z",
+        "updatedAt": "2026-11-30T17:49:38Z",
         "fileIds": [
-          "1000074664",
-          "1000074665",
-          "1000074666",
+          "1000074950",
+          "1000074951",
+          "1000074952",
           "1000071638",
           "1000064960",
           "1000063770",
@@ -870,8 +876,9 @@
         "summary": "This mod uses a previously unused keg droplet texture from the game files to add a new effect to select kegstands in the game. Now you might notice a leaky tap upon closer inspection just like Bethesda may have intended with this texture",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/47903/47903-1588308367-457285630.jpeg",
         "uid": "429496777503",
-        "updatedAt": "2026-10-15T20:25:48Z",
+        "updatedAt": "2026-11-30T19:47:10Z",
         "fileIds": [
+          "1000074957",
           "1000072488",
           "1000018659",
           "1000018234"

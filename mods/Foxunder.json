@@ -1,12 +1,71 @@
 {
-  "checkedAt": "2026-11-26T20:49:15.652Z",
+  "checkedAt": "2026-12-06T20:08:42.260Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 51
+        "100": 54
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-06T17:10:45Z",
+        "fileSize": 3,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61166,
+        "name": "(OpenMW) Galbedir Says Hello",
+        "status": "published",
+        "summary": "A mod to spice things up a bit when you help Ajira sabotage her rival",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61166/61166-1796576989-305383803.png",
+        "uid": "429496790766",
+        "updatedAt": "2026-12-06T17:10:45Z",
+        "fileIds": [
+          "1000075207"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-05T13:49:45Z",
+        "fileSize": 2,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61136,
+        "name": "(OpenMW) No Combat Inventory",
+        "status": "published",
+        "summary": "Why have you come unprepared?",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61136/61136-1796478434-881368704.png",
+        "uid": "429496790736",
+        "updatedAt": "2026-12-05T22:34:03Z",
+        "fileIds": [
+          "1000075158",
+          "1000075136",
+          "1000075127"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-01T20:42:15Z",
+        "fileSize": 261,
+        "modCategory": {
+          "categoryId": 36,
+          "name": "Immersion"
+        },
+        "modId": 61110,
+        "name": "(OpenMW) Mischiefs of Uncle Crassius",
+        "status": "published",
+        "summary": "A long-awaited sequel to Everyday Life of Caius Cosades",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61110/61110-1796158203-989420064.png",
+        "uid": "429496790710",
+        "updatedAt": "2026-12-01T20:42:15Z",
+        "fileIds": [
+          "1000075007"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-11-21T21:19:11Z",
@@ -140,7 +199,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-09-09T15:43:22Z",
-        "fileSize": 29208,
+        "fileSize": 29846,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -151,8 +210,9 @@
         "summary": "NPCs perform daily chores, like praying in temples, mining in mines, etc. Imagine Animated Morrowind but dynamic",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60161/60161-1788968368-1753018599.png",
         "uid": "429496789761",
-        "updatedAt": "2026-11-12T19:14:10Z",
+        "updatedAt": "2026-12-03T21:21:42Z",
         "fileIds": [
+          "1000075068",
           "1000074002",
           "1000073978",
           "1000073957",
@@ -506,7 +566,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-06-14T16:33:59Z",
-        "fileSize": 359,
+        "fileSize": 349,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -517,8 +577,10 @@
         "summary": "Caius has a skooma problem and it shows.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59345/59345-1781454000-237094611.png",
         "uid": "429496788945",
-        "updatedAt": "2026-11-25T02:10:04Z",
+        "updatedAt": "2026-11-29T17:18:57Z",
         "fileIds": [
+          "1000074887",
+          "1000074754",
           "1000074650",
           "1000065747",
           "1000065726"
@@ -588,7 +650,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-05-23T14:55:38Z",
-        "fileSize": 410,
+        "fileSize": 2223,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -599,8 +661,9 @@
         "summary": "Plays an animation when you drink or eat something or NPCs drink potions. Special animations for Telvanni Bug Musk, moon sugar + skooma pipes, hackle-lo/tanna + smoking pipes, and cigars.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59069/59069-1779626750-1728400660.png",
         "uid": "429496788669",
-        "updatedAt": "2026-09-08T10:18:41Z",
+        "updatedAt": "2026-11-29T17:29:03Z",
         "fileIds": [
+          "1000074888",
           "1000069947",
           "1000069878",
           "1000068732",
@@ -875,10 +938,11 @@
         "summary": "Just a simple HUD without extra information. It's pretty, though.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58505/58505-1774546533-958874957.png",
         "uid": "429496788105",
-        "updatedAt": "2026-11-14T00:56:45Z",
+        "updatedAt": "2026-12-01T15:22:48Z",
         "fileIds": [
-          "1000074076",
+          "1000074992",
           "1000071882",
+          "1000074076",
           "1000071884",
           "1000068179",
           "1000065846",
@@ -1209,10 +1273,10 @@
         "summary": "It's a collection of various bugfixes and small mods.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58227/58227-1771107954-1705217364.png",
         "uid": "429496787827",
-        "updatedAt": "2026-11-26T20:43:35Z",
+        "updatedAt": "2026-11-27T17:17:05Z",
         "fileIds": [
           "1000061318",
-          "1000074724",
+          "1000074753",
           "1000074080",
           "1000071739",
           "1000069400",
@@ -1224,10 +1288,13 @@
           "1000063011",
           "1000061883",
           "1000061086",
-          "1000074662",
+          "1000074756",
           "1000067035",
           "1000067034",
           "1000067033",
+          "1000074727",
+          "1000074724",
+          "1000074662",
           "1000065732",
           "1000061848",
           "1000060725"
@@ -1254,6 +1321,6 @@
         ]
       }
     ],
-    "totalCount": 51
+    "totalCount": 54
   }
 }
