@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T20:05:34.728Z",
+  "checkedAt": "2026-12-12T11:02:31.101Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -971,7 +971,12 @@
         "summary": "This mod gives you two ways you can know the closest Intervention spell destination.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/50752/50752-1644405858-724350521.jpeg",
         "uid": "429496780352",
-        "updatedAt": "2024-02-27T20:32:38Z"
+        "updatedAt": "2026-12-11T11:57:38Z",
+        "fileIds": [
+          "1000075472",
+          "1000043189",
+          "1000029234"
+        ]
       },
       {
         "adultContent": false,
@@ -1540,8 +1545,9 @@
         "summary": "Displays Value/Weight Ratio of currently focused object/inventory item in tooltip. Display of Skillbook teached skill",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/45969/45969-1534690991-1839690484.jpeg",
         "uid": "429496775569",
-        "updatedAt": "2026-12-03T08:47:44Z",
+        "updatedAt": "2026-12-11T11:41:48Z",
         "fileIds": [
+          "1000075471",
           "1000075049",
           "1000021285",
           "1000014526",

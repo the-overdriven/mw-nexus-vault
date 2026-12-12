@@ -1,12 +1,31 @@
 {
-  "checkedAt": "2026-12-06T20:10:52.093Z",
+  "checkedAt": "2026-12-12T11:05:22.489Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 61
+        "100": 62
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-08T13:33:09Z",
+        "fileSize": 0,
+        "modCategory": {
+          "categoryId": 18,
+          "name": "Bug Fixes"
+        },
+        "modId": 61184,
+        "name": "Groves of the North - OAAB Data Patch",
+        "status": "published",
+        "summary": "Restores a texture that GOTN expects but seems to have been renamed in OAAB data",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61184/61184-1796736553-1532656277.png",
+        "uid": "429496790784",
+        "updatedAt": "2026-12-08T13:33:09Z",
+        "fileIds": [
+          "1000075296"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-07-16T10:46:57Z",
@@ -123,16 +142,17 @@
         "summary": "Gives Oran Manor a garden to be proud of. Also adds a new NPC and a new guar called Chonky. Optional TR-based version with a quest to add more plants to the garden.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56047/56047-1740095670-1717649717.png",
         "uid": "429496785647",
-        "updatedAt": "2025-03-03T19:13:32Z",
+        "updatedAt": "2026-12-08T21:20:30Z",
         "fileIds": [
           "1000050672",
+          "1000075319",
           "1000050903",
           "1000050621",
-          "1000050557",
           "1000050620",
-          "1000050556",
           "1000050619",
-          "1000050558"
+          "1000050558",
+          "1000050557",
+          "1000050556"
         ]
       },
       {
@@ -1002,13 +1022,14 @@
         "summary": "Assorted mods I think people might be interested in, which are too small to justify having their own page.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/47224/47224-1570919977-2049538424.png",
         "uid": "429496776824",
-        "updatedAt": "2026-08-23T10:01:37Z",
+        "updatedAt": "2026-12-08T18:59:54Z",
         "fileIds": [
+          "1000067139",
+          "1000075307",
           "1000068822",
           "1000067145",
           "1000067143",
           "1000067142",
-          "1000067139",
           "1000058796",
           "1000058795",
           "1000058794",
@@ -1164,6 +1185,6 @@
         "updatedAt": "2023-11-22T19:50:32Z"
       }
     ],
-    "totalCount": 61
+    "totalCount": 62
   }
 }

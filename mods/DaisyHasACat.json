@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T20:07:18.967Z",
+  "checkedAt": "2026-12-12T11:03:45.591Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -218,7 +218,7 @@
       {
         "adultContent": false,
         "createdAt": "2023-11-28T23:56:34Z",
-        "fileSize": 490,
+        "fileSize": 477,
         "modCategory": {
           "categoryId": 7,
           "name": "Items, Objects, and Clothes"
@@ -229,9 +229,9 @@
         "summary": "Adds carryable containers that can store items for organizational purposes. Includes a keychain use. OpenMW 0.49(Development) required.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/53772/53772-1701215285-776185386.png",
         "uid": "429496783372",
-        "updatedAt": "2024-01-31T15:42:50Z",
+        "updatedAt": "2026-12-09T15:52:44Z",
         "fileIds": [
-          "1000042412"
+          "1000075361"
         ]
       },
       {
@@ -506,7 +506,7 @@
       {
         "adultContent": false,
         "createdAt": "2015-11-08T22:13:55Z",
-        "fileSize": 1377,
+        "fileSize": 15147,
         "modCategory": {
           "categoryId": 27,
           "name": "Player homes"
@@ -517,9 +517,9 @@
         "summary": "This mod adds a small velothian box, which can teleport to anywhere in the game!It's also bigger on the inside. Companion friendly!",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/43805-0-1489818550.jpg",
         "uid": "429496773405",
-        "updatedAt": "2023-08-08T17:38:14Z",
+        "updatedAt": "2026-12-09T00:48:11Z",
         "fileIds": [
-          "1000039655",
+          "1000075329",
           "1000005457",
           "1000004501"
         ]

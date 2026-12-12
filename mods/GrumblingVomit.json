@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-06T20:10:02.278Z",
+  "checkedAt": "2026-12-12T11:04:51.846Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 75,
+        "100": 76,
         "101": 1,
         "1413": 8,
         "1704": 1,
@@ -11,6 +11,25 @@
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-12T03:28:54Z",
+        "fileSize": 22,
+        "modCategory": {
+          "categoryId": 36,
+          "name": "Immersion"
+        },
+        "modId": 61236,
+        "name": "Devilish Thu'um (OpenMW) for Draugr Race",
+        "status": "published",
+        "summary": "Lets the Draugr from Draugr Race do the Thu'um",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61236/61236-1797046110-1034447793.jpg",
+        "uid": "429496790836",
+        "updatedAt": "2026-12-12T03:28:54Z",
+        "fileIds": [
+          "1000075524"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-10-26T22:49:25Z",
@@ -111,7 +130,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-08-23T19:24:45Z",
-        "fileSize": 2331,
+        "fileSize": 2829,
         "modCategory": {
           "categoryId": 11,
           "name": "NPCs"
@@ -122,9 +141,9 @@
         "summary": "Adds a Draugr Race created by Alexander and AnrohaNexus with edits by GrumblingVomit. Supports Bloodmoon, Anthology Solstheim, and Tomb of the Snow Prince.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59950/59950-1787512983-1894458688.jpg",
         "uid": "429496789550",
-        "updatedAt": "2026-08-28T03:06:39Z",
+        "updatedAt": "2026-12-11T19:51:23Z",
         "fileIds": [
-          "1000069256"
+          "1000075512"
         ]
       },
       {
@@ -1465,6 +1484,6 @@
         "updatedAt": "2022-05-16T17:51:39Z"
       }
     ],
-    "totalCount": 75
+    "totalCount": 76
   }
 }

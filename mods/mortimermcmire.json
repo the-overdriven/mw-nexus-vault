@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-06T20:11:49.243Z",
+  "checkedAt": "2026-12-12T11:06:16.729Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 26,
+        "100": 27,
         "2176": 2
       }
     },
@@ -193,6 +193,22 @@
           "1000016687",
           "1000016684"
         ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2019-12-21T03:09:19Z",
+        "fileSize": 1517,
+        "modCategory": {
+          "categoryId": 13,
+          "name": "Quests and Adventures"
+        },
+        "modId": 47414,
+        "name": "Illuminated Order Improved",
+        "status": "published",
+        "summary": "Bugfixes and making it OpenMW Compatible. Adds alternate lore-friendly version.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/47414/47414-1576897732-1809750116.png",
+        "uid": "429496777014",
+        "updatedAt": "2021-04-26T02:09:31Z"
       },
       {
         "adultContent": false,
@@ -489,6 +505,6 @@
         "updatedAt": "2017-04-03T23:54:59Z"
       }
     ],
-    "totalCount": 26
+    "totalCount": 27
   }
 }

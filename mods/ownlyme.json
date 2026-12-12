@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T20:12:54.375Z",
+  "checkedAt": "2026-12-12T11:07:19.980Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -7,14 +7,14 @@
         "1303": 3,
         "2696": 1,
         "4187": 1,
-        "9791": 15
+        "9791": 17
       }
     },
     "nodes": [
       {
         "adultContent": false,
         "createdAt": "2026-07-25T00:35:33Z",
-        "fileSize": 126,
+        "fileSize": 127,
         "modCategory": {
           "categoryId": 17,
           "name": "Modders Resources and Tutorials"
@@ -25,8 +25,9 @@
         "summary": "optionalRenderer, SuperColorPicker, SuperKeybind, SuperSelect, SuperSlider (does nothing on its own)",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59673/59673-1784917962-1469931586.png",
         "uid": "429496789273",
-        "updatedAt": "2026-07-25T00:35:33Z",
+        "updatedAt": "2026-12-10T12:49:19Z",
         "fileIds": [
+          "1000075418",
           "1000067506"
         ]
       },
@@ -555,7 +556,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-08-11T23:22:19Z",
-        "fileSize": 109,
+        "fileSize": 91,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -566,8 +567,9 @@
         "summary": "Tracks dangerous situations for \"Roguelite\". Optionally deletes your save on death or if you quit while in danger.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57281/57281-1764705606-310024142.png",
         "uid": "429496786881",
-        "updatedAt": "2026-03-08T00:51:17Z",
+        "updatedAt": "2026-12-11T07:01:04Z",
         "fileIds": [
+          "1000075464",
           "1000061397",
           "1000060945",
           "1000058967",
@@ -656,7 +658,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-07-24T22:24:46Z",
-        "fileSize": 1010,
+        "fileSize": 1013,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -667,8 +669,9 @@
         "summary": "Ores spawned in the world and in caves. Grab a pick and mine them!",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57177/57177-1774122800-411084742.png",
         "uid": "429496786777",
-        "updatedAt": "2026-03-28T14:14:27Z",
+        "updatedAt": "2026-12-07T17:06:55Z",
         "fileIds": [
+          "1000075259",
           "1000062061",
           "1000061934",
           "1000061861",
@@ -692,7 +695,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-07-22T23:16:15Z",
-        "fileSize": 705,
+        "fileSize": 514,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -703,8 +706,10 @@
         "summary": "Start with weakened stats, complete challenges to start with more blessings on your next run. choose between 22 unique blessings",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57169/57169-1753225890-1622453719.jpg",
         "uid": "429496786769",
-        "updatedAt": "2026-04-12T15:16:47Z",
+        "updatedAt": "2026-12-11T06:12:50Z",
         "fileIds": [
+          "1000075460",
+          "1000075416",
           "1000062610",
           "1000062081",
           "1000062076",
@@ -1169,21 +1174,21 @@
       {
         "adultContent": false,
         "createdAt": "2024-07-10T15:54:04Z",
-        "fileSize": 15,
+        "fileSize": 18,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
         },
         "modId": 54952,
-        "name": "(OpenMW 0.49) Restocking",
+        "name": "(OpenMW) Restocking",
         "status": "published",
         "summary": "Restocks everything over 24 hours instead of immediately.Ingredients have special rules",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54952/54952-1720626633-119136069.png",
         "uid": "429496784552",
-        "updatedAt": "2026-04-14T01:39:47Z",
+        "updatedAt": "2026-12-10T10:30:45Z",
         "fileIds": [
+          "1000075411",
           "1000062664",
-          "1000055743",
           "1000055742",
           "1000055740",
           "1000054994",

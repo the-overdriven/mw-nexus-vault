@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T20:07:28.083Z",
+  "checkedAt": "2026-12-12T11:04:03.385Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -669,7 +669,7 @@
       {
         "adultContent": false,
         "createdAt": "2023-09-14T02:06:39Z",
-        "fileSize": 2934,
+        "fileSize": 2947,
         "modCategory": {
           "categoryId": 9,
           "name": "Models and Textures"
@@ -680,9 +680,9 @@
         "summary": "Adds glow maps to several Glass and Daedric mods.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/53504/53504-1694656986-498508784.png",
         "uid": "429496783104",
-        "updatedAt": "2026-11-23T04:21:53Z",
+        "updatedAt": "2026-12-09T10:05:38Z",
         "fileIds": [
-          "1000069725",
+          "1000075343",
           "1000074580",
           "1000069729",
           "1000069728",
@@ -715,6 +715,7 @@
           "1000040168",
           "1000040165",
           "1000069726",
+          "1000069725",
           "1000059371",
           "1000058898",
           "1000057633",

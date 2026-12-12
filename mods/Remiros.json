@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-06T20:13:05.463Z",
+  "checkedAt": "2026-12-12T11:08:05.457Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 14,
+        "100": 13,
         "110": 12,
         "1704": 15
       }
@@ -24,22 +24,6 @@
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/52818/52818-1683242764-1344764370.png",
         "uid": "429496782418",
         "updatedAt": "2023-05-04T23:35:51Z"
-      },
-      {
-        "adultContent": false,
-        "createdAt": "2023-02-06T00:37:52Z",
-        "fileSize": 3436,
-        "modCategory": {
-          "categoryId": 13,
-          "name": "Quests and Adventures"
-        },
-        "modId": 52294,
-        "name": "Prince of Fate",
-        "status": "published",
-        "summary": "Seek out an old hermit and explore the sunken shrine of Hermaeus Mora, deep within the Sea of Ghosts",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/52294/52294-1675808451-1036152913.jpeg",
-        "uid": "429496781894",
-        "updatedAt": "2023-02-07T22:10:36Z"
       },
       {
         "adultContent": false,
@@ -237,6 +221,6 @@
         "updatedAt": "2020-05-06T12:28:34Z"
       }
     ],
-    "totalCount": 14
+    "totalCount": 13
   }
 }

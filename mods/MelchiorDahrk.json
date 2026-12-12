@@ -1,12 +1,33 @@
 {
-  "checkedAt": "2026-12-06T20:10:52.905Z",
+  "checkedAt": "2026-12-12T11:05:49.359Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 107
+        "100": 108
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-11T17:08:28Z",
+        "fileSize": 871,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61227,
+        "name": "Official Xbox Achievements",
+        "status": "published",
+        "summary": "Adds the 50 official Xbox achievements.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61227/61227-1797007942-36230829.png",
+        "uid": "429496790827",
+        "updatedAt": "2026-12-11T17:08:28Z",
+        "fileIds": [
+          "1000075496",
+          "1000075497",
+          "1000075495"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-10-11T01:08:09Z",
@@ -29,7 +50,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-09-25T19:43:13Z",
-        "fileSize": 222,
+        "fileSize": 223,
         "modCategory": {
           "categoryId": 14,
           "name": "Races, Classes, and Birthsigns"
@@ -40,9 +61,9 @@
         "summary": "Play the game as a mannequin. You have no mouth, and must scream.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60365/60365-1790365153-398766898.png",
         "uid": "429496789965",
-        "updatedAt": "2026-10-11T02:19:36Z",
+        "updatedAt": "2026-12-10T01:19:45Z",
         "fileIds": [
-          "1000072197",
+          "1000075390",
           "1000071211"
         ]
       },
@@ -1584,24 +1605,8 @@
           "1000004967",
           "1000004939"
         ]
-      },
-      {
-        "adultContent": false,
-        "createdAt": "2015-10-31T02:19:15Z",
-        "fileSize": 1906,
-        "modCategory": {
-          "categoryId": 8,
-          "name": "Miscellaneous"
-        },
-        "modId": 43899,
-        "name": "Tales and Tallows in Ebonheart (Halloween Mod)",
-        "status": "published",
-        "summary": "Here's a (hopefully) fun little mod for you to enjoy. Head over to Ebonheart and look for Master Pepon. He's dressed in his costume at the docks just outside of the East Empire Company Warehouse. He know's what's up.\n\nHappy Halloween!",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/43899-8-1446257652.jpg",
-        "uid": "429496773499",
-        "updatedAt": "2015-10-31T02:18:17Z"
       }
     ],
-    "totalCount": 107
+    "totalCount": 108
   }
 }

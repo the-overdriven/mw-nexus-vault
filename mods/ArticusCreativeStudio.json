@@ -1,12 +1,42 @@
 {
-  "checkedAt": "2026-12-06T20:06:48.952Z",
+  "checkedAt": "2026-12-12T11:02:59.466Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 113
+        "100": 114
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-08T18:44:11Z",
+        "fileSize": 11659,
+        "modCategory": {
+          "categoryId": 9,
+          "name": "Models and Textures"
+        },
+        "modId": 61186,
+        "name": "DOO - Clavicus Vile's Realm Replacer by Articus",
+        "status": "published",
+        "summary": "Replaces assets from Doors of Oblivion mod (Clavicus Vile's Realm). I wanted to bundle all the graphical improvements into a single pack, but this mod consists of so many assets that it’s better to release them as they become ready. Stay",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61186/61186-1796754966-2050250722.png",
+        "uid": "429496790786",
+        "updatedAt": "2026-12-12T09:04:57Z",
+        "fileIds": [
+          "1000075529",
+          "1000075507",
+          "1000075483",
+          "1000075482",
+          "1000075470",
+          "1000075434",
+          "1000075433",
+          "1000075432",
+          "1000075327",
+          "1000075325",
+          "1000075324",
+          "1000075321"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-10-22T12:16:50Z",
@@ -40,9 +70,9 @@
         "summary": "Replaces Boethiah's Walking Stick staff with new HQ models and HQ atlased textures (2048 px). Changes enchanting to more useful. All you need is to place conteining files to your Morrowind/Data Files directory.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60602/60602-1791997790-129429434.png",
         "uid": "429496790202",
-        "updatedAt": "2026-10-14T17:38:11Z",
+        "updatedAt": "2026-12-11T23:43:48Z",
         "fileIds": [
-          "1000072419"
+          "1000075522"
         ]
       },
       {
@@ -1477,27 +1507,8 @@
         "fileIds": [
           "1000062217"
         ]
-      },
-      {
-        "adultContent": false,
-        "createdAt": "2025-05-07T09:17:04Z",
-        "fileSize": 12189,
-        "modCategory": {
-          "categoryId": 9,
-          "name": "Models and Textures"
-        },
-        "modId": 56509,
-        "name": "Epic Trees - Ascadian Isles",
-        "status": "published",
-        "summary": "Yet another Ascadian Isles tree replacer, based on observation of real trees, supported by Vurt. Effects 2 types of trees, bush and Emperor Parasol. All you need is to place conteining files to your Morrowind/Data directory.Enjoy the game",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56509/56509-1773701571-961547736.jpg",
-        "uid": "429496786109",
-        "updatedAt": "2026-01-25T22:46:35Z",
-        "fileIds": [
-          "1000060254"
-        ]
       }
     ],
-    "totalCount": 113
+    "totalCount": 114
   }
 }

@@ -1,12 +1,33 @@
 {
-  "checkedAt": "2026-12-06T20:12:07.842Z",
+  "checkedAt": "2026-12-12T11:06:17.512Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 11
+        "100": 12
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-09T08:05:28Z",
+        "fileSize": 115,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61018,
+        "name": "A Buyer's Market (ABM) (OpenMW)",
+        "status": "published",
+        "summary": "Merchants trade more realistically: bargaining is harder, costly items pay much less, and so do repeated sales of the same or similar items nearby. Their gold refills gradually, and most of what you pay them is set aside. Most services cost",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61018/61018-1796764549-1659136438.png",
+        "uid": "429496790618",
+        "updatedAt": "2026-12-10T17:56:39Z",
+        "fileIds": [
+          "1000075430",
+          "1000075347",
+          "1000075338"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-11-23T10:48:55Z",
@@ -95,8 +116,9 @@
         "summary": "SBMR dynamically makes all actors (player, creatures, NPCs) slowly regenerate their magicka based on their state: Willpower, intelligence, magicka, fatigue, encumbrance, movement, and specific magic effects.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58254/58254-1771863286-1705235183.png",
         "uid": "429496787854",
-        "updatedAt": "2026-11-18T16:38:27Z",
+        "updatedAt": "2026-12-07T13:52:03Z",
         "fileIds": [
+          "1000075251",
           "1000074362",
           "1000072013",
           "1000071778",
@@ -117,7 +139,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-11-19T16:06:45Z",
-        "fileSize": 135,
+        "fileSize": 138,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -128,8 +150,9 @@
         "summary": "This mod overhauls skill progression by dynamically scaling growth speed based on skill level and usage.It also introduces features like skill uncapping, automatic decay, training caps and dynamic durations, and much more.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57802/57802-1763980992-1326980083.png",
         "uid": "429496787402",
-        "updatedAt": "2026-12-06T16:47:30Z",
+        "updatedAt": "2026-12-08T13:45:26Z",
         "fileIds": [
+          "1000075299",
           "1000075203",
           "1000074946",
           "1000074363",
@@ -227,7 +250,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-11-19T16:06:42Z",
-        "fileSize": 282,
+        "fileSize": 283,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -238,8 +261,9 @@
         "summary": "A leveling mod where your attributes grow automatically as your skills increase.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57801/57801-1763569834-1201781332.png",
         "uid": "429496787401",
-        "updatedAt": "2026-12-06T16:48:50Z",
+        "updatedAt": "2026-12-09T21:52:09Z",
         "fileIds": [
+          "1000075380",
           "1000075204",
           "1000074453",
           "1000074359",
@@ -298,7 +322,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-02-14T10:18:39Z",
-        "fileSize": 603,
+        "fileSize": 605,
         "modCategory": {
           "categoryId": 16,
           "name": "Weapons and Armour"
@@ -309,8 +333,9 @@
         "summary": "Fresh Loot dynamically improves random weapons, armors and clothing, by altering their properties or adding enchantments, and fills random empty soul gems with creature souls. Loots get more exciting and enemies more challenging.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56005/56005-1785225172-1276238880.png",
         "uid": "429496785605",
-        "updatedAt": "2026-12-06T13:55:41Z",
+        "updatedAt": "2026-12-08T13:28:45Z",
         "fileIds": [
+          "1000075295",
           "1000075195",
           "1000074355",
           "1000073877",
@@ -586,7 +611,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-07-15T12:20:55Z",
-        "fileSize": 81,
+        "fileSize": 82,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -597,8 +622,9 @@
         "summary": "Actors with melee attacks will now try to hide themselves if their enemies attack them from a position they cannot reach.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54976/54976-1721043142-824690318.jpeg",
         "uid": "429496784576",
-        "updatedAt": "2026-12-01T17:42:26Z",
+        "updatedAt": "2026-12-07T13:58:45Z",
         "fileIds": [
+          "1000075253",
           "1000074998",
           "1000074351",
           "1000070013",
@@ -635,8 +661,9 @@
         "summary": "Fight Morrowind's broken economy by dynamically altering the difficulty to barter, haggle, and persuade with merchants. It works with any vanilla or added merchant, and it does not alter NPCs' training skills. Settings offer ways to prevent",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54337/54337-1715173471-1846363173.png",
         "uid": "429496783937",
-        "updatedAt": "2026-11-23T16:08:04Z",
+        "updatedAt": "2026-12-09T21:47:30Z",
         "fileIds": [
+          "1000075379",
           "1000074586",
           "1000074354",
           "1000074035",
@@ -693,6 +720,6 @@
         ]
       }
     ],
-    "totalCount": 11
+    "totalCount": 12
   }
 }
