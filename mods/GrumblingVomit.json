@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-12T11:04:51.846Z",
+  "checkedAt": "2026-12-13T19:50:02.078Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 76,
+        "100": 75,
         "101": 1,
         "1413": 8,
         "1704": 1,
@@ -11,25 +11,6 @@
       }
     },
     "nodes": [
-      {
-        "adultContent": false,
-        "createdAt": "2026-12-12T03:28:54Z",
-        "fileSize": 22,
-        "modCategory": {
-          "categoryId": 36,
-          "name": "Immersion"
-        },
-        "modId": 61236,
-        "name": "Devilish Thu'um (OpenMW) for Draugr Race",
-        "status": "published",
-        "summary": "Lets the Draugr from Draugr Race do the Thu'um",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61236/61236-1797046110-1034447793.jpg",
-        "uid": "429496790836",
-        "updatedAt": "2026-12-12T03:28:54Z",
-        "fileIds": [
-          "1000075524"
-        ]
-      },
       {
         "adultContent": false,
         "createdAt": "2026-10-26T22:49:25Z",
@@ -942,23 +923,30 @@
       {
         "adultContent": false,
         "createdAt": "2023-10-24T00:59:31Z",
-        "fileSize": 1432,
+        "fileSize": 1431,
         "modCategory": {
           "categoryId": 11,
           "name": "NPCs"
         },
         "modId": 53653,
-        "name": "Repopulated Waters - Rowing NPCs",
+        "name": "Repopulated Waters - Rowing NPCs (OpenMW)",
         "status": "published",
         "summary": "Adds NPCs in rowboats with various routes to Vvardenfell. OpenMW Only.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/53653/53653-1698108394-1214064982.jpeg",
         "uid": "429496783253",
-        "updatedAt": "2024-02-02T01:22:22Z"
+        "updatedAt": "2026-12-12T17:49:09Z",
+        "fileIds": [
+          "1000075563",
+          "1000042488",
+          "1000042402",
+          "1000041834",
+          "1000040634"
+        ]
       },
       {
         "adultContent": false,
         "createdAt": "2023-10-12T00:16:56Z",
-        "fileSize": 29,
+        "fileSize": 31,
         "modCategory": {
           "categoryId": 8,
           "name": "Miscellaneous"
@@ -969,13 +957,16 @@
         "summary": "Adds a gondola near Seyda Neen you can sail around with. Works in both Vanilla and OpenMW.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/53611/53611-1697069639-1755977254.jpeg",
         "uid": "429496783211",
-        "updatedAt": "2025-01-03T19:42:59Z",
+        "updatedAt": "2026-12-12T21:22:01Z",
         "fileIds": [
-          "1000040645",
+          "1000075579",
+          "1000075582",
+          "1000075580",
           "1000049289",
           "1000040646",
-          "1000040507",
-          "1000040516"
+          "1000040645",
+          "1000040516",
+          "1000040507"
         ]
       },
       {
@@ -1484,6 +1475,6 @@
         "updatedAt": "2022-05-16T17:51:39Z"
       }
     ],
-    "totalCount": 76
+    "totalCount": 75
   }
 }

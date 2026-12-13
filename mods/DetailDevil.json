@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T11:04:12.995Z",
+  "checkedAt": "2026-12-13T19:49:50.755Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -271,19 +271,20 @@
       {
         "adultContent": false,
         "createdAt": "2026-05-01T15:03:54Z",
-        "fileSize": 378,
+        "fileSize": 394,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
         },
         "modId": 58813,
-        "name": "Devilish Thu'um (OpenMW)",
+        "name": "Devilish Thuum (OpenMW)",
         "status": "published",
         "summary": "Brings the ancient Nordic Thu’um to Morrowind as a living part of Nord tradition. Powerful Nords can call upon the voice in combat. Those above level 25 are much more likely to wield it, while weaker Nords only rarely possess such power.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58813/58813-1777554088-1318911638.png",
         "uid": "429496788413",
-        "updatedAt": "2026-07-04T20:06:59Z",
+        "updatedAt": "2026-12-12T12:43:03Z",
         "fileIds": [
+          "1000075539",
           "1000066625",
           "1000063380",
           "1000063361"

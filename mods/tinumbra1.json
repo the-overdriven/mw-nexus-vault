@@ -1,12 +1,31 @@
 {
-  "checkedAt": "2026-12-12T11:08:35.407Z",
+  "checkedAt": "2026-12-13T19:51:10.162Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 13
+        "100": 14
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-12T15:44:06Z",
+        "fileSize": 5583,
+        "modCategory": {
+          "categoryId": 36,
+          "name": "Immersion"
+        },
+        "modId": 61085,
+        "name": "Tin's Accessories (OpenMW)",
+        "status": "published",
+        "summary": "Tribal harness, belt, ankle and foot wraps; a couple of simple bracelets. Accessories of Morrowind required.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61085/61085-1796995744-1565754752.jpg",
+        "uid": "429496790685",
+        "updatedAt": "2026-12-12T16:18:49Z",
+        "fileIds": [
+          "1000075555"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-10-15T11:36:25Z",
@@ -98,13 +117,13 @@
         "summary": "Clothes weigh less, better resting magicka regen, better icons, cure animals, player homes, artifacts nerfed etc.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57929/57929-1790152767-531428970.gif",
         "uid": "429496787529",
-        "updatedAt": "2026-11-16T05:24:22Z",
+        "updatedAt": "2026-12-12T17:36:33Z",
         "fileIds": [
           "1000069200",
+          "1000075561",
           "1000074205",
           "1000072202",
           "1000072200",
-          "1000071873",
           "1000069687",
           "1000067929",
           "1000067892",
@@ -114,6 +133,7 @@
           "1000062726",
           "1000062492",
           "1000062247",
+          "1000071873",
           "1000071340",
           "1000069613"
         ]
@@ -268,6 +288,6 @@
         "updatedAt": "2026-01-20T03:57:25Z"
       }
     ],
-    "totalCount": 13
+    "totalCount": 14
   }
 }

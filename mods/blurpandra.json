@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T11:03:17.596Z",
+  "checkedAt": "2026-12-13T19:49:39.903Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -10,7 +10,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-12-12T03:07:33Z",
-        "fileSize": 0,
+        "fileSize": 238,
         "modCategory": {
           "categoryId": 24,
           "name": "User Interface"
@@ -21,8 +21,10 @@
         "summary": "Pick up Dwemer Coins with a controller, speed-harvest, and more! (OpenMW 0.52+)",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61235/61235-1797044755-839013213.png",
         "uid": "429496790835",
-        "updatedAt": "2026-12-12T03:07:33Z",
+        "updatedAt": "2026-12-13T02:01:23Z",
         "fileIds": [
+          "1000075590",
+          "1000075551",
           "1000075523"
         ]
       },
