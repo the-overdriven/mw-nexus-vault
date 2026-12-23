@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:49:50.043Z",
+  "checkedAt": "2026-12-23T23:15:13.346Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -10,7 +10,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-12-01T19:34:26Z",
-        "fileSize": 343,
+        "fileSize": 780,
         "modCategory": {
           "categoryId": 9,
           "name": "Models and Textures"
@@ -21,16 +21,16 @@
         "summary": "Recolour and personal preference tweaks to 6R4V3Ns Glowing Potions.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61106/61106-1796152585-394023525.png",
         "uid": "429496790706",
-        "updatedAt": "2026-12-04T02:53:14Z",
+        "updatedAt": "2026-12-23T07:45:53Z",
         "fileIds": [
-          "1000075003",
-          "1000075076"
+          "1000076318",
+          "1000075003"
         ]
       },
       {
         "adultContent": false,
         "createdAt": "2026-10-09T16:35:43Z",
-        "fileSize": 324,
+        "fileSize": 328,
         "modCategory": {
           "categoryId": 34,
           "name": "Towns and Villages"
@@ -41,14 +41,16 @@
         "summary": "Updates Akamora, Ammar, Nan Iban, Enamor Dayn, and Sailen to the newer Indoril tileset.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60510/60510-1791562256-1015085457.png",
         "uid": "429496790110",
-        "updatedAt": "2026-11-28T10:23:05Z",
+        "updatedAt": "2026-12-14T18:15:19Z",
         "fileIds": [
-          "1000074617",
+          "1000075739",
           "1000074795",
           "1000074618",
           "1000073969",
           "1000073968",
           "1000073740",
+          "1000075639",
+          "1000074617",
           "1000074600",
           "1000074592",
           "1000073970",
@@ -680,9 +682,11 @@
         "summary": "Adds glow maps to several Glass and Daedric mods.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/53504/53504-1694656986-498508784.png",
         "uid": "429496783104",
-        "updatedAt": "2026-12-09T10:05:38Z",
+        "updatedAt": "2026-12-14T15:26:24Z",
         "fileIds": [
           "1000075343",
+          "1000075715",
+          "1000075714",
           "1000074580",
           "1000069729",
           "1000069728",
@@ -901,7 +905,7 @@
       {
         "adultContent": false,
         "createdAt": "2023-02-19T09:28:59Z",
-        "fileSize": 236,
+        "fileSize": 1324,
         "modCategory": {
           "categoryId": 3,
           "name": "Dungeons and Locations"
@@ -912,12 +916,13 @@
         "summary": "Dagon Fel remade with TR Nord assets.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/52375/52375-1786773901-1771230091.png",
         "uid": "429496781975",
-        "updatedAt": "2026-08-19T10:22:19Z",
+        "updatedAt": "2026-12-13T23:40:13Z",
         "fileIds": [
-          "1000068609",
+          "1000075644",
           "1000068510",
           "1000054997",
           "1000045651",
+          "1000068609",
           "1000068509",
           "1000068422",
           "1000068421",

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:51:28.458Z",
+  "checkedAt": "2026-12-23T23:25:25.709Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -11,7 +11,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-11-15T23:14:39Z",
-        "fileSize": 205057,
+        "fileSize": 185196,
         "modCategory": {
           "categoryId": 9,
           "name": "Models and Textures"
@@ -22,8 +22,10 @@
         "summary": "A statues replacer",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60951/60951-1795958926-1951725631.jpg",
         "uid": "429496790551",
-        "updatedAt": "2026-11-29T18:46:07Z",
+        "updatedAt": "2026-12-21T23:34:33Z",
         "fileIds": [
+          "1000076228",
+          "1000075764",
           "1000074897",
           "1000074874",
           "1000074383",

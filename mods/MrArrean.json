@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:50:25.945Z",
+  "checkedAt": "2026-12-23T23:19:30.802Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -21,8 +21,9 @@
         "summary": "Equip your light with a hotkey and automatically re-equip your shield when the light is unequipped. Now on Nexus",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60740/60740-1792851576-1326373975.png",
         "uid": "429496790340",
-        "updatedAt": "2026-11-07T00:01:42Z",
+        "updatedAt": "2026-12-21T21:17:47Z",
         "fileIds": [
+          "1000076218",
           "1000073733",
           "1000073420",
           "1000073071"
@@ -42,8 +43,9 @@
         "summary": "Converts non-constant effect enchantments on shields into \"on-strike\" or \"on-block\". Self effects will be applied to the shield bearer, target and touch effects to the target or the attacker (if on block) Requires N'Garde 1.5.5 or later",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60588/60588-1792015689-1507123210.png",
         "uid": "429496790188",
-        "updatedAt": "2026-10-15T16:28:10Z",
+        "updatedAt": "2026-12-21T21:15:46Z",
         "fileIds": [
+          "1000076217",
           "1000072473"
         ]
       },
@@ -69,7 +71,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-05-30T01:10:55Z",
-        "fileSize": 118,
+        "fileSize": 476,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -80,8 +82,10 @@
         "summary": "Adds \"dodge\" animations to NPCs that you've attacked but missed. Creating a layer of visual feedback in additional to aural \"whoosh\" that vanilla Morrowind offers. Currently only Humanoid NPCs are covered.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59155/59155-1780193121-1705455658.png",
         "uid": "429496788755",
-        "updatedAt": "2026-11-27T03:13:42Z",
+        "updatedAt": "2026-12-21T21:14:47Z",
         "fileIds": [
+          "1000076214",
+          "1000076146",
           "1000074734",
           "1000065293"
         ]
@@ -89,7 +93,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-04-19T13:17:44Z",
-        "fileSize": 1704,
+        "fileSize": 2086,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -100,10 +104,13 @@
         "summary": "KCD/Tainted Grail/TES4/TES5 etc inspired, modern-ish active block and weapon parry system. And a light combat overhaul",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58658/58658-1776048576-1377273464.png",
         "uid": "429496788258",
-        "updatedAt": "2026-11-27T03:15:58Z",
+        "updatedAt": "2026-12-21T21:15:07Z",
         "fileIds": [
-          "1000074735",
+          "1000076215",
           "1000064015",
+          "1000076207",
+          "1000076147",
+          "1000074735",
           "1000072932",
           "1000072642",
           "1000072585",
@@ -130,7 +137,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-02-26T00:32:46Z",
-        "fileSize": 27,
+        "fileSize": 49,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -141,8 +148,9 @@
         "summary": "Adds a message on in-game holidays and on characters birthday. Tracks character age.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58281/58281-1772491008-1346893352.png",
         "uid": "429496787881",
-        "updatedAt": "2026-09-10T20:53:19Z",
+        "updatedAt": "2026-12-21T21:15:26Z",
         "fileIds": [
+          "1000076216",
           "1000070109",
           "1000070088",
           "1000069406",

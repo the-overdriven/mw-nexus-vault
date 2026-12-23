@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:50:59.999Z",
+  "checkedAt": "2026-12-23T23:23:30.884Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -154,7 +154,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-03-15T15:29:14Z",
-        "fileSize": 184,
+        "fileSize": 92,
         "modCategory": {
           "categoryId": 33,
           "name": "Magic"
@@ -165,13 +165,14 @@
         "summary": "An update to the code of the great Magicka of the Third Era. Requires original mod for assets. Includes a brand new mode, creating a hybrid between full deterministic and dice rolling.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58445/58445-1773588337-1169197189.png",
         "uid": "429496788045",
-        "updatedAt": "2026-04-07T08:03:10Z",
+        "updatedAt": "2026-12-23T16:25:20Z",
         "fileIds": [
+          "1000076336",
           "1000062427",
           "1000062352",
-          "1000061656",
           "1000062177",
-          "1000061690"
+          "1000061690",
+          "1000061656"
         ]
       },
       {

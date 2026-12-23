@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:51:09.534Z",
+  "checkedAt": "2026-12-23T23:23:50.186Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -10,7 +10,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-10-16T20:35:23Z",
-        "fileSize": 2717,
+        "fileSize": 3003,
         "modCategory": {
           "categoryId": 21,
           "name": "Animations"
@@ -21,17 +21,17 @@
         "summary": "*Update* Added a bugfix and better performance patch for Third Person Alt Attacks. // Adds a bit of visual variance to NPC's, by customizing their walk style and adding some extra idle animations. Also provides a few improvements to player",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57633/57633-1760646399-2125603799.png",
         "uid": "429496787233",
-        "updatedAt": "2026-12-06T22:44:43Z",
+        "updatedAt": "2026-12-22T22:21:41Z",
         "fileIds": [
-          "1000075221",
-          "1000075161",
+          "1000076297",
+          "1000076205",
+          "1000076150",
           "1000072427",
           "1000072426",
-          "1000072424",
+          "1000075221",
+          "1000075161",
           "1000075160",
-          "1000074908",
-          "1000072701",
-          "1000072550",
+          "1000072424",
           "1000070303"
         ]
       },

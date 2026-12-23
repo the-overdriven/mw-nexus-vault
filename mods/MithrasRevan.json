@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-13T19:50:25.497Z",
+  "checkedAt": "2026-12-23T23:18:23.968Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 6,
+        "100": 13,
         "130": 9,
         "441": 3,
         "1091": 3,
@@ -14,6 +14,142 @@
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-23T02:55:53Z",
+        "fileSize": 9,
+        "modCategory": {
+          "categoryId": 36,
+          "name": "Immersion"
+        },
+        "modId": 61385,
+        "name": "Activate Windows",
+        "status": "published",
+        "summary": "This is a real mod. Appears as soon as you load or start a new game. Appears on top of everything. Works regardless if you have HUD mods or not. Requires OpenMW",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61385/61385-1797994123-1163481912.png",
+        "uid": "429496790985",
+        "updatedAt": "2026-12-23T02:55:53Z",
+        "fileIds": [
+          "1000076308"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-23T02:12:13Z",
+        "fileSize": 3,
+        "modCategory": {
+          "categoryId": 8,
+          "name": "Miscellaneous"
+        },
+        "modId": 61379,
+        "name": "KILL ALL CLIFF RACERS (via LUA OpenMW)",
+        "status": "published",
+        "summary": "EVERY KIND of Cliff Racer is immediately KILLED on spawn! - even ADDED BY MODS! Yes! It's TRUE - Diseased, Blighted, - EVERYTHING!! It's LUA scripting, baby!",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61379/61379-1797981226-1327070433.png",
+        "uid": "429496790979",
+        "updatedAt": "2026-12-23T02:12:13Z",
+        "fileIds": [
+          "1000076306"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-22T18:05:42Z",
+        "fileSize": 9,
+        "modCategory": {
+          "categoryId": 36,
+          "name": "Immersion"
+        },
+        "modId": 61374,
+        "name": "Lua-based Daedric Armor Drops (and more) OpenMW",
+        "status": "published",
+        "summary": "Dremoras and Saints have a chance to drop pieces of their armor - but Lua-based and doesn't conflict with Leveled Lists or other mods! Configurable, and more features!",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61374/61374-1797960348-279708479.png",
+        "uid": "429496790974",
+        "updatedAt": "2026-12-22T18:05:42Z",
+        "fileIds": [
+          "1000076285"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-21T03:38:05Z",
+        "fileSize": 9,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61365,
+        "name": "TTK - Time to Kill (OpenMW)",
+        "status": "published",
+        "summary": "Adds a configurable damage multiplier for the player, NPCs, and creatures. It also works with other mods that affect damage.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61365/61365-1797819739-869008576.png",
+        "uid": "429496790965",
+        "updatedAt": "2026-12-21T03:38:05Z",
+        "fileIds": [
+          "1000076159"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-20T13:56:02Z",
+        "fileSize": 10,
+        "modCategory": {
+          "categoryId": 36,
+          "name": "Immersion"
+        },
+        "modId": 61354,
+        "name": "Rest Quick Buttons (OpenMW)",
+        "status": "published",
+        "summary": "Adds three quick buttons underneath the vanilla Rest/Wait window, letting you rest or wait for 8 hrs, or until 8 AM/PM",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61354/61354-1797774613-236345542.png",
+        "uid": "429496790954",
+        "updatedAt": "2026-12-20T17:31:37Z",
+        "fileIds": [
+          "1000076127",
+          "1000076107"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-17T04:21:07Z",
+        "fileSize": 70,
+        "modCategory": {
+          "categoryId": 8,
+          "name": "Miscellaneous"
+        },
+        "modId": 61310,
+        "name": "Random Character Creation Roller (OpenMW) v2",
+        "status": "published",
+        "summary": "Provides a random name, race, sex, face and hair, class, and birthsign during character generation. It works with vanilla and alternate chargen.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61310/61310-1797970861-806340035.png",
+        "uid": "429496790910",
+        "updatedAt": "2026-12-20T20:35:03Z",
+        "fileIds": [
+          "1000076138",
+          "1000075903"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-16T00:47:18Z",
+        "fileSize": 21,
+        "modCategory": {
+          "categoryId": 36,
+          "name": "Immersion"
+        },
+        "modId": 61258,
+        "name": "Minimal and Immersive HUD (OpenMW) v2",
+        "status": "published",
+        "summary": "A minimal HUD overhaul designed for immersion. Featuring fading UI elements, independent dynamic crosshairs, screen effects for fatigue and magicka, and more!",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61258/61258-1797919168-822585537.png",
+        "uid": "429496790858",
+        "updatedAt": "2026-12-22T06:01:50Z",
+        "fileIds": [
+          "1000076241",
+          "1000075649"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-05-30T04:07:31Z",
@@ -129,6 +265,6 @@
         ]
       }
     ],
-    "totalCount": 6
+    "totalCount": 13
   }
 }

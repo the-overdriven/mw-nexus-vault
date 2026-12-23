@@ -1,28 +1,51 @@
 {
-  "checkedAt": "2026-12-13T19:49:39.903Z",
+  "checkedAt": "2026-12-23T23:13:58.919Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 25
+        "100": 26
       }
     },
     "nodes": [
       {
         "adultContent": false,
+        "createdAt": "2026-12-17T03:00:05Z",
+        "fileSize": 12885,
+        "modCategory": {
+          "categoryId": 36,
+          "name": "Immersion"
+        },
+        "modId": 61309,
+        "name": "The Urge - Survival Needs",
+        "status": "published",
+        "summary": "The missing piece of survival playthroughs. OpenMW.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61309/61309-1797476171-1046940749.png",
+        "uid": "429496790909",
+        "updatedAt": "2026-12-17T03:00:05Z",
+        "fileIds": [
+          "1000075902"
+        ]
+      },
+      {
+        "adultContent": false,
         "createdAt": "2026-12-12T03:07:33Z",
-        "fileSize": 238,
+        "fileSize": 244,
         "modCategory": {
           "categoryId": 24,
           "name": "User Interface"
         },
         "modId": 61235,
-        "name": "Picker - Automated Activate Button",
+        "name": "Picker - Easy Item Pickup",
         "status": "published",
         "summary": "Pick up Dwemer Coins with a controller, speed-harvest, and more! (OpenMW 0.52+)",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61235/61235-1797044755-839013213.png",
         "uid": "429496790835",
-        "updatedAt": "2026-12-13T02:01:23Z",
+        "updatedAt": "2026-12-17T05:25:19Z",
         "fileIds": [
+          "1000075906",
+          "1000075767",
+          "1000075638",
+          "1000075630",
           "1000075590",
           "1000075551",
           "1000075523"
@@ -170,8 +193,9 @@
         "summary": "Dynamically hides the HUD when you don't need it.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59286/59286-1795852880-442664806.png",
         "uid": "429496788886",
-        "updatedAt": "2026-11-29T20:13:26Z",
+        "updatedAt": "2026-12-20T19:45:54Z",
         "fileIds": [
+          "1000076135",
           "1000074902",
           "1000074861",
           "1000074792",
@@ -236,8 +260,10 @@
         "summary": "(OpenMW) Shield surfing and hang gliding!",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58596/58596-1790826629-813042654.png",
         "uid": "429496788196",
-        "updatedAt": "2026-11-03T03:31:16Z",
+        "updatedAt": "2026-12-20T21:59:46Z",
         "fileIds": [
+          "1000076144",
+          "1000076133",
           "1000073562",
           "1000073417",
           "1000071639",
@@ -614,6 +640,6 @@
         ]
       }
     ],
-    "totalCount": 25
+    "totalCount": 26
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:50:02.078Z",
+  "checkedAt": "2026-12-23T23:17:32.187Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -1176,7 +1176,7 @@
       {
         "adultContent": false,
         "createdAt": "2023-01-30T01:12:01Z",
-        "fileSize": 40149,
+        "fileSize": 52771,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -1184,14 +1184,15 @@
         "modId": 52237,
         "name": "Morrowind Interiors Project (OpenMW)",
         "status": "published",
-        "summary": "Adds exteriors to all interior cells with windows. So far, Molag Mar, Caldera, Pelagiad, Maar Gan, Sadrith Mora, Ebonheart, Skaal Village, and Gnisis.",
+        "summary": "Adds exteriors to all interior cells with windows. WIP.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/52237/52237-1736998879-106150695.jpeg",
         "uid": "429496781837",
-        "updatedAt": "2026-05-04T16:02:03Z",
+        "updatedAt": "2026-12-16T20:06:24Z",
         "fileIds": [
-          "1000063603",
+          "1000075882",
           "1000056095",
           "1000058392",
+          "1000063603",
           "1000051598",
           "1000045516",
           "1000040047",

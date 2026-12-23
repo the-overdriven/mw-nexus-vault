@@ -1,16 +1,36 @@
 {
-  "checkedAt": "2026-12-13T19:50:26.525Z",
+  "checkedAt": "2026-12-23T23:20:17.417Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 12
+        "100": 13
       }
     },
     "nodes": [
       {
         "adultContent": false,
+        "createdAt": "2026-12-19T10:47:39Z",
+        "fileSize": 62,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61275,
+        "name": "Total Recall Multimark",
+        "status": "published",
+        "summary": "Mark several locations and choose where to Recall, with the vanilla Mark and Recall effects of any spell, scroll, enchanted item, potion or ingredient, including those added by mods. Your Intelligence, or a stat you choose, sets how many",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61275/61275-1797584898-1972934171.png",
+        "uid": "429496790875",
+        "updatedAt": "2026-12-22T07:03:41Z",
+        "fileIds": [
+          "1000076242",
+          "1000076031"
+        ]
+      },
+      {
+        "adultContent": false,
         "createdAt": "2026-12-09T08:05:28Z",
-        "fileSize": 115,
+        "fileSize": 130,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -21,8 +41,13 @@
         "summary": "Merchants trade more realistically: bargaining is harder, costly items pay much less, and so do repeated sales of the same or similar items nearby. Their gold refills gradually, and most of what you pay them is set aside. Most services cost",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61018/61018-1796764549-1659136438.png",
         "uid": "429496790618",
-        "updatedAt": "2026-12-10T17:56:39Z",
+        "updatedAt": "2026-12-22T07:39:06Z",
         "fileIds": [
+          "1000076245",
+          "1000076035",
+          "1000075968",
+          "1000075919",
+          "1000075784",
           "1000075430",
           "1000075347",
           "1000075338"
@@ -50,7 +75,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-11-12T15:45:21Z",
-        "fileSize": 70,
+        "fileSize": 75,
         "modCategory": {
           "categoryId": 23,
           "name": "Companions"
@@ -59,10 +84,12 @@
         "name": "Untrapped Creatures",
         "status": "published",
         "summary": "Release the creature in a filled soul gem to fight at your side for a while. Enchant sets your chance and how long it stays, but a strong-willed or high-level creature may turn against you, all the more when you command others. Each one",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60923/60923-1794497832-528594428.png",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60923/60923-1797515951-1103158662.png",
         "uid": "429496790523",
-        "updatedAt": "2026-11-18T16:43:27Z",
+        "updatedAt": "2026-12-22T16:46:48Z",
         "fileIds": [
+          "1000076282",
+          "1000075915",
           "1000074364",
           "1000074094",
           "1000073981"
@@ -71,7 +98,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-04-01T10:16:01Z",
-        "fileSize": 161,
+        "fileSize": 163,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -82,8 +109,9 @@
         "summary": "This mod attempts to rebalance the magic system in Morrowind. This includes spell effects, stock spells, enchantments and potions.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58560/58560-1775037720-1305163994.png",
         "uid": "429496788160",
-        "updatedAt": "2026-11-18T16:32:14Z",
+        "updatedAt": "2026-12-16T12:30:37Z",
         "fileIds": [
+          "1000075863",
           "1000074358",
           "1000073980",
           "1000073967",
@@ -139,7 +167,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-11-19T16:06:45Z",
-        "fileSize": 145,
+        "fileSize": 163,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -150,8 +178,14 @@
         "summary": "This mod overhauls skill progression by dynamically scaling growth speed based on skill level and usage.It also introduces features like skill uncapping, automatic decay, training caps and dynamic durations, and much more.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57802/57802-1763980992-1326980083.png",
         "uid": "429496787402",
-        "updatedAt": "2026-12-13T13:42:13Z",
+        "updatedAt": "2026-12-22T08:20:36Z",
         "fileIds": [
+          "1000076248",
+          "1000075859",
+          "1000075857",
+          "1000075817",
+          "1000075718",
+          "1000075675",
           "1000075611",
           "1000075299",
           "1000075203",
@@ -251,7 +285,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-11-19T16:06:42Z",
-        "fileSize": 1264,
+        "fileSize": 1300,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -262,8 +296,12 @@
         "summary": "A leveling mod where your attributes grow automatically as your skills increase.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57801/57801-1763569834-1201781332.png",
         "uid": "429496787401",
-        "updatedAt": "2026-12-13T13:39:08Z",
+        "updatedAt": "2026-12-16T08:22:01Z",
         "fileIds": [
+          "1000075858",
+          "1000075783",
+          "1000075716",
+          "1000075676",
           "1000075610",
           "1000075380",
           "1000075204",
@@ -324,7 +362,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-02-14T10:18:39Z",
-        "fileSize": 605,
+        "fileSize": 607,
         "modCategory": {
           "categoryId": 16,
           "name": "Weapons and Armour"
@@ -335,8 +373,9 @@
         "summary": "Fresh Loot dynamically improves random weapons, armors and clothing, by altering their properties or adding enchantments, and fills random empty soul gems with creature souls. Loots get more exciting and enemies more challenging.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56005/56005-1785225172-1276238880.png",
         "uid": "429496785605",
-        "updatedAt": "2026-12-08T13:28:45Z",
+        "updatedAt": "2026-12-18T12:02:20Z",
         "fileIds": [
+          "1000075967",
           "1000075295",
           "1000075195",
           "1000074355",
@@ -438,8 +477,9 @@
         "summary": "HBFS is a mod that allows you to change Morrowind's difficulty by various simple means.It is done dynamically for all vanilla or added actors (NPCs or creatures).Settings are provided to adjust the mod to your taste, including player level",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/55542/55542-1733555946-1067346782.png",
         "uid": "429496785142",
-        "updatedAt": "2026-12-02T10:58:27Z",
+        "updatedAt": "2026-12-17T09:27:07Z",
         "fileIds": [
+          "1000075910",
           "1000075024",
           "1000074980",
           "1000074356",
@@ -525,8 +565,9 @@
         "summary": "NPCs and creatures now have means to heal themselves and their partners.This is done dynamically for any vanilla or added actor, if they meet specific criteria.Works with combat teams and with followers.Fair Care increases most fights",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/55293/55293-1727798293-1265411053.png",
         "uid": "429496784893",
-        "updatedAt": "2026-11-24T16:09:03Z",
+        "updatedAt": "2026-12-16T07:38:54Z",
         "fileIds": [
+          "1000075855",
           "1000074630",
           "1000074626",
           "1000074353",
@@ -652,7 +693,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-03-20T11:14:32Z",
-        "fileSize": 52,
+        "fileSize": 56,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -663,8 +704,9 @@
         "summary": "Fight Morrowind's broken economy by dynamically altering the difficulty to barter, haggle, and persuade with merchants. It works with any vanilla or added merchant, and it does not alter NPCs' training skills. Settings offer ways to prevent",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54337/54337-1715173471-1846363173.png",
         "uid": "429496783937",
-        "updatedAt": "2026-12-09T21:47:30Z",
+        "updatedAt": "2026-12-21T09:43:27Z",
         "fileIds": [
+          "1000076166",
           "1000075379",
           "1000074586",
           "1000074354",
@@ -722,6 +764,6 @@
         ]
       }
     ],
-    "totalCount": 12
+    "totalCount": 13
   }
 }

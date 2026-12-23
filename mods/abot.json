@@ -1,15 +1,35 @@
 {
-  "checkedAt": "2026-12-13T19:49:27.568Z",
+  "checkedAt": "2026-12-23T23:12:21.357Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 86,
+        "100": 87,
         "110": 2,
         "1704": 2,
         "2176": 1
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-22T16:36:28Z",
+        "fileSize": 2,
+        "modCategory": {
+          "categoryId": 8,
+          "name": "Miscellaneous"
+        },
+        "modId": 61377,
+        "name": "Hide Helmet",
+        "status": "published",
+        "summary": "Automatically hide helmets. By default it is configured to only hide full head covering helmets on service providers, but you can tweak many options from the MCM control panel",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61377/61377-1797956283-315176917.jpg",
+        "uid": "429496790977",
+        "updatedAt": "2026-12-23T12:28:53Z",
+        "fileIds": [
+          "1000076328",
+          "1000076292"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-09-03T10:21:49Z",
@@ -997,7 +1017,7 @@
       {
         "adultContent": false,
         "createdAt": "2021-12-21T20:58:13Z",
-        "fileSize": 19,
+        "fileSize": 18,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -1008,8 +1028,9 @@
         "summary": "Actors menu to choose who to activate between nearby actors.+ Activation animation, loading doors opening animation, Auto facing, Blink Fix, Immobile actors fix",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/50558/50558-1640119619-176919078.jpeg",
         "uid": "429496780158",
-        "updatedAt": "2026-06-09T08:01:00Z",
+        "updatedAt": "2026-12-14T18:30:24Z",
         "fileIds": [
+          "1000075742",
           "1000065492",
           "1000062775",
           "1000061696",
@@ -1117,7 +1138,7 @@
       {
         "adultContent": false,
         "createdAt": "2021-05-24T11:51:12Z",
-        "fileSize": 34,
+        "fileSize": 37,
         "modCategory": {
           "categoryId": 8,
           "name": "Miscellaneous"
@@ -1128,8 +1149,9 @@
         "summary": "Makes companions (the ones with the short companion local variable set to 1) able to interact with possible loot sources and doors you Alt+Activate, can fix/improve some companions/followers features, detect abot's modded Scenic Travelling",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/49848/49848-1621855473-1234667770.jpeg",
         "uid": "429496779448",
-        "updatedAt": "2026-08-20T19:39:15Z",
+        "updatedAt": "2026-12-14T18:19:13Z",
         "fileIds": [
+          "1000075741",
           "1000068669",
           "1000068047",
           "1000067095",
@@ -1502,33 +1524,34 @@
         "summary": "Automatically synchronizes linked doors locked/unlocked state on activate, lock/unlock by spell, unlock by lockpick, key.Should work great with mods like pursuit enhanced allowing NPCs to chase you through doors and give purpose to the lock",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/46094/46094-1539438285-1279833447.jpeg",
         "uid": "429496775694",
-        "updatedAt": "2025-10-06T19:10:09Z",
+        "updatedAt": "2026-12-21T10:35:56Z",
         "fileIds": [
           "1000057443",
+          "1000076169",
           "1000052743",
-          "1000038495",
-          "1000013717",
-          "1000014493",
-          "1000050099",
           "1000052201",
-          "1000016279",
-          "1000017183",
-          "1000018559",
-          "1000019469",
-          "1000020500",
-          "1000023303",
-          "1000023360",
-          "1000029533",
-          "1000029572",
-          "1000029633",
-          "1000029850",
-          "1000032677",
-          "1000032757",
-          "1000032938",
-          "1000033420",
+          "1000050099",
+          "1000038495",
           "1000033916",
+          "1000033420",
+          "1000032938",
+          "1000032757",
+          "1000032677",
+          "1000029850",
+          "1000029633",
+          "1000029572",
+          "1000029533",
+          "1000023360",
+          "1000023303",
+          "1000020500",
+          "1000019469",
+          "1000018559",
+          "1000017183",
+          "1000016279",
+          "1000014493",
+          "1000014066",
           "1000013967",
-          "1000014066"
+          "1000013717"
         ]
       },
       {
@@ -1656,7 +1679,7 @@
       {
         "adultContent": false,
         "createdAt": "2014-09-24T21:10:31Z",
-        "fileSize": 1091,
+        "fileSize": 1442,
         "modCategory": {
           "categoryId": 8,
           "name": "Miscellaneous"
@@ -1667,7 +1690,15 @@
         "summary": "real time travel Vivec gondoliers",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/43291-1-1411591972.jpg",
         "uid": "429496772891",
-        "updatedAt": "2022-09-19T08:10:16Z"
+        "updatedAt": "2026-12-19T20:30:30Z",
+        "fileIds": [
+          "1000076063",
+          "1000033133",
+          "1000004908",
+          "1000004900",
+          "1000002922",
+          "1000002916"
+        ]
       },
       {
         "adultContent": false,
@@ -1780,24 +1811,8 @@
         "thumbnailUrl": null,
         "uid": "429496772055",
         "updatedAt": "2013-03-23T11:07:32Z"
-      },
-      {
-        "adultContent": false,
-        "createdAt": "2013-03-22T08:24:43Z",
-        "fileSize": 179,
-        "modCategory": {
-          "categoryId": 8,
-          "name": "Miscellaneous"
-        },
-        "modId": 42454,
-        "name": "Scroll Daedric Alphabet",
-        "status": "published",
-        "summary": "After many years playing Morrowind, I still can\\'t read daedric on the fly.\nThis mod replaces the standard scroll mesh with one adding a daedric alphabet note, useful to role play deciphering the scroll in game.\nIt should be compatible with",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/42454-1-1363940365.jpg",
-        "uid": "429496772054",
-        "updatedAt": "2014-05-26T12:03:00Z"
       }
     ],
-    "totalCount": 86
+    "totalCount": 87
   }
 }

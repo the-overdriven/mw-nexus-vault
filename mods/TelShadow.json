@@ -1,18 +1,94 @@
 {
-  "checkedAt": "2026-12-13T19:51:09.694Z",
+  "checkedAt": "2026-12-23T23:23:59.654Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 131,
+        "100": 135,
         "101": 2,
         "120": 99,
         "130": 3,
         "553": 3,
         "3065": 285,
-        "3310": 338
+        "3310": 339
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-22T13:34:11Z",
+        "fileSize": 308,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61336,
+        "name": "ESO Firemoth Alt Start - Restoration Edition",
+        "status": "published",
+        "summary": "This mod adds an ALT start to Morrowind using the same start from ESO: Morrowind.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61336/61336-1797647792-527580400.jpg",
+        "uid": "429496790936",
+        "updatedAt": "2026-12-22T13:34:11Z",
+        "fileIds": [
+          "1000076007"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-19T16:05:09Z",
+        "fileSize": 148,
+        "modCategory": {
+          "categoryId": 3,
+          "name": "Dungeons and Locations"
+        },
+        "modId": 61340,
+        "name": "Slaver's Keep - Restoration Edition",
+        "status": "published",
+        "summary": "This mod adds an exterior styled dungeon for you to slaughter stuff, Firemoth and the Pitt themed stlye.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61340/61340-1797695443-689984096.jpg",
+        "uid": "429496790940",
+        "updatedAt": "2026-12-19T16:05:09Z",
+        "fileIds": [
+          "1000076046"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-18T18:06:29Z",
+        "fileSize": 4,
+        "modCategory": {
+          "categoryId": 17,
+          "name": "Modders Resources and Tutorials"
+        },
+        "modId": 61329,
+        "name": "Dwemer Sub - (Modders Resource)",
+        "status": "published",
+        "summary": "Smaller dwemer submarine, Based on my much larger version from 2019 but also includes an interior",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61329/61329-1797616961-18434146.jpg",
+        "uid": "429496790929",
+        "updatedAt": "2026-12-18T18:06:29Z",
+        "fileIds": [
+          "1000075983"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-17T01:44:58Z",
+        "fileSize": 30,
+        "modCategory": {
+          "categoryId": 3,
+          "name": "Dungeons and Locations"
+        },
+        "modId": 61308,
+        "name": "Fortress of Skaar - Restoration Edition",
+        "status": "published",
+        "summary": "Adds an imperial sea fort dungeon named fortress of skaar, North-West of Arkngthunch-Sturdumz",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61308/61308-1797472374-687945407.jpg",
+        "uid": "429496790908",
+        "updatedAt": "2026-12-17T01:44:58Z",
+        "fileIds": [
+          "1000075899"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2024-11-30T11:29:12Z",
@@ -1237,72 +1313,8 @@
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/47252/47252-1571918066-766181066.png",
         "uid": "429496776852",
         "updatedAt": "2019-10-24T12:03:15Z"
-      },
-      {
-        "adultContent": false,
-        "createdAt": "2019-10-02T02:27:23Z",
-        "fileSize": 3168,
-        "modCategory": {
-          "categoryId": 29,
-          "name": "Overhauls"
-        },
-        "modId": 47206,
-        "name": "Tel Vos Overhaul XTREME",
-        "status": "published",
-        "summary": "This overhaul replaces and overhauls, The exterior of Tel Vos and its interiors, this also includes its Dungeon which has been extended by 10-11 cells and an extra dungeon of 5 cells.",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/47206/47206-1569982561-1977746971.png",
-        "uid": "429496776806",
-        "updatedAt": "2019-10-29T01:09:14Z"
-      },
-      {
-        "adultContent": false,
-        "createdAt": "2019-09-28T22:55:13Z",
-        "fileSize": 5376,
-        "modCategory": {
-          "categoryId": 5,
-          "name": "Guilds/Factions"
-        },
-        "modId": 47202,
-        "name": "-Order of Sanctity-",
-        "status": "published",
-        "summary": "A group of Imperial Knights have been commissioned by the Elder Council to oversee the potential threat of invasion from Dagoth Ur's blighted abominations and any other unnatural creatures that may threaten the Empire. Stationed at the old",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/47202/47202-1569710930-1255495396.jpeg",
-        "uid": "429496776802",
-        "updatedAt": "2019-09-28T22:55:13Z"
-      },
-      {
-        "adultContent": false,
-        "createdAt": "2019-09-28T22:28:31Z",
-        "fileSize": 524,
-        "modCategory": {
-          "categoryId": 3,
-          "name": "Dungeons and Locations"
-        },
-        "modId": 47201,
-        "name": "-Tel Felisa-",
-        "status": "published",
-        "summary": "In Tel Felisa you will discover and work to destroy a spy amongst the Telvanni Council. Where you will be sent to discover whole new landmass, city, and sprawling dungeon for you to explore!",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/47201/47201-1569709044-824366433.jpeg",
-        "uid": "429496776801",
-        "updatedAt": "2019-09-28T22:28:31Z"
-      },
-      {
-        "adultContent": false,
-        "createdAt": "2019-06-03T22:54:29Z",
-        "fileSize": 461,
-        "modCategory": {
-          "categoryId": 3,
-          "name": "Dungeons and Locations"
-        },
-        "modId": 46882,
-        "name": "Veteran Dungeon Pack",
-        "status": "published",
-        "summary": "All four of the veteran dungeons that i made in the may modathon 2019.. all in one esp...",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/46882/46882-1559601950-2052889689.png",
-        "uid": "429496776482",
-        "updatedAt": "2019-06-29T17:29:07Z"
       }
     ],
-    "totalCount": 131
+    "totalCount": 135
   }
 }

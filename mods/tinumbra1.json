@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:51:10.162Z",
+  "checkedAt": "2026-12-23T23:24:46.534Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -12,8 +12,8 @@
         "createdAt": "2026-12-12T15:44:06Z",
         "fileSize": 5583,
         "modCategory": {
-          "categoryId": 36,
-          "name": "Immersion"
+          "categoryId": 7,
+          "name": "Items, Objects, and Clothes"
         },
         "modId": 61085,
         "name": "Tin's Accessories (OpenMW)",
@@ -87,7 +87,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-06-14T17:24:22Z",
-        "fileSize": 2758,
+        "fileSize": 2759,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -98,8 +98,9 @@
         "summary": "Turn light sources off and on. Sneaking away from light gives you chameleon effect. +RU",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59344/59344-1781457753-1723963581.jpg",
         "uid": "429496788944",
-        "updatedAt": "2026-12-01T06:52:24Z",
+        "updatedAt": "2026-12-17T06:52:01Z",
         "fileIds": [
+          "1000075907",
           "1000074976"
         ]
       },
@@ -117,12 +118,12 @@
         "summary": "Clothes weigh less, better resting magicka regen, better icons, cure animals, player homes, artifacts nerfed etc.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57929/57929-1790152767-531428970.gif",
         "uid": "429496787529",
-        "updatedAt": "2026-12-12T17:36:33Z",
+        "updatedAt": "2026-12-18T06:18:24Z",
         "fileIds": [
           "1000069200",
+          "1000075958",
           "1000075561",
           "1000074205",
-          "1000072202",
           "1000072200",
           "1000069687",
           "1000067929",
@@ -133,27 +134,27 @@
           "1000062726",
           "1000062492",
           "1000062247",
-          "1000071873",
-          "1000071340",
-          "1000069613"
+          "1000072202"
         ]
       },
       {
         "adultContent": false,
         "createdAt": "2025-12-12T16:09:16Z",
-        "fileSize": 2159,
+        "fileSize": 2163,
         "modCategory": {
-          "categoryId": 29,
-          "name": "Overhauls"
+          "categoryId": 33,
+          "name": "Magic"
         },
         "modId": 57820,
         "name": "Sane Magic Nerf (OpenMW)",
         "status": "published",
-        "summary": "Adds consequences or limitations to Necromancy, Levitation, Charm, summoning, Fortify effects. Fixes SlowFall. TR included. +RU",
+        "summary": "Consequences or limitations for Necromancy, Levitation, Charm, summoning, Fortify effects. SlowFall fix. TR included. +RU",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57820/57820-1775478445-890398478.jpg",
         "uid": "429496787420",
-        "updatedAt": "2026-12-11T20:17:48Z",
+        "updatedAt": "2026-12-20T19:30:48Z",
         "fileIds": [
+          "1000076134",
+          "1000075813",
           "1000075515",
           "1000075363"
         ]
@@ -181,7 +182,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-11-11T14:41:58Z",
-        "fileSize": 9,
+        "fileSize": 8,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -192,7 +193,11 @@
         "summary": "Merchants will only purchase home-brews from a skilled, reputable alchemist. And only certain factions will buy your poisons. +RU",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57757/57757-1762841594-1966040782.jpg",
         "uid": "429496787357",
-        "updatedAt": "2026-03-30T05:03:08Z"
+        "updatedAt": "2026-12-17T18:06:04Z",
+        "fileIds": [
+          "1000075925",
+          "1000062108"
+        ]
       },
       {
         "adultContent": false,
@@ -203,7 +208,7 @@
           "name": "Immersion"
         },
         "modId": 57583,
-        "name": "Scribo - Write on Paper (OpenMW)",
+        "name": "Scribo - Write on Paper - Copy Scrolls (OpenMW)",
         "status": "published",
         "summary": "Write on different paper and in a blank book. Copy books, magic scrolls and notes. +RU",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57583/57583-1761796003-884952759.png",
@@ -260,8 +265,8 @@
         "createdAt": "2025-09-06T16:58:45Z",
         "fileSize": 138,
         "modCategory": {
-          "categoryId": 36,
-          "name": "Immersion"
+          "categoryId": 4,
+          "name": "Gameplay"
         },
         "modId": 57411,
         "name": "Trained Lungs - Hold Your Breath (OpenMW)",

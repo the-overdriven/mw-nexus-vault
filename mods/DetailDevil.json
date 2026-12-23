@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:49:50.755Z",
+  "checkedAt": "2026-12-23T23:15:59.114Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -9,8 +9,42 @@
     "nodes": [
       {
         "adultContent": false,
+        "createdAt": "2026-12-16T22:24:41Z",
+        "fileSize": 1821,
+        "modCategory": {
+          "categoryId": 33,
+          "name": "Magic"
+        },
+        "modId": 61305,
+        "name": "Devilish Elemental Spells (OpenMW)",
+        "status": "published",
+        "summary": "Visually overhauls all fire, frost and shock spells (yes, shields, self-made and modded spells too) and adds new game mechanics to them.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61305/61305-1797724347-244360852.png",
+        "uid": "429496790905",
+        "updatedAt": "2026-12-22T02:43:04Z",
+        "fileIds": [
+          "1000076238",
+          "1000076236",
+          "1000076235",
+          "1000076224",
+          "1000076189",
+          "1000076187",
+          "1000076182",
+          "1000076148",
+          "1000076116",
+          "1000076113",
+          "1000076066",
+          "1000076000",
+          "1000075991",
+          "1000075938",
+          "1000075892",
+          "1000075889"
+        ]
+      },
+      {
+        "adultContent": false,
         "createdAt": "2026-11-21T00:21:34Z",
-        "fileSize": 5,
+        "fileSize": 7,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -21,9 +55,10 @@
         "summary": "This mod extinguishes lights in unoccupied interiors, leaving tombs, caves, and empty homes in darkness. Relight them using a torch, candle, or fire spell.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60991/60991-1795372865-1284592330.png",
         "uid": "429496790591",
-        "updatedAt": "2026-11-23T21:06:27Z",
+        "updatedAt": "2026-12-21T22:25:25Z",
         "fileIds": [
-          "1000074599",
+          "1000076226",
+          "1000076225",
           "1000074585",
           "1000074573",
           "1000074560",
@@ -74,7 +109,7 @@
         "name": "Devilish Tundra Grazelands (OpenMW)",
         "status": "published",
         "summary": "A re-interpretation of the Grazelands region into a tundra region using landscape textures and groundcover.",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60902/60902-1794173529-710843240.png",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60902/60902-1797114650-2118701238.png",
         "uid": "429496790502",
         "updatedAt": "2026-11-21T20:00:58Z",
         "fileIds": [
@@ -149,28 +184,6 @@
           "1000071418",
           "1000071371",
           "1000071342"
-        ]
-      },
-      {
-        "adultContent": false,
-        "createdAt": "2026-09-26T02:14:21Z",
-        "fileSize": 26,
-        "modCategory": {
-          "categoryId": 33,
-          "name": "Magic"
-        },
-        "modId": 60370,
-        "name": "Devilish Magic Shield  Effects (OpenMW)",
-        "status": "published",
-        "summary": "This mod overhauls the magic \"Shield\", \"Fire Shield\", \"Frost Shield\", \"Lightning Shield\" effects by making the bubble customizable in colors, opacity, distortion, size, impact effects and more using a new shader-lua approach to magic.",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60370/60370-1790390679-979690158.png",
-        "uid": "429496789970",
-        "updatedAt": "2026-09-26T17:09:48Z",
-        "fileIds": [
-          "1000071276",
-          "1000071272",
-          "1000071261",
-          "1000071233"
         ]
       },
       {
@@ -336,7 +349,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-01-05T23:37:46Z",
-        "fileSize": 203,
+        "fileSize": 2122,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -347,8 +360,11 @@
         "summary": "Adds birds and cliffracers everywhere you go.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58046/58046-1767657598-1617452014.png",
         "uid": "429496787646",
-        "updatedAt": "2026-10-21T22:41:12Z",
+        "updatedAt": "2026-12-17T22:06:59Z",
         "fileIds": [
+          "1000075941",
+          "1000075755",
+          "1000075754",
           "1000072852",
           "1000071746",
           "1000069967",
@@ -543,8 +559,9 @@
         "summary": "Allows the player to trigger sitting, praying and laying animations with hotkeys they can configure in the setting. It also lowers the camera in first person.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/55660/55660-1735255731-190089970.png",
         "uid": "429496785260",
-        "updatedAt": "2026-11-02T19:07:03Z",
+        "updatedAt": "2026-12-14T13:12:24Z",
         "fileIds": [
+          "1000075693",
           "1000073546",
           "1000049063"
         ]

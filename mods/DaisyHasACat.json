@@ -1,15 +1,33 @@
 {
-  "checkedAt": "2026-12-13T19:49:49.824Z",
+  "checkedAt": "2026-12-23T23:14:36.435Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 29,
+        "100": 30,
         "110": 2,
-        "130": 1,
-        "4187": 1
+        "130": 1
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-20T05:00:33Z",
+        "fileSize": 9578,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61346,
+        "name": "TVA TemPad",
+        "status": "published",
+        "summary": "Creates a tool called a TemPad from the TVA in the Marvel Studios Loki Show. Allows time travel, and portals between places.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61346/61346-1797725119-655147711.jpg",
+        "uid": "429496790946",
+        "updatedAt": "2026-12-20T05:00:33Z",
+        "fileIds": [
+          "1000076085"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-05-04T12:21:37Z",
@@ -197,7 +215,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-05-01T05:30:02Z",
-        "fileSize": 27,
+        "fileSize": 33,
         "modCategory": {
           "categoryId": 7,
           "name": "Items, Objects, and Clothes"
@@ -208,9 +226,9 @@
         "summary": "Adds a short questline, after which you will be able to throw globes at creatures or people, capturing them inside. They can then be released to do your bidding, or be displayed at your home.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54526/54526-1714539206-367766079.png",
         "uid": "429496784126",
-        "updatedAt": "2024-05-27T22:50:26Z",
+        "updatedAt": "2026-12-19T03:14:22Z",
         "fileIds": [
-          "1000045178",
+          "1000076011",
           "1000044228",
           "1000044226"
         ]
@@ -299,7 +317,7 @@
       {
         "adultContent": false,
         "createdAt": "2023-07-31T00:15:11Z",
-        "fileSize": 5084,
+        "fileSize": 5168,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -310,12 +328,21 @@
         "summary": "Adds two airships, which are versatile and movable. OpenMW 0.49 is required.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/53322/53322-1690762345-1893971318.png",
         "uid": "429496782922",
-        "updatedAt": "2025-04-14T13:35:54Z"
+        "updatedAt": "2026-12-16T16:49:44Z",
+        "fileIds": [
+          "1000075874",
+          "1000051922",
+          "1000075869",
+          "1000051932",
+          "1000039534",
+          "1000039487",
+          "1000039479"
+        ]
       },
       {
         "adultContent": false,
         "createdAt": "2023-07-27T02:00:31Z",
-        "fileSize": 18,
+        "fileSize": 36,
         "modCategory": {
           "categoryId": 33,
           "name": "Magic"
@@ -326,8 +353,9 @@
         "summary": "OpenMW 0.52 or newer required. Allows the player to have multiple marked locations. Very configurable, uses lua to allow marking of any location.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/53260/53260-1796406578-896037286.png",
         "uid": "429496782860",
-        "updatedAt": "2026-12-04T17:50:16Z",
+        "updatedAt": "2026-12-19T02:24:31Z",
         "fileIds": [
+          "1000076005",
           "1000056624",
           "1000075098",
           "1000039983",
@@ -557,6 +585,6 @@
         "updatedAt": "2022-05-25T13:35:13Z"
       }
     ],
-    "totalCount": 29
+    "totalCount": 30
   }
 }

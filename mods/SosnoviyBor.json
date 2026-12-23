@@ -1,12 +1,31 @@
 {
-  "checkedAt": "2026-12-13T19:50:50.356Z",
+  "checkedAt": "2026-12-23T23:22:52.464Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 55
+        "100": 56
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-20T06:24:21Z",
+        "fileSize": 3,
+        "modCategory": {
+          "categoryId": 36,
+          "name": "Immersion"
+        },
+        "modId": 61350,
+        "name": "I Have a Mouth and I Don't Have to Scream (OpenMW)",
+        "status": "published",
+        "summary": "Interrups NPC voice lines on physical hits and while unde silence or paralyze effects.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61350/61350-1797747621-76410599.png",
+        "uid": "429496790950",
+        "updatedAt": "2026-12-22T06:01:42Z",
+        "fileIds": [
+          "1000076240"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-12-03T13:46:37Z",
@@ -410,19 +429,20 @@
       {
         "adultContent": false,
         "createdAt": "2026-06-19T10:38:46Z",
-        "fileSize": 165,
+        "fileSize": 378,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
         },
         "modId": 59384,
-        "name": "Best Friends Forever (OpenMW)",
+        "name": "Best Friends Forever - Follower HUD and QoL (OpenMW)",
         "status": "published",
-        "summary": "A collection of utilities for followers made with performance in mind. Follower HUD, teleportation, immortality and more. Modernized Attend Me, if you will.",
+        "summary": "What if I said that your followers don't have to feel like a burden? That you can get modern follower experience in this fossil of a game?",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59384/59384-1781861215-895215961.jpg",
         "uid": "429496788984",
-        "updatedAt": "2026-11-16T23:28:06Z",
+        "updatedAt": "2026-12-16T02:22:08Z",
         "fileIds": [
+          "1000075836",
           "1000074247",
           "1000067619"
         ]
@@ -852,9 +872,9 @@
         "summary": "Library for centralized and convenient follower tracking.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58053/58053-1767793455-1762329405.png",
         "uid": "429496787653",
-        "updatedAt": "2026-11-15T02:53:13Z",
+        "updatedAt": "2026-12-14T19:27:47Z",
         "fileIds": [
-          "1000074134",
+          "1000075746",
           "1000073085",
           "1000065930"
         ]
@@ -873,9 +893,9 @@
         "summary": "Rebelling followers begone!",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57975/57975-1766605107-1861789311.jpg",
         "uid": "429496787575",
-        "updatedAt": "2026-11-14T23:46:03Z",
+        "updatedAt": "2026-12-16T01:37:06Z",
         "fileIds": [
-          "1000074122",
+          "1000075835",
           "1000073105"
         ]
       },
@@ -1102,6 +1122,6 @@
         ]
       }
     ],
-    "totalCount": 55
+    "totalCount": 56
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:50:45.934Z",
+  "checkedAt": "2026-12-23T23:21:52.405Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -7,7 +7,7 @@
         "1303": 3,
         "2696": 1,
         "4187": 1,
-        "9791": 17
+        "9791": 18
       }
     },
     "nodes": [
@@ -278,7 +278,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-12-13T05:37:56Z",
-        "fileSize": 28349,
+        "fileSize": 28348,
         "modCategory": {
           "categoryId": 33,
           "name": "Magic"
@@ -289,8 +289,9 @@
         "summary": "Overhauls elemental shields with proper damage scaling, configurable effects (slow, stun, weakness), VFX replacer included.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57915/57915-1765601664-814028927.png",
         "uid": "429496787515",
-        "updatedAt": "2026-04-29T13:54:59Z",
+        "updatedAt": "2026-12-18T23:34:44Z",
         "fileIds": [
+          "1000076002",
           "1000063222",
           "1000059596",
           "1000059587",
@@ -414,7 +415,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-09-27T02:11:10Z",
-        "fileSize": 1860,
+        "fileSize": 1817,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -425,8 +426,9 @@
         "summary": "Outdoor decorative lanterns, torches and lights only turn on at night",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57510/57510-1758980305-504693264.png",
         "uid": "429496787110",
-        "updatedAt": "2026-12-01T12:40:32Z",
+        "updatedAt": "2026-12-22T22:27:23Z",
         "fileIds": [
+          "1000076298",
           "1000074860",
           "1000073993",
           "1000066569",
@@ -626,11 +628,12 @@
         "summary": "UI Mod with support for external recipes",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57247/57247-1794336822-198270719.png",
         "uid": "429496786847",
-        "updatedAt": "2026-11-10T18:46:21Z",
+        "updatedAt": "2026-12-22T22:03:55Z",
         "fileIds": [
-          "1000073906",
+          "1000076296",
           "1000064163",
           "1000073902",
+          "1000073906",
           "1000064724",
           "1000064243",
           "1000064162",
@@ -1120,7 +1123,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-07-10T16:00:27Z",
-        "fileSize": 1224,
+        "fileSize": 1223,
         "modCategory": {
           "categoryId": 24,
           "name": "User Interface"
@@ -1131,10 +1134,11 @@
         "summary": "Can be configured however you like",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/54954/54954-1720627196-1122408717.png",
         "uid": "429496784554",
-        "updatedAt": "2026-06-01T02:21:35Z",
+        "updatedAt": "2026-12-21T12:05:08Z",
         "fileIds": [
-          "1000065058",
+          "1000076175",
           "1000047008",
+          "1000065058",
           "1000060942",
           "1000059599",
           "1000059578",

@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-13T19:51:00.323Z",
+  "checkedAt": "2026-12-23T23:23:41.071Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 51
+        "100": 56
       }
     },
     "nodes": [
@@ -68,8 +68,9 @@
         "summary": "Collection of patches that don't deserve their own page.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59750/59750-1785651337-1725142916.png",
         "uid": "429496789350",
-        "updatedAt": "2026-12-12T11:09:15Z",
+        "updatedAt": "2026-12-20T18:00:33Z",
         "fileIds": [
+          "1000076130",
           "1000075536",
           "1000073029",
           "1000073028"
@@ -296,6 +297,38 @@
       },
       {
         "adultContent": false,
+        "createdAt": "2025-10-15T19:14:24Z",
+        "fileSize": 998,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 57627,
+        "name": "Strident Runner Riding (OpenMW)",
+        "status": "published",
+        "summary": "Explore the lands of Cyrodiil on a Strident Runner.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57627/57627-1760554398-1929212081.png",
+        "uid": "429496787227",
+        "updatedAt": "2025-10-15T19:14:24Z"
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2025-10-11T15:53:35Z",
+        "fileSize": 9865,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 57552,
+        "name": "Boar Riding (OpenMW)",
+        "status": "published",
+        "summary": "Explore the lands of Solstheim on a Boar.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57552/57552-1760197847-1288650675.png",
+        "uid": "429496787152",
+        "updatedAt": "2025-10-11T15:53:35Z"
+      },
+      {
+        "adultContent": false,
         "createdAt": "2025-10-05T08:30:51Z",
         "fileSize": 408,
         "modCategory": {
@@ -314,6 +347,38 @@
           "1000063515",
           "1000063514"
         ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2025-07-26T06:48:49Z",
+        "fileSize": 212,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 57187,
+        "name": "Nix-Mount Riding (OpenMW)",
+        "status": "published",
+        "summary": "Explore the lands of Morrowind on a Nix-Mount.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57187/57187-1753512148-32906660.png",
+        "uid": "429496786787",
+        "updatedAt": "2025-09-22T17:41:37Z"
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2025-06-24T10:14:22Z",
+        "fileSize": 9865,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 57006,
+        "name": "Windhelm Horse Riding (OpenMW)",
+        "status": "published",
+        "summary": "Explore the lands around Windhelm with a horse.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57006/57006-1750759440-1562403768.png",
+        "uid": "429496786606",
+        "updatedAt": "2025-09-22T17:42:55Z"
       },
       {
         "adultContent": false,
@@ -457,6 +522,22 @@
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56448/56448-1746080328-997846127.png",
         "uid": "429496786048",
         "updatedAt": "2025-05-01T06:49:23Z"
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2025-04-25T16:07:33Z",
+        "fileSize": 9865,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 56409,
+        "name": "Donkey Riding (OpenMW)",
+        "status": "published",
+        "summary": "Explore the lands of Morrowind on a Donkey.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56409/56409-1745596953-711752349.png",
+        "uid": "429496786009",
+        "updatedAt": "2025-09-22T17:40:15Z"
       },
       {
         "adultContent": false,
@@ -972,6 +1053,6 @@
         "updatedAt": "2017-07-10T17:59:40Z"
       }
     ],
-    "totalCount": 51
+    "totalCount": 56
   }
 }
