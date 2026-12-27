@@ -1,12 +1,36 @@
 {
-  "checkedAt": "2026-12-23T23:13:58.919Z",
+  "checkedAt": "2026-12-27T21:21:07.771Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 26
+        "100": 27
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-26T04:36:10Z",
+        "fileSize": 33,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61432,
+        "name": "Minor Diseases",
+        "status": "published",
+        "summary": "Adds 9 new common diseases caught in novel ways. OpenMW.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61432/61432-1798290748-1674949351.png",
+        "uid": "429496791032",
+        "updatedAt": "2026-12-26T22:27:57Z",
+        "fileIds": [
+          "1000076581",
+          "1000076559",
+          "1000076558",
+          "1000076539",
+          "1000076515",
+          "1000076509"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-12-17T03:00:05Z",
@@ -29,7 +53,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-12-12T03:07:33Z",
-        "fileSize": 244,
+        "fileSize": 245,
         "modCategory": {
           "categoryId": 24,
           "name": "User Interface"
@@ -37,11 +61,12 @@
         "modId": 61235,
         "name": "Picker - Easy Item Pickup",
         "status": "published",
-        "summary": "Pick up Dwemer Coins with a controller, speed-harvest, and more! (OpenMW 0.52+)",
+        "summary": "Pick up Dwemer Coins with a controller, speed-harvest, and more! (OpenMW 0.51+)",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61235/61235-1797044755-839013213.png",
         "uid": "429496790835",
-        "updatedAt": "2026-12-17T05:25:19Z",
+        "updatedAt": "2026-12-26T01:09:30Z",
         "fileIds": [
+          "1000076500",
           "1000075906",
           "1000075767",
           "1000075638",
@@ -218,8 +243,9 @@
         "summary": "Start the game in debt. Uses the Character Traits Framework.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58863/58863-1779748842-1642858367.png",
         "uid": "429496788463",
-        "updatedAt": "2026-05-25T22:36:09Z",
+        "updatedAt": "2026-12-26T01:29:27Z",
         "fileIds": [
+          "1000076501",
           "1000064619",
           "1000063465"
         ]
@@ -260,8 +286,9 @@
         "summary": "(OpenMW) Shield surfing and hang gliding!",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58596/58596-1790826629-813042654.png",
         "uid": "429496788196",
-        "updatedAt": "2026-12-20T21:59:46Z",
+        "updatedAt": "2026-12-26T01:39:05Z",
         "fileIds": [
+          "1000076503",
           "1000076144",
           "1000076133",
           "1000073562",
@@ -640,6 +667,6 @@
         ]
       }
     ],
-    "totalCount": 26
+    "totalCount": 27
   }
 }

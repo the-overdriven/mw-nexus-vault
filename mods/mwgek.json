@@ -1,12 +1,31 @@
 {
-  "checkedAt": "2026-12-23T23:20:17.310Z",
+  "checkedAt": "2026-12-27T21:24:42.160Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 25
+        "100": 26
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-24T11:26:17Z",
+        "fileSize": 2274,
+        "modCategory": {
+          "categoryId": 13,
+          "name": "Quests and Adventures"
+        },
+        "modId": 61405,
+        "name": "Gluhwein 2026 - Tel Noel",
+        "status": "published",
+        "summary": "Tel Mora has been transformed into a winter wonderland, blanketed in snow and brimming with Saturalia cheer... But something sinister lurks beneath the festive festivities. What dark force threatens to steal the joy from the season?",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61405/61405-1798109613-165180545.png",
+        "uid": "429496791005",
+        "updatedAt": "2026-12-24T11:26:17Z",
+        "fileIds": [
+          "1000076398"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2025-12-22T20:45:08Z",
@@ -309,7 +328,7 @@
       {
         "adultContent": false,
         "createdAt": "2022-12-19T22:10:08Z",
-        "fileSize": 46147,
+        "fileSize": 37792,
         "modCategory": {
           "categoryId": 34,
           "name": "Towns and Villages"
@@ -320,8 +339,9 @@
         "summary": "The town of Seyda Neen has been preparing for the annual Saturalia festival. Sip some Glühwein, get your Saturalia sweater and join in the fun with the locals. But keep an eye out, someone might be trying to disturb the festivities...",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/52079/52079-1671481571-1164011482.jpeg",
         "uid": "429496781679",
-        "updatedAt": "2025-12-23T08:57:45Z",
+        "updatedAt": "2026-12-24T12:33:54Z",
         "fileIds": [
+          "1000076402",
           "1000059436",
           "1000048672",
           "1000034209"
@@ -479,6 +499,6 @@
         "updatedAt": "2022-05-01T08:37:54Z"
       }
     ],
-    "totalCount": 25
+    "totalCount": 26
   }
 }

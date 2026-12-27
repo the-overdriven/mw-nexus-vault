@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T23:12:21.357Z",
+  "checkedAt": "2026-12-27T21:20:37.773Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -13,7 +13,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-12-22T16:36:28Z",
-        "fileSize": 2,
+        "fileSize": 3,
         "modCategory": {
           "categoryId": 8,
           "name": "Miscellaneous"
@@ -24,8 +24,10 @@
         "summary": "Automatically hide helmets. By default it is configured to only hide full head covering helmets on service providers, but you can tweak many options from the MCM control panel",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61377/61377-1797956283-315176917.jpg",
         "uid": "429496790977",
-        "updatedAt": "2026-12-23T12:28:53Z",
+        "updatedAt": "2026-12-27T13:47:58Z",
         "fileIds": [
+          "1000076619",
+          "1000076476",
           "1000076328",
           "1000076292"
         ]
@@ -812,7 +814,11 @@
         "summary": "Try and fix non-detectable keys.Latest MWSE-Lua required",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/51913/51913-1666452979-981990754.jpeg",
         "uid": "429496781513",
-        "updatedAt": "2022-10-22T15:57:11Z"
+        "updatedAt": "2026-12-27T13:52:52Z",
+        "fileIds": [
+          "1000076622",
+          "1000033426"
+        ]
       },
       {
         "adultContent": false,

@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-23T23:23:59.654Z",
+  "checkedAt": "2026-12-27T21:25:33.571Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 135,
+        "100": 136,
         "101": 2,
         "120": 99,
         "130": 3,
@@ -13,6 +13,25 @@
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-24T12:12:25Z",
+        "fileSize": 8,
+        "modCategory": {
+          "categoryId": 17,
+          "name": "Modders Resources and Tutorials"
+        },
+        "modId": 61335,
+        "name": "Castle - (Modders Resource)",
+        "status": "published",
+        "summary": "Adds a huge castle exterior modders resource.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61335/61335-1797647043-881586151.jpg",
+        "uid": "429496790935",
+        "updatedAt": "2026-12-24T12:12:25Z",
+        "fileIds": [
+          "1000076006"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-12-22T13:34:11Z",
@@ -46,8 +65,9 @@
         "summary": "This mod adds an exterior styled dungeon for you to slaughter stuff, Firemoth and the Pitt themed stlye.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61340/61340-1797695443-689984096.jpg",
         "uid": "429496790940",
-        "updatedAt": "2026-12-19T16:05:09Z",
+        "updatedAt": "2026-12-25T15:58:30Z",
         "fileIds": [
+          "1000076480",
           "1000076046"
         ]
       },
@@ -1297,24 +1317,8 @@
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/47255/47255-1571940899-1552172293.png",
         "uid": "429496776855",
         "updatedAt": "2024-07-05T11:48:14Z"
-      },
-      {
-        "adultContent": false,
-        "createdAt": "2019-10-24T12:03:15Z",
-        "fileSize": 3078,
-        "modCategory": {
-          "categoryId": 5,
-          "name": "Guilds/Factions"
-        },
-        "modId": 47252,
-        "name": "Castle Volkihar",
-        "status": "published",
-        "summary": "Clan Volkihar is a powerful vampire tribe said to be from eastern Skyrim. Legend paints the Volkihar as paranoid and cruel. What will the other vampire clans on morrowind do and think to the arrival of Clan Volkihar,. will their be conflict",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/47252/47252-1571918066-766181066.png",
-        "uid": "429496776852",
-        "updatedAt": "2019-10-24T12:03:15Z"
       }
     ],
-    "totalCount": 135
+    "totalCount": 136
   }
 }

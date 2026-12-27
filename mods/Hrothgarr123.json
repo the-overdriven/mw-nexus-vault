@@ -1,12 +1,31 @@
 {
-  "checkedAt": "2026-12-23T23:17:42.357Z",
+  "checkedAt": "2026-12-27T21:23:25.938Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 16
+        "100": 17
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-26T13:03:29Z",
+        "fileSize": 28456,
+        "modCategory": {
+          "categoryId": 9,
+          "name": "Models and Textures"
+        },
+        "modId": 61437,
+        "name": "OpenMW Snowy snow",
+        "status": "published",
+        "summary": "Just parallax snow with dynamic footsteps",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61437/61437-1798289391-885150961.png",
+        "uid": "429496791037",
+        "updatedAt": "2026-12-26T13:03:29Z",
+        "fileIds": [
+          "1000076537"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-06-14T20:42:30Z",
@@ -86,7 +105,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-05-14T12:06:22Z",
-        "fileSize": 23,
+        "fileSize": 17059,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -97,9 +116,9 @@
         "summary": "Now you can see your character's body without any additional mods or patches. No matter what body or armor/clothes replacer you are using, now you just can see it like in third person",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58986/58986-1778760037-873245706.png",
         "uid": "429496788586",
-        "updatedAt": "2026-05-27T09:20:12Z",
+        "updatedAt": "2026-12-27T05:54:57Z",
         "fileIds": [
-          "1000064728",
+          "1000076613",
           "1000064079",
           "1000064078"
         ]
@@ -343,6 +362,6 @@
         ]
       }
     ],
-    "totalCount": 16
+    "totalCount": 17
   }
 }

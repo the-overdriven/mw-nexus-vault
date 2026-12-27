@@ -1,12 +1,31 @@
 {
-  "checkedAt": "2026-12-23T23:18:23.662Z",
+  "checkedAt": "2026-12-27T21:24:05.207Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 108
+        "100": 109
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-24T05:51:10Z",
+        "fileSize": 14089,
+        "modCategory": {
+          "categoryId": 17,
+          "name": "Modders Resources and Tutorials"
+        },
+        "modId": 61399,
+        "name": "Festive_Data",
+        "status": "published",
+        "summary": "An asset repository dedicated to the seasonal festivals and holidays of Tamriel.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61399/61399-1798090795-768292448.png",
+        "uid": "429496790999",
+        "updatedAt": "2026-12-24T05:51:10Z",
+        "fileIds": [
+          "1000076374"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-12-11T17:08:28Z",
@@ -1582,31 +1601,8 @@
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/44015-6-1451722922.jpg",
         "uid": "429496773615",
         "updatedAt": "2016-01-02T08:27:24Z"
-      },
-      {
-        "adultContent": false,
-        "createdAt": "2015-12-21T01:17:00Z",
-        "fileSize": 2162,
-        "modCategory": {
-          "categoryId": 23,
-          "name": "Companions"
-        },
-        "modId": 43985,
-        "name": "Corgi Companion",
-        "status": "published",
-        "summary": "Follower Appreciation Event - Grand Prize",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/43985-5-1450658186.jpg",
-        "uid": "429496773585",
-        "updatedAt": "2025-12-22T14:22:51Z",
-        "fileIds": [
-          "1000059412",
-          "1000011311",
-          "1000048545",
-          "1000004967",
-          "1000004939"
-        ]
       }
     ],
-    "totalCount": 108
+    "totalCount": 109
   }
 }

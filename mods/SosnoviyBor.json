@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T23:22:52.464Z",
+  "checkedAt": "2026-12-27T21:25:06.067Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -651,7 +651,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-03-30T11:41:36Z",
-        "fileSize": 7,
+        "fileSize": 11,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -662,15 +662,16 @@
         "summary": "You're not my mom!",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58542/58542-1774870714-1846613805.jpg",
         "uid": "429496788142",
-        "updatedAt": "2026-05-09T21:07:08Z",
+        "updatedAt": "2026-12-27T03:12:18Z",
         "fileIds": [
+          "1000076609",
           "1000063857"
         ]
       },
       {
         "adultContent": false,
         "createdAt": "2026-03-26T15:12:30Z",
-        "fileSize": 18,
+        "fileSize": 40,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -681,9 +682,9 @@
         "summary": "Marksman combat shouldn't feel like melee with extra reach.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/58511/58511-1774536050-47552896.png",
         "uid": "429496788111",
-        "updatedAt": "2026-09-08T15:13:09Z",
+        "updatedAt": "2026-12-26T22:13:06Z",
         "fileIds": [
-          "1000068616"
+          "1000076579"
         ]
       },
       {

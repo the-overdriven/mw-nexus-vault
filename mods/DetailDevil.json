@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T23:15:59.114Z",
+  "checkedAt": "2026-12-27T21:21:45.323Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -10,7 +10,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-12-16T22:24:41Z",
-        "fileSize": 1821,
+        "fileSize": 1833,
         "modCategory": {
           "categoryId": 33,
           "name": "Magic"
@@ -21,8 +21,10 @@
         "summary": "Visually overhauls all fire, frost and shock spells (yes, shields, self-made and modded spells too) and adds new game mechanics to them.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61305/61305-1797724347-244360852.png",
         "uid": "429496790905",
-        "updatedAt": "2026-12-22T02:43:04Z",
+        "updatedAt": "2026-12-27T01:43:14Z",
         "fileIds": [
+          "1000076604",
+          "1000076549",
           "1000076238",
           "1000076236",
           "1000076235",
@@ -44,7 +46,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-11-21T00:21:34Z",
-        "fileSize": 7,
+        "fileSize": 8,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -55,8 +57,9 @@
         "summary": "This mod extinguishes lights in unoccupied interiors, leaving tombs, caves, and empty homes in darkness. Relight them using a torch, candle, or fire spell.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60991/60991-1795372865-1284592330.png",
         "uid": "429496790591",
-        "updatedAt": "2026-12-21T22:25:25Z",
+        "updatedAt": "2026-12-27T01:25:21Z",
         "fileIds": [
+          "1000076601",
           "1000076226",
           "1000076225",
           "1000074585",
@@ -143,7 +146,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-10-04T01:52:49Z",
-        "fileSize": 5522,
+        "fileSize": 5524,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -154,8 +157,9 @@
         "summary": "An ash shader mod that gradually covers the ground and objects with a textured layer of ash during ash storms. It also includes npcs and the player leaving behind footprints.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60447/60447-1791076575-1602966174.png",
         "uid": "429496790047",
-        "updatedAt": "2026-10-12T17:33:49Z",
+        "updatedAt": "2026-12-27T05:12:03Z",
         "fileIds": [
+          "1000076612",
           "1000072297",
           "1000071792"
         ]
@@ -163,7 +167,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-09-27T00:26:20Z",
-        "fileSize": 4446,
+        "fileSize": 4461,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -174,8 +178,9 @@
         "summary": "A snow shader mod that gradually covers the ground and objects with a textured layer of snow. It also adds optional visible breath clouds to the player and NPCs in cold weather (optional).",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60380/60380-1790467704-142720474.png",
         "uid": "429496789980",
-        "updatedAt": "2026-12-05T17:30:47Z",
+        "updatedAt": "2026-12-27T00:46:00Z",
         "fileIds": [
+          "1000076591",
           "1000075135",
           "1000074302",
           "1000074241",
@@ -793,7 +798,7 @@
       {
         "adultContent": false,
         "createdAt": "2023-09-06T02:35:50Z",
-        "fileSize": 213068,
+        "fileSize": 213071,
         "modCategory": {
           "categoryId": 29,
           "name": "Overhauls"
@@ -804,10 +809,12 @@
         "summary": "Malbogatra's \"Rocky Red Mountain\" made compatible with important mods such as BCOM, Memento Mori, Red Mountain Reborn ...",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/53473/53473-1693964381-1684138319.png",
         "uid": "429496783073",
-        "updatedAt": "2026-11-08T15:07:00Z",
+        "updatedAt": "2026-12-27T18:18:03Z",
         "fileIds": [
-          "1000073827",
+          "1000076546",
+          "1000076635",
           "1000073828",
+          "1000073827",
           "1000065228",
           "1000065227",
           "1000059880",
