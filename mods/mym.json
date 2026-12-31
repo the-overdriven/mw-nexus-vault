@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T21:24:59.809Z",
+  "checkedAt": "2026-12-31T11:46:31.169Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -30,7 +30,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-12-09T08:05:28Z",
-        "fileSize": 130,
+        "fileSize": 131,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -41,8 +41,9 @@
         "summary": "Merchants trade more realistically: bargaining is harder, costly items pay much less, and so do repeated sales of the same or similar items nearby. Their gold refills gradually, and most of what you pay them is set aside. Most services cost",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61018/61018-1796764549-1659136438.png",
         "uid": "429496790618",
-        "updatedAt": "2026-12-22T07:39:06Z",
+        "updatedAt": "2026-12-28T14:25:56Z",
         "fileIds": [
+          "1000076707",
           "1000076245",
           "1000076035",
           "1000075968",
@@ -178,8 +179,9 @@
         "summary": "This mod overhauls skill progression by dynamically scaling growth speed based on skill level and usage.It also introduces features like skill uncapping, automatic decay, training caps and dynamic durations, and much more.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57802/57802-1763980992-1326980083.png",
         "uid": "429496787402",
-        "updatedAt": "2026-12-22T08:20:36Z",
+        "updatedAt": "2026-12-30T12:52:46Z",
         "fileIds": [
+          "1000076811",
           "1000076248",
           "1000075859",
           "1000075857",
@@ -362,7 +364,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-02-14T10:18:39Z",
-        "fileSize": 607,
+        "fileSize": 608,
         "modCategory": {
           "categoryId": 16,
           "name": "Weapons and Armour"
@@ -373,8 +375,9 @@
         "summary": "Fresh Loot dynamically improves random weapons, armors and clothing, by altering their properties or adding enchantments, and fills random empty soul gems with creature souls. Loots get more exciting and enemies more challenging.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56005/56005-1785225172-1276238880.png",
         "uid": "429496785605",
-        "updatedAt": "2026-12-18T12:02:20Z",
+        "updatedAt": "2026-12-28T14:23:55Z",
         "fileIds": [
+          "1000076706",
           "1000075967",
           "1000075295",
           "1000075195",
@@ -554,7 +557,7 @@
       {
         "adultContent": false,
         "createdAt": "2024-10-01T16:03:47Z",
-        "fileSize": 82,
+        "fileSize": 89,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -565,8 +568,11 @@
         "summary": "NPCs and creatures now have means to heal themselves and their partners.This is done dynamically for any vanilla or added actor, if they meet specific criteria.Works with combat teams and with followers.Fair Care increases most fights",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/55293/55293-1727798293-1265411053.png",
         "uid": "429496784893",
-        "updatedAt": "2026-12-16T07:38:54Z",
+        "updatedAt": "2026-12-30T14:28:09Z",
         "fileIds": [
+          "1000076816",
+          "1000076708",
+          "1000076704",
           "1000075855",
           "1000074630",
           "1000074626",

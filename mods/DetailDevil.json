@@ -1,16 +1,58 @@
 {
-  "checkedAt": "2026-12-27T21:21:45.323Z",
+  "checkedAt": "2026-12-31T11:43:01.207Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 45
+        "100": 46
       }
     },
     "nodes": [
       {
         "adultContent": false,
+        "createdAt": "2026-12-30T12:50:05Z",
+        "fileSize": 18832,
+        "modCategory": {
+          "categoryId": 9,
+          "name": "Models and Textures"
+        },
+        "modId": 61484,
+        "name": "Devilish Bitter Coast",
+        "status": "published",
+        "summary": "Devilish Bitter Coast replaces the region's trees and adds carefully placed groundcover.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61484/61484-1798634263-817508331.png",
+        "uid": "429496791084",
+        "updatedAt": "2026-12-30T20:04:50Z",
+        "fileIds": [
+          "1000076845",
+          "1000076809",
+          "1000076848",
+          "1000076818",
+          "1000076810"
+        ]
+      },
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-28T03:56:59Z",
+        "fileSize": 16,
+        "modCategory": {
+          "categoryId": 36,
+          "name": "Immersion"
+        },
+        "modId": 61462,
+        "name": "Devilish Bobbing (OpenMW)",
+        "status": "published",
+        "summary": "This mod makes skiffs, rowboats, longboats and ships sway on water and everything that is on them.",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61462/61462-1798424561-343059154.png",
+        "uid": "429496791062",
+        "updatedAt": "2026-12-28T21:26:20Z",
+        "fileIds": [
+          "1000076728"
+        ]
+      },
+      {
+        "adultContent": false,
         "createdAt": "2026-12-16T22:24:41Z",
-        "fileSize": 1833,
+        "fileSize": 1835,
         "modCategory": {
           "categoryId": 33,
           "name": "Magic"
@@ -21,8 +63,9 @@
         "summary": "Visually overhauls all fire, frost and shock spells (yes, shields, self-made and modded spells too) and adds new game mechanics to them.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61305/61305-1797724347-244360852.png",
         "uid": "429496790905",
-        "updatedAt": "2026-12-27T01:43:14Z",
+        "updatedAt": "2026-12-27T21:50:06Z",
         "fileIds": [
+          "1000076659",
           "1000076604",
           "1000076549",
           "1000076238",
@@ -46,7 +89,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-11-21T00:21:34Z",
-        "fileSize": 8,
+        "fileSize": 12,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -57,8 +100,9 @@
         "summary": "This mod extinguishes lights in unoccupied interiors, leaving tombs, caves, and empty homes in darkness. Relight them using a torch, candle, or fire spell.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60991/60991-1795372865-1284592330.png",
         "uid": "429496790591",
-        "updatedAt": "2026-12-27T01:25:21Z",
+        "updatedAt": "2026-12-27T21:51:51Z",
         "fileIds": [
+          "1000076660",
           "1000076601",
           "1000076226",
           "1000076225",
@@ -155,7 +199,7 @@
         "name": "Devilish Ash (OpenMW)",
         "status": "published",
         "summary": "An ash shader mod that gradually covers the ground and objects with a textured layer of ash during ash storms. It also includes npcs and the player leaving behind footprints.",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60447/60447-1791076575-1602966174.png",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60447/60447-1798522873-1094937005.png",
         "uid": "429496790047",
         "updatedAt": "2026-12-27T05:12:03Z",
         "fileIds": [
@@ -167,7 +211,7 @@
       {
         "adultContent": false,
         "createdAt": "2026-09-27T00:26:20Z",
-        "fileSize": 4461,
+        "fileSize": 4459,
         "modCategory": {
           "categoryId": 36,
           "name": "Immersion"
@@ -178,9 +222,9 @@
         "summary": "A snow shader mod that gradually covers the ground and objects with a textured layer of snow. It also adds optional visible breath clouds to the player and NPCs in cold weather (optional).",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60380/60380-1790467704-142720474.png",
         "uid": "429496789980",
-        "updatedAt": "2026-12-27T00:46:00Z",
+        "updatedAt": "2026-12-27T22:12:15Z",
         "fileIds": [
-          "1000076591",
+          "1000076662",
           "1000075135",
           "1000074302",
           "1000074241",
@@ -395,11 +439,11 @@
         "summary": "Undress and get dressed again by pressing a configurable hotkey. Optionally, you can enable the automatic unequipping of armor while swimming.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57941/57941-1765999653-186563690.png",
         "uid": "429496787541",
-        "updatedAt": "2026-03-08T04:30:24Z",
+        "updatedAt": "2026-12-28T04:49:15Z",
         "fileIds": [
-          "1000061400",
-          "1000059304",
-          "1000059327"
+          "1000076685",
+          "1000059327",
+          "1000059304"
         ]
       },
       {
@@ -1038,22 +1082,6 @@
       },
       {
         "adultContent": false,
-        "createdAt": "2023-05-18T20:25:03Z",
-        "fileSize": 2473,
-        "modCategory": {
-          "categoryId": 9,
-          "name": "Models and Textures"
-        },
-        "modId": 52906,
-        "name": "Aesthesia Grass Grazeland Only",
-        "status": "published",
-        "summary": "The best GL region grass in a single download! Install like a grass mod. Everything required for Grazeland grass is contained in this mod. This is Aesthesia's grass NOT Aesthesia Reworked grass. Fully compatible with OAAB Grazelands.All",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/52906/52906-1684440261-782916469.png",
-        "uid": "429496782506",
-        "updatedAt": "2023-05-18T22:51:04Z"
-      },
-      {
-        "adultContent": false,
         "createdAt": "2023-05-03T12:58:34Z",
         "fileSize": 8530,
         "modCategory": {
@@ -1101,6 +1129,6 @@
         "updatedAt": "2023-06-25T15:50:17Z"
       }
     ],
-    "totalCount": 45
+    "totalCount": 46
   }
 }

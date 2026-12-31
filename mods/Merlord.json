@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T21:24:14.117Z",
+  "checkedAt": "2026-12-31T11:45:54.484Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -259,9 +259,9 @@
         "summary": "The Crafting Framework is library that allows modders to quickly and easily implement complex crafting mechanics in Morrowind.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/51009/51009-1650876700-1648666842.png",
         "uid": "429496780609",
-        "updatedAt": "2026-12-26T11:34:24Z",
+        "updatedAt": "2026-12-31T06:33:07Z",
         "fileIds": [
-          "1000076532"
+          "1000076862"
         ]
       },
       {
@@ -326,7 +326,11 @@
         "summary": "Dropped items and corpses are automatically positioned and oriented to align with the ground.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/49557/49557-1618397711-912689483.png",
         "uid": "429496779157",
-        "updatedAt": "2024-11-30T03:37:00Z"
+        "updatedAt": "2026-12-31T02:03:00Z",
+        "fileIds": [
+          "1000076861",
+          "1000032023"
+        ]
       },
       {
         "adultContent": false,
@@ -342,9 +346,9 @@
         "summary": "Survival mod with hunger, thirst, tiredness, cooking, camping, crafting and temperature mechanics, and new visuals, from seeing frost on your breath in cold weather, watching your food cook on the grill in real time, and seeing your camping",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/49057/49057-1606011263-1925054113.gif",
         "uid": "429496778657",
-        "updatedAt": "2026-12-26T11:50:37Z",
+        "updatedAt": "2026-12-28T08:09:29Z",
         "fileIds": [
-          "1000076535",
+          "1000076692",
           "1000031842",
           "1000075108",
           "1000051852",
@@ -504,7 +508,7 @@
       {
         "adultContent": false,
         "createdAt": "2020-05-31T08:24:02Z",
-        "fileSize": 644,
+        "fileSize": 721,
         "modCategory": {
           "categoryId": 23,
           "name": "Companions"
@@ -515,7 +519,11 @@
         "summary": "Allows your to tame and breed guars, and keep them as companions. Intelligent command menu gives unprecedented control over your guar. Attack enemies, fetch items, harvest plants etc. Build trust over time by keeping them happy and healthy",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/48247/48247-1591943993-569978961.gif",
         "uid": "429496777847",
-        "updatedAt": "2024-01-15T10:06:18Z"
+        "updatedAt": "2026-12-28T01:52:05Z",
+        "fileIds": [
+          "1000076678",
+          "1000027759"
+        ]
       },
       {
         "adultContent": false,

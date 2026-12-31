@@ -1,12 +1,31 @@
 {
-  "checkedAt": "2026-12-27T21:25:51.788Z",
+  "checkedAt": "2026-12-31T11:48:13.665Z",
   "mods": {
     "facetsData": {
       "gameId": {
-        "100": 14
+        "100": 15
       }
     },
     "nodes": [
+      {
+        "adultContent": false,
+        "createdAt": "2026-12-30T12:36:32Z",
+        "fileSize": 13,
+        "modCategory": {
+          "categoryId": 4,
+          "name": "Gameplay"
+        },
+        "modId": 61427,
+        "name": "Doubt - Pickpocket Rework (OpenMW)",
+        "status": "published",
+        "summary": "Shows the steal chance, temporarily splits stacks during pickpocketing, first failure causes permanent disposition loss instead of combat and bounty. +RU",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/61427/61427-1798633228-2086221009.jpg",
+        "uid": "429496791027",
+        "updatedAt": "2026-12-31T06:50:09Z",
+        "fileIds": [
+          "1000076863"
+        ]
+      },
       {
         "adultContent": false,
         "createdAt": "2026-12-12T15:44:06Z",
@@ -37,7 +56,7 @@
         "modId": 60608,
         "name": "Auto Unequip - Hide Gear (OpenMW)",
         "status": "published",
-        "summary": "Automatically unequips gear from the selected slots when you are not in combat stance, and re-equips it when you enter combat stance.",
+        "summary": "Automatically unequips gear from the selected slots when you are not in combat stance, and re-equips it when you enter combat stance. +RU",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/60608/60608-1792047576-1183769665.jpg",
         "uid": "429496790208",
         "updatedAt": "2026-10-18T14:58:07Z",
@@ -98,8 +117,9 @@
         "summary": "Turn light sources off and on. Sneaking away from light gives you chameleon effect. +RU",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/59344/59344-1781457753-1723963581.jpg",
         "uid": "429496788944",
-        "updatedAt": "2026-12-17T06:52:01Z",
+        "updatedAt": "2026-12-31T08:41:35Z",
         "fileIds": [
+          "1000076870",
           "1000075907",
           "1000074976"
         ]
@@ -294,6 +314,6 @@
         "updatedAt": "2026-01-20T03:57:25Z"
       }
     ],
-    "totalCount": 14
+    "totalCount": 15
   }
 }

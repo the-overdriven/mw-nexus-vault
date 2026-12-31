@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T21:22:30.242Z",
+  "checkedAt": "2026-12-31T11:43:55.010Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -35,7 +35,7 @@
       {
         "adultContent": false,
         "createdAt": "2025-12-06T11:29:36Z",
-        "fileSize": 29435,
+        "fileSize": 29448,
         "modCategory": {
           "categoryId": 24,
           "name": "User Interface"
@@ -46,19 +46,22 @@
         "summary": "In-game interactive world and local map with search, notes, fast travel, and more.",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/57881/57881-1781715663-216418370.png",
         "uid": "429496787481",
-        "updatedAt": "2026-12-26T11:14:24Z",
+        "updatedAt": "2026-12-30T18:29:27Z",
         "fileIds": [
-          "1000076528",
+          "1000076840",
           "1000076373",
           "1000076372",
           "1000076371",
           "1000076370",
-          "1000076196",
-          "1000076195",
+          "1000076839",
+          "1000076837",
           "1000076194",
           "1000076193",
+          "1000076528",
           "1000076351",
           "1000076202",
+          "1000076196",
+          "1000076195",
           "1000075180",
           "1000075130",
           "1000072804",

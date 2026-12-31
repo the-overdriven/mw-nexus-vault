@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T21:25:51.687Z",
+  "checkedAt": "2026-12-31T11:48:04.575Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -169,19 +169,23 @@
       {
         "adultContent": false,
         "createdAt": "2025-06-01T01:06:55Z",
-        "fileSize": 87545,
+        "fileSize": 94775,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
         },
         "modId": 56814,
-        "name": "Bardcraft (OpenMW)",
+        "name": "Bardcraft (OpenMW 0.52)",
         "status": "published",
         "summary": "Adds an in-depth bard career path with MIDI-based performances and custom songwriting. Play in taverns or on the street. Recruit other bards and assemble a troupe. Collect music boxes. Compose songs about your adventures. Make a name for",
-        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56814/56814-1752181861-20524167.png",
+        "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/56814/56814-1798497613-311675996.png",
         "uid": "429496786414",
-        "updatedAt": "2026-01-09T06:50:18Z",
+        "updatedAt": "2026-12-28T22:56:29Z",
         "fileIds": [
+          "1000076735",
+          "1000076738",
+          "1000076737",
+          "1000076736",
           "1000059850",
           "1000054660",
           "1000054266",

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T21:20:37.773Z",
+  "checkedAt": "2026-12-31T11:41:41.798Z",
   "mods": {
     "facetsData": {
       "gameId": {
@@ -814,8 +814,9 @@
         "summary": "Try and fix non-detectable keys.Latest MWSE-Lua required",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/51913/51913-1666452979-981990754.jpeg",
         "uid": "429496781513",
-        "updatedAt": "2026-12-27T13:52:52Z",
+        "updatedAt": "2026-12-29T20:48:28Z",
         "fileIds": [
+          "1000076777",
           "1000076622",
           "1000033426"
         ]
@@ -1073,7 +1074,7 @@
       {
         "adultContent": false,
         "createdAt": "2021-10-14T21:43:31Z",
-        "fileSize": 2,
+        "fileSize": 3,
         "modCategory": {
           "categoryId": 4,
           "name": "Gameplay"
@@ -1084,7 +1085,14 @@
         "summary": "Gives birthsign abilities to NPCs, on combat start/when a follower is activated by player as this should cover any NPC potentially using them",
         "thumbnailUrl": "https://staticdelivery.nexusmods.com/mods/100/images/thumbnails/50337/50337-1634247749-1215921094.jpeg",
         "uid": "429496779937",
-        "updatedAt": "2024-03-25T14:43:22Z"
+        "updatedAt": "2026-12-29T20:15:38Z",
+        "fileIds": [
+          "1000076773",
+          "1000043669",
+          "1000029770",
+          "1000027415",
+          "1000027406"
+        ]
       },
       {
         "adultContent": false,
